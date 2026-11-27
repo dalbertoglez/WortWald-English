@@ -1,9 +1,8 @@
 {
-  "enabled": false,
-  "firebase": {
-    "apiKey": "",
-    "authDomain": "",
-    "projectId": "",
-    "appId": ""
-  }
-}
+  apiKey: "AIzaSyB3RK_VSXpJva5gQUeaNnfqVQNqJcJVzqQ",
+  authDomain: "wortwald-english.firebaseapp.com",
+  projectId: "wortwald-english",
+  storageBucket: "wortwald-english.firebasestorage.app",
+  messagingSenderId: "763659984704",
+  appId: "1:763659984704:web:0057cc4691116fa170e4a5"
+};
