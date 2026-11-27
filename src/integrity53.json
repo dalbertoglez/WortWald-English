@@ -1,0 +1,10 @@
+{
+  "base_curriculum_dictionary_exams_literary_data_unchanged": true,
+  "historical_gates_unchanged": true,
+  "compact_matches_full": true,
+  "test_hooks_not_in_release": true,
+  "firebase_disabled_until_configuration": true,
+  "pwa_manifest_static_check": true,
+  "rules_present_not_emulator_tested": true,
+  "sha256_compact": "f2762fc7e4a74d91fb7c831e4bd870f3fe9576a27d911dd613444d4bd3e58ff1"
+}

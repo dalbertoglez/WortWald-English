@@ -1,0 +1,153 @@
+{
+  "catalogue": {
+    "games": 12,
+    "chapters": 48,
+    "main": 384,
+    "recovery": 48,
+    "unique": 432,
+    "allEight": true,
+    "validOptions": true,
+    "critical": 96,
+    "unlockedNormal": 0
+  },
+  "test_mode": {
+    "all": 48,
+    "opened": true,
+    "steps": 8
+  },
+  "speech_parts": {
+    "parts": [
+      "“Wait here,” Mia says.",
+      "Do you have a ticket?",
+      "Yes; the ticket is valid."
+    ],
+    "preserved": true
+  },
+  "speech_cancel": {
+    "utterances": [
+      "First sentence."
+    ],
+    "onlyFirst": true
+  },
+  "pause": {
+    "opened": true,
+    "queuePreserved": true
+  },
+  "wrong_route": {
+    "inserted": true,
+    "queueLength": 9,
+    "side": true,
+    "sideKind": "scene",
+    "routeNote": "Has tomado un camino equivocado. Esta es tu oportunidad de recuperar la misión.",
+    "overflow": false
+  },
+  "game_over": {
+    "title": "GAME OVER",
+    "active": false,
+    "completed": [],
+    "pending": false
+  },
+  "recover_success": {
+    "steps": [
+      [
+        "scene",
+        true
+      ],
+      [
+        "choice",
+        true
+      ],
+      [
+        "bank",
+        true
+      ],
+      [
+        "scene",
+        true
+      ],
+      [
+        "route",
+        false
+      ],
+      [
+        "recovery",
+        true
+      ],
+      [
+        "listen",
+        true
+      ],
+      [
+        "scene",
+        true
+      ],
+      [
+        "final",
+        true
+      ]
+    ],
+    "completed": [
+      3
+    ],
+    "title": "MISSION COMPLETE",
+    "active": false
+  },
+  "final_failure": {
+    "title": "GAME OVER",
+    "done": [],
+    "active": false
+  },
+  "restore": {
+    "normal": true,
+    "realDiskUnchanged": true,
+    "realXp": 0,
+    "originalXp": 0,
+    "locked": true
+  },
+  "cloud_codec": {
+    "same": true,
+    "chunks": 1,
+    "digest": 64,
+    "tamperRejected": true
+  },
+  "cloud_simulated": {
+    "first": true,
+    "same": true,
+    "firstRevision": 1,
+    "unchangedRevision": 1,
+    "updatedRevision": 2,
+    "update": true,
+    "remoteXP": 1234,
+    "staleRejected": true,
+    "conflict": true,
+    "collision": false,
+    "remoteNotOverwritten": true,
+    "localNotOverwritten": true,
+    "docs": 2
+  },
+  "autosave": {
+    "first": 1,
+    "afterAutosave": 2,
+    "remoteXP": 4567,
+    "testModeSyncBlocked": true,
+    "remoteUnchanged": true,
+    "realXP": 4567
+  },
+  "cloud_policy": {
+    "fresh": "pull",
+    "same": "same",
+    "divergence": "conflict",
+    "idleRemote": "pull",
+    "busyRemote": "conflict",
+    "first": "push",
+    "deleted": "conflict"
+  },
+  "account_ui": {
+    "google": true,
+    "sync": true,
+    "logout": true,
+    "cloudText": "Guardado en la nube · 21:02:20"
+  },
+  "errors": [],
+  "environment": "Chromium with simulated storage and speech, SHA-256 test bridge if required, in-memory Firestore adapter; navigation to HTTPS blocked by environment; no live Google authentication or emulator"
+}

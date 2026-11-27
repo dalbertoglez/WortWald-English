@@ -1,0 +1,13 @@
+{
+  "adventures": 12,
+  "chapters": 48,
+  "main_challenges_before": 144,
+  "main_challenges": 384,
+  "new_main_challenges": 240,
+  "optional_recovery_challenges": 48,
+  "unique_authored_questions": 432,
+  "critical_decisions": 96,
+  "source_words_new": 4573,
+  "no_curriculum_changes": true,
+  "audio_note": "Punctuation retained; sentence segmentation, voice-dependent pauses; physical speech not tested."
+}

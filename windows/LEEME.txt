@@ -1,0 +1,8 @@
+WINDOWS — ABRIR WORTWALD EN EL NAVEGADOR PREDETERMINADO
+
+1. Publica el directorio docs de esta versión mediante HTTPS (GitHub Pages).
+2. Ejecuta Abrir_WortWald.cmd y pega la URL publicada. Se abrirá mediante la asociación HTTPS de Windows, sin forzar Edge.
+3. En el navegador compatible que prefieras, usa su opción Instalar aplicación. La PWA se abrirá como ventana independiente y tendrá acceso directo en Windows.
+4. Para cambiar el destino del lanzador, borra wortwald-url.txt y vuelve a ejecutarlo.
+
+El lanzador no es un instalador EXE ni MSI. No ejecuta un navegador incrustado. El navegador que instale la PWA es el que gestiona esa instalación. Si Windows tiene configurado Edge como predeterminado, cámbialo en Configuración > Aplicaciones > Aplicaciones predeterminadas.

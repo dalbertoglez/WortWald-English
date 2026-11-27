@@ -1,0 +1,48 @@
+london|0|The attendant gives you two valid tickets. Mia smiles. You are inside the museum at last.
+london|1|The waiter corrects the bill. You pay nine pounds, and Mia puts the change in her pocket. You are ready for the next stop.
+london|2|Mia waves to her aunt. The meeting place was correct, and you have found her in time.
+london|3|The usher checks both tickets. The music begins just as you sit down. Your day in London is complete.
+puppy|0|Pip stays beside you while you speak to the caller. You have found a way to contact his family.
+puppy|1|Leo sends the address of his library. Pip rests while you plan the journey.
+puppy|2|Leo confirms his identity. Pip recognises him, and the two of you can help the dog get home.
+puppy|3|Pip lies down beside his water bowl. Leo's mother thanks you. The lost puppy is safely home.
+train|0|The doors close after you board. You take a seat as the train leaves for York.
+train|1|The conductor records the key and its label. You have preserved the evidence needed to return it.
+train|2|You locate the correct replacement bus. The driver accepts your original ticket.
+train|3|The key and the bag are returned safely. You board the bus and continue your journey to York.
+suitcase|0|The attendant submits the missing baggage report. Your receipt and the yellow ribbon give the search a clear starting point.
+suitcase|1|The description is corrected and the report is logged. You keep the reference number.
+suitcase|2|The delivery address is confirmed before the deadline. Reception knows when you will be waiting.
+suitcase|3|The driver hands over the right case and the delivery record. Your belongings are back with you.
+museum|0|The curator records the discrepancy and the porter's recollection. The investigation now has a specific frame to trace.
+museum|1|The linked work order is located. You can trace the canvas without relying on the empty frame alone.
+museum|2|The accession record confirms the canvas's location. The curator receives a verified report with a provisional repair estimate.
+museum|3|The corrected label is published. Visitors learn why the painting is temporarily unavailable, and the investigation is closed.
+island|0|The team adopts a shorter survey and keeps the safe return window. The captain confirms the plan.
+island|1|The group reaches the correct marker without using the closed trail. The survey can begin.
+island|2|The team records the shells without disturbing them and labels the incomplete observation honestly.
+island|3|The supervisor accepts the report with its limitations clearly stated. The expedition ends with reliable records rather than invented completeness.
+manuscript|0|The archive releases a careful statement. The research can proceed without a premature claim of authorship.
+manuscript|1|The comparison corpus is widened and the linguistic evidence is recorded. Attribution remains a research question.
+manuscript|2|The catalogue distinguishes the date of the paper from the date of writing. A new clue has narrowed the evidence without resolving it.
+manuscript|3|The exhibition opens with its competing hypotheses clearly labelled. Visitors can examine the evidence for themselves.
+broadcast|0|The presenter issues a qualified bulletin and directs listeners to verified travel updates.
+broadcast|1|The unverified recording is held back. The newsroom separates the bridge's status from the unknown origin of the clip.
+broadcast|2|The spoken and written corrections now agree. The authority's confirmed explanation is attached to the original report.
+broadcast|3|The final bulletin preserves the timeline and the current source. The newsroom closes the programme without turning speculation into fact.
+oxford|0|The committee approves a qualified abstract. The association is reported without an unjustified causal claim.
+oxford|1|The response addresses the reviewer's actual concerns. The revised interpretation is more precise and defensible.
+oxford|2|The department records the submission accurately. The editor's decision remains open.
+oxford|3|The seminar closes with a concrete replication proposal. The research team has a defensible programme for the next stage.
+diplomatic|0|The briefing preserves the distinction between procedural agreement and substantive consent. The delegations proceed to the meeting.
+diplomatic|1|The record identifies the outstanding approval. No payment is represented as authorised prematurely.
+diplomatic|2|The minutes preserve both the disagreement and the proposed next step. The parties can negotiate without a misleading record.
+diplomatic|3|The communiqué is published accurately. Negotiations remain open, and the mission closes without a false announcement of agreement.
+paradox|0|The archive separates reliability, verification and admissibility. The classification no longer treats a converse as a rule.
+paradox|1|The editor applies each condition separately. No document is admitted simply because it escaped one exclusion.
+paradox|2|The response categories are restored. The record distinguishes uncertainty from confirmation.
+paradox|3|The final catalogue retains an auditable history of changing evidential status. The archive is ready for further evidence.
+witness|0|The chronology separates the logged alarm from the estimated departure. No inference is disguised as direct observation.
+witness|1|The report preserves the witnesses' qualified accounts. Identity remains unresolved, as the evidence requires.
+witness|2|The original ambiguity is retained, and the later statement is filed separately. The investigator avoids a false resolution.
+witness|3|The qualified reconstruction is published with its sources and limitations. The inquiry closes without turning confidence into proof.
