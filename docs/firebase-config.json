@@ -1,4 +1,4 @@
-const firebaseConfig = {
+{
   apiKey: "AIzaSyB3RK_VSXpJva5gQUeaNnfqVQNqJcJVzqQ",
   authDomain: "wortwald-english.firebaseapp.com",
   projectId: "wortwald-english",
