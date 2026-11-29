@@ -1,0 +1,78 @@
+{
+  "works": 30,
+  "passages": 129,
+  "questions": 409,
+  "passages_by_book": {
+    "alice": 60,
+    "dorian": 41,
+    "pride": 1,
+    "jekyll": 1,
+    "jane": 1,
+    "christmas": 1,
+    "treasure": 1,
+    "garden": 1,
+    "frankenstein": 1,
+    "copperfield": 1,
+    "twocities": 1,
+    "huck": 1,
+    "emma": 1,
+    "northanger": 1,
+    "persuasion": 1,
+    "sense": 1,
+    "peter": 1,
+    "earnest": 1,
+    "willows": 1,
+    "gables": 1,
+    "wild": 1,
+    "oz": 1,
+    "littlewomen": 1,
+    "jungle": 1,
+    "gulliver": 1,
+    "crusoe": 1,
+    "amontillado": 1,
+    "raven": 1,
+    "twelfth": 1,
+    "sonnet18": 1
+  },
+  "passages_by_level": {
+    "A2": 14,
+    "B1": 34,
+    "B2": 35,
+    "C1": 31,
+    "C2": 15
+  },
+  "questions_by_level": {
+    "A2": 46,
+    "B1": 108,
+    "B2": 111,
+    "C1": 98,
+    "C2": 46
+  },
+  "questions_by_type": {
+    "comprehension": 21,
+    "vocabulary": 51,
+    "grammar": 86,
+    "evidence": 3,
+    "inference": 102,
+    "style": 96,
+    "critical": 39,
+    "voice": 9,
+    "register": 1,
+    "paraphrase": 1
+  },
+  "passages_by_question_count": {
+    "4": 20,
+    "3": 108,
+    "5": 1
+  },
+  "missing_book_urls": [],
+  "duplicate_passage_ids": {},
+  "duplicate_normalized_texts": {},
+  "duplicate_normalized_prompts": {},
+  "structure_issues": [],
+  "answer_source_positions": {
+    "0": 409
+  },
+  "bank_sha256": "be3694ed97c893246145c123cf7e667b21b66d10fba6da2690db03df6036d1c3",
+  "scope": "Static structural checks; source order is not display order; no external source verification, pedagogical review or copyright clearance. No new books ZIP was received."
+}

@@ -1,0 +1,32 @@
+{
+  "exact_diff_from_v54": true,
+  "raw_equals_compact": true,
+  "embedded_javascript": [
+    {
+      "script": 0,
+      "ok": true
+    },
+    {
+      "script": 1,
+      "ok": true
+    },
+    {
+      "script": 2,
+      "ok": true
+    }
+  ],
+  "contrast_ratios": {
+    "header_dark_text_on_darkest_gradient": 7.92,
+    "button_text": 11.52,
+    "secondary_status_text_on_darkest_gradient": 6.24,
+    "progress_fill_track": 7.08
+  },
+  "firestore_unchanged": true,
+  "firebase_config_unchanged": true,
+  "literary_content_unchanged": true,
+  "browser": {
+    "status": "incomplete",
+    "error": "Page.wait_for_function: Timeout 15000ms exceeded.",
+    "page_errors": []
+  }
+}
