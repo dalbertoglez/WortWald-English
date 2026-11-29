@@ -1,0 +1,63 @@
+{
+  "version": 56,
+  "baseline": 55,
+  "legacy_passages_unchanged": true,
+  "legacy_books_unchanged": true,
+  "non_literary_data_unchanged": true,
+  "new_passages": 105,
+  "new_questions": 315,
+  "new_question_types": {
+    "interpretation": 66,
+    "vocabulary": 105,
+    "style": 23,
+    "grammar": 82,
+    "comprehension": 39
+  },
+  "new_questions_by_level": {
+    "B2": 120,
+    "B1": 87,
+    "C2": 30,
+    "C1": 48,
+    "A2": 30
+  },
+  "questions_by_level": {
+    "A2": 76,
+    "B1": 195,
+    "B2": 231,
+    "C1": 146,
+    "C2": 76
+  },
+  "new_passages_by_book": {
+    "pride": 8,
+    "christmas": 8,
+    "treasure": 10,
+    "littlewomen": 8,
+    "jungle": 9,
+    "gulliver": 9,
+    "crusoe": 9,
+    "gatsby": 9,
+    "hound": 9,
+    "expectations": 8,
+    "oliver": 9,
+    "wuthering": 9
+  },
+  "total_passages": 234,
+  "total_questions": 724,
+  "total_books": 35,
+  "source_verification": "All 105 passages verified against PDF page after normalizing line wrapping; two typographical corrections recorded in dataset.",
+  "new_answer_positions": {
+    "2": 79,
+    "3": 85,
+    "0": 80,
+    "1": 71
+  },
+  "new_words_in_passages": 3118,
+  "javascript_syntax": "passed",
+  "browser": "not completed",
+  "rights": "Commercial edition and territorial rights not cleared; three books excluded.",
+  "browser_attempt": {
+    "browser": "not completed",
+    "errors": [],
+    "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8766/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:8766/index.html\", waiting until \"domcontentloaded\"\n"
+  }
+}
