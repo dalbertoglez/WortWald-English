@@ -1,0 +1,35 @@
+{
+  "syntax": [
+    {
+      "script": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": 2,
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "originalCodeUnchangedExceptVersionAndNewLayer": true,
+  "notesUnchanged": true,
+  "promotionCodeUnchanged": true,
+  "compactMatchesPWA": true,
+  "dataRepairs": {
+    "changedRows": 8005,
+    "allChangedRowsHaveDistinctOptions": true,
+    "quantifierLogicRepairs": 54,
+    "modalCorruptionRepairs": 44,
+    "addedGrammarQuestions": 21,
+    "allNewGrammarQuestionsHaveFourDistinctOptions": true
+  },
+  "reproducibleBuild": {
+    "exactMatch": true,
+    "sha256": "3b962553650a9734940230b0e6947e5d15c98edab1d6be8c93c175af0392f530"
+  }
+}

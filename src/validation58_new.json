@@ -1,0 +1,563 @@
+{
+  "browser": "passed",
+  "cases": [
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «tienda».",
+        "answer": "shop"
+      },
+      "given": "store",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «cuenta».",
+        "answer": "bill"
+      },
+      "given": "check",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «equipaje».",
+        "answer": "luggage"
+      },
+      "given": "baggage",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «doblar».",
+        "answer": "fold"
+      },
+      "given": "dub",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «tomar prestado».",
+        "answer": "borrow"
+      },
+      "given": "lend",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «receta».",
+        "answer": "recipe"
+      },
+      "given": "receipt",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «banco».",
+        "answer": "bank"
+      },
+      "given": "bench",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «cola».",
+        "answer": "queue"
+      },
+      "given": "line",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "dictation",
+        "prompt": "Escucha y escribe la palabra.",
+        "audio": "shop",
+        "answer": "shop"
+      },
+      "given": "store",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Escribe exactamente la forma británica: «acera».",
+        "answer": "pavement"
+      },
+      "given": "sidewalk",
+      "expected": false,
+      "result": false,
+      "exam": false
+    }
+  ],
+  "errors": [],
+  "difficulty": [
+    {
+      "l": "A1",
+      "s": "He has eaten breakfast.",
+      "expected": true,
+      "result": true
+    },
+    {
+      "l": "A1",
+      "s": "She is ready.",
+      "expected": false,
+      "result": false
+    },
+    {
+      "l": "A2",
+      "s": "He may have eaten.",
+      "expected": true,
+      "result": true
+    },
+    {
+      "l": "A2",
+      "s": "I went to school.",
+      "expected": false,
+      "result": false
+    },
+    {
+      "l": "A2",
+      "s": "Rarely does he speak.",
+      "expected": true,
+      "result": true
+    }
+  ],
+  "chapters": [
+    {
+      "id": "A1-01",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-02",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-03",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-04",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-05",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-06",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-07",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-08",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-09",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-10",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-11",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-12",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-13",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-14",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-15",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-16",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-17",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-18",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-19",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-20",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-21",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-22",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-23",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-24",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-25",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-26",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-27",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-28",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-29",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-30",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-31",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-32",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A1-33",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-01",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-02",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-03",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-04",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-05",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-06",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-07",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-08",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-09",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-10",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-11",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-12",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-13",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-14",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-15",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-16",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-17",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-18",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-19",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-20",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-21",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-22",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-23",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-24",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-25",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-26",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-27",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-28",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-29",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-30",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-31",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-32",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-33",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-34",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-35",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-36",
+      "progression": true,
+      "contexts": true
+    },
+    {
+      "id": "A2-37",
+      "progression": true,
+      "contexts": true
+    }
+  ],
+  "practice": [
+    {
+      "id": "A1-01",
+      "parts": [
+        {
+          "i": 3,
+          "n": 143,
+          "authored": true
+        },
+        {
+          "i": 5,
+          "n": 398,
+          "authored": true
+        }
+      ]
+    },
+    {
+      "id": "A1-13",
+      "parts": [
+        {
+          "i": 3,
+          "n": 126,
+          "authored": true
+        },
+        {
+          "i": 5,
+          "n": 424,
+          "authored": true
+        }
+      ]
+    },
+    {
+      "id": "A2-06",
+      "parts": [
+        {
+          "i": 3,
+          "n": 121,
+          "authored": true
+        },
+        {
+          "i": 5,
+          "n": 249,
+          "authored": true
+        }
+      ]
+    },
+    {
+      "id": "A2-37",
+      "parts": [
+        {
+          "i": 3,
+          "n": 91,
+          "authored": true
+        },
+        {
+          "i": 5,
+          "n": 205,
+          "authored": true
+        }
+      ]
+    }
+  ]
+}

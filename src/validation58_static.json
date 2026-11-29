@@ -1,0 +1,13 @@
+{
+  "chapterOrder": true,
+  "chapterLexicalIds": true,
+  "routePlanningUnchanged": true,
+  "B1toC2ContentUnchanged": true,
+  "grammarIds": true,
+  "lexicalIds": true,
+  "otherDataIncludingLiteraryGamesUnchanged": true,
+  "onlyExpectedRuntimePatches": true,
+  "promotionCodeUnchanged": true,
+  "firebaseUnchanged": true,
+  "compactMatchesPWA": true
+}

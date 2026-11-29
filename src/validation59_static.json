@@ -1,0 +1,25 @@
+{
+  "notesUnchanged": true,
+  "nonB1B2ChaptersAndGrammarUnchanged": true,
+  "allLexicalIdsPreserved": true,
+  "grammarQuestionCountsPreserved": true,
+  "literaryGamesA1A2ContextsUnchanged": true,
+  "originalCodeUnchangedExceptVersionAndWrapper": true,
+  "nodeChecks": [
+    {
+      "script": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": 2,
+      "ok": true,
+      "error": ""
+    }
+  ]
+}

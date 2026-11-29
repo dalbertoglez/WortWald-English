@@ -1,0 +1,3630 @@
+{
+  "scope": "All 326 cultural records checked structurally; selective source verification and editorial additions, not a complete fact-check.",
+  "stats": {
+    "translationRepairs": 3,
+    "advancedReflections": 136,
+    "languageSections": 29,
+    "addedSourceLinks": 83,
+    "documentedSections": 86
+  },
+  "notes": 326,
+  "sectionsBefore": 699,
+  "sectionsAfter": 814,
+  "withSourcesBefore": 27,
+  "withSourcesAfter": 95,
+  "sourceReviewCounts": {
+    "pending": 231,
+    "targeted": 86,
+    "legacy": 9
+  },
+  "distinctCheckedURLs": 34,
+  "advancedSharedBackground": 136,
+  "perLevel": {
+    "A1": {
+      "notes": 33,
+      "targetedReferences": 5,
+      "sourcePending": 28,
+      "reflections": 0,
+      "languageSections": 11
+    },
+    "A2": {
+      "notes": 37,
+      "targetedReferences": 6,
+      "sourcePending": 31,
+      "reflections": 0,
+      "languageSections": 6
+    },
+    "B1": {
+      "notes": 45,
+      "targetedReferences": 7,
+      "sourcePending": 38,
+      "reflections": 0,
+      "languageSections": 7
+    },
+    "B2": {
+      "notes": 75,
+      "targetedReferences": 24,
+      "sourcePending": 48,
+      "reflections": 0,
+      "languageSections": 5
+    },
+    "C1": {
+      "notes": 68,
+      "targetedReferences": 22,
+      "sourcePending": 43,
+      "reflections": 68,
+      "languageSections": 0
+    },
+    "C2": {
+      "notes": 68,
+      "targetedReferences": 22,
+      "sourcePending": 43,
+      "reflections": 68,
+      "languageSections": 0
+    }
+  },
+  "items": [
+    {
+      "id": "A1-01",
+      "title": "Meeting people in Britain",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-02",
+      "title": "Terraced houses and family life",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-03",
+      "title": "Pounds, pence and market stalls",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Bank of England · Decimalisation",
+          "url": "https://www.bankofengland.co.uk/education/education-resources/shillings-to-pounds-converter",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-04",
+      "title": "A working day and the history of the clock",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-05",
+      "title": "Tea and changing British food",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-06",
+      "title": "Finding your way in York",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-07",
+      "title": "School uniforms and everyday clothes",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Department for Education · School uniforms (England)",
+          "url": "https://www.gov.uk/government/publications/school-uniform",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-08",
+      "title": "A room of one's own",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-09",
+      "title": "The British school day",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-10",
+      "title": "Calendars, bank holidays and seasons",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Bank holidays",
+          "url": "https://www.gov.uk/bank-holidays",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-11",
+      "title": "Greenwich and the time on a timetable",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Royal Museums Greenwich · Airy Transit Circle",
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/airy-transit-circle-telescope",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-12",
+      "title": "Cafés, tea rooms and ordering politely",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-13",
+      "title": "Orchards, allotments and local produce",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-14",
+      "title": "Buses, railways and the Underground",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-15",
+      "title": "Rain, sunshine and British small talk",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-16",
+      "title": "Saturday sport and local clubs",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-17",
+      "title": "Pets and the role of animal charities",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-18",
+      "title": "The body in everyday and medical English",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-19",
+      "title": "Walking, parks and public health",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-20",
+      "title": "Public parks and shared spaces",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-21",
+      "title": "The kitchen as a place of change",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-22",
+      "title": "Jobs in a changing town",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-23",
+      "title": "A night in a British guesthouse",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-24",
+      "title": "Telephone boxes and changing communication",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-25",
+      "title": "Clubs, hobbies and community learning",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Local library services",
+          "url": "https://www.gov.uk/local-library-services",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A1-26",
+      "title": "Songs, choirs and expressing feelings",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-27",
+      "title": "Weekends, Sunday lunch and leisure",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-28",
+      "title": "Birthdays, cards and celebrations",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-29",
+      "title": "Farms, hedgerows and country life",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-30",
+      "title": "A holiday by the sea",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-31",
+      "title": "Packing for a railway holiday",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A1-32",
+      "title": "Reading signs in shared places",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-01",
+      "title": "The British tradition of short breaks",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-02",
+      "title": "The GP surgery and community pharmacies",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "NHS England · NHS milestones",
+          "url": "https://www.england.nhs.uk/about/nhs-history/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-03",
+      "title": "The invitation and the reply",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-04",
+      "title": "Housing types and regional differences",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-05",
+      "title": "Adult education and learning beyond school",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-06",
+      "title": "Restaurant service and resolving a problem",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-07",
+      "title": "Housework and domestic technology",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-08",
+      "title": "Town centres and pedestrian streets",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-09",
+      "title": "Descriptions, portraits and first impressions",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-10",
+      "title": "Family albums and oral history",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-11",
+      "title": "From mail-order catalogues to online shopping",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-12",
+      "title": "Festivals in the four nations",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Bank holidays",
+          "url": "https://www.gov.uk/bank-holidays",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-13",
+      "title": "Libraries, councils and local services",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Local library services",
+          "url": "https://www.gov.uk/local-library-services",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 2,
+      "reflection": null
+    },
+    {
+      "id": "A2-14",
+      "title": "The cinema as a shared experience",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-15",
+      "title": "Everyday inventions and digital life",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-16",
+      "title": "Food, migration and the British table",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-17",
+      "title": "Villages, farms and rural services",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-18",
+      "title": "School projects and the museum visit",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-19",
+      "title": "The Shipping Forecast and the radio",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Met Office · Origins of the Shipping Forecast",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history/tragedy-and-warnings-the-origins-of-the-shipping-forecast",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-20",
+      "title": "Airports and the language of international travel",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-21",
+      "title": "Changing patterns of work and daily habits",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-22",
+      "title": "Consumer choice and the high street",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Returns and refunds",
+          "url": "https://www.gov.uk/accepting-returns-and-giving-refunds?trk=article-ssr-frontend-pulse_little-text-block",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-23",
+      "title": "Asking for help in public places",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-24",
+      "title": "The difference between rules and advice",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-25",
+      "title": "Qualifications, awards and personal achievement",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-26",
+      "title": "Friendship and the language of disagreement",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-27",
+      "title": "Renting a home and reading a tenancy document",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Renters’ Rights Act overview (England)",
+          "url": "https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-28",
+      "title": "Social media and digital identity",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-29",
+      "title": "Customer service and the written record",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-30",
+      "title": "Public speaking in the community",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-31",
+      "title": "Workplace conventions and the team",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-32",
+      "title": "Community sport and fitness centres",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-33",
+      "title": "Appointments and patient information",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-34",
+      "title": "Distance learning before and after the internet",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "A2-35",
+      "title": "Railway disruption and public information",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-36",
+      "title": "Nature reserves and watching wildlife",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-01",
+      "title": "Community centres and the culture of volunteering",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Volunteer opportunities",
+          "url": "https://www.gov.uk/volunteering",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-02",
+      "title": "A Victorian town through its buildings",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Historic England · Conservation areas",
+          "url": "https://historicengland.org.uk/advice/planning/conservation-areas/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-03",
+      "title": "Responsible visitors in historic places",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-04",
+      "title": "Cooperation and decision-making at work",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-05",
+      "title": "The headline and the historical source",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-06",
+      "title": "Second-hand bicycles and repair culture",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-07",
+      "title": "Education and the many routes into a career",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Apprenticeships · Skills for Careers",
+          "url": "https://www.skillsforcareers.education.gov.uk/pages/training-choice/apprenticeships",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-08",
+      "title": "Relationships and the changing household",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-09",
+      "title": "The social history of healthy living",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-10",
+      "title": "Lost property and the public railway",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-11",
+      "title": "Broadcasting and the way audiences receive information",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-12",
+      "title": "Protecting landscapes used by people",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-13",
+      "title": "Public safety and the distinction between accusation and fact",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-14",
+      "title": "Student accommodation and international campus life",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-15",
+      "title": "Weddings, ceremonies and family traditions",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-16",
+      "title": "Department stores and the changing consumer",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Returns and refunds",
+          "url": "https://www.gov.uk/accepting-returns-and-giving-refunds?trk=article-ssr-frontend-pulse_little-text-block",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-17",
+      "title": "The language of British workplace correspondence",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-18",
+      "title": "Charities, shops and voluntary organisations",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "National Careers Service · Volunteering advice",
+          "url": "https://nationalcareers.service.gov.uk/careers-advice/advice-on-volunteering/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-19",
+      "title": "Seasonal work and first job applications",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-20",
+      "title": "Housing, local government and settling into a town",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-21",
+      "title": "Charity runs and participation in sport",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-22",
+      "title": "Local tennis courts and football pitches",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-23",
+      "title": "Food choices, advertising and household budgets",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-24",
+      "title": "The public library as a civic institution",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Libraries as a statutory service",
+          "url": "https://www.gov.uk/government/publications/guidance-on-libraries-as-a-statutory-service/libraries-as-a-statutory-service",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-25",
+      "title": "Language exchange and the diversity of British English",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-26",
+      "title": "Music scenes and the identity of cities",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-27",
+      "title": "Film criticism and different kinds of audience",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-28",
+      "title": "Travel writing and the journeys people remember",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-29",
+      "title": "Debating societies and public speaking",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-30",
+      "title": "Festivals, heritage and community identity",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-31",
+      "title": "Public rules, conventions and the meaning of fairness",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-32",
+      "title": "Working weeks, calendars and coordination",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Bank holidays",
+          "url": "https://www.gov.uk/bank-holidays",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-33",
+      "title": "Work-life balance and the language of wellbeing",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-34",
+      "title": "The internet and the changing public conversation",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-35",
+      "title": "Local climate action and the legacy of industry",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-36",
+      "title": "Reading groups and the life of books",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-37",
+      "title": "Photography as a record of a journey",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-38",
+      "title": "The public laboratory and scientific exhibitions",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-39",
+      "title": "Telephone networks and choosing a service",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-40",
+      "title": "Live music and the work behind a festival",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-41",
+      "title": "Living abroad and negotiating belonging",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-42",
+      "title": "Airline disruption and the passenger's journey",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B1-43",
+      "title": "Museums and the public interpretation of art",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-44",
+      "title": "Household waste, recycling and the history of energy use",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-01",
+      "title": "The NHS and the culture of clinical care",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "NHS England · NHS milestones",
+          "url": "https://www.england.nhs.uk/about/nhs-history/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-02",
+      "title": "From specimens to public confidence",
+      "sourceReview": "legacy",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-03",
+      "title": "Penicillin and the history of microbiology",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Science Museum Group · Penicillin and the museum collection",
+          "url": "https://blog.sciencemuseum.org.uk/adopt-an-object-trail/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-04",
+      "title": "The double helix and the ownership of discovery",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "King’s College London · Rosalind Franklin",
+          "url": "https://www.kcl.ac.uk/people/rosalind-franklin",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-05",
+      "title": "William Harvey and the heart as a pump",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Royal College of Physicians Museum · Harvey and circulation",
+          "url": "https://history.rcp.ac.uk/exhibitions/past-exhibitions/ceaseless-motion-experimentations-circulation",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-06",
+      "title": "Chemists, medicines and public trust",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "MHRA · Medicines packaging and patient leaflets",
+          "url": "https://www.gov.uk/guidance/medicines-packaging-labelling-and-patient-information-leaflets",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-07",
+      "title": "John Snow and the public health map",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-08",
+      "title": "Darwin, fieldwork and conservation",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Natural History Museum · Natural selection",
+          "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-09",
+      "title": "From Georgian streets to adaptive reuse",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Historic England · Conservation areas",
+          "url": "https://historicengland.org.uk/advice/planning/conservation-areas/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-10",
+      "title": "Archaeology and the stories beneath the ground",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-11",
+      "title": "Wimbledon and the language of tennis",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Wimbledon · History",
+          "url": "https://www.wimbledon.com/en_GB/about/history",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-12",
+      "title": "Basketball, from the gym to global culture",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Naismith Basketball Hall of Fame · James Naismith",
+          "url": "https://www.hoophall.com/hall-of-famers/james-naismith",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-13",
+      "title": "Football clubs and local belonging",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "The Football Association · History",
+          "url": "https://www.thefa.com/about-football-association/who-we-are/history",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-14",
+      "title": "The British seaside, work and holidays",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-15",
+      "title": "The right to roam and British hillwalking",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Access land (England)",
+          "url": "https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam",
+          "checkedOn": "2026-11-29"
+        },
+        {
+          "label": "NatureScot · Access rights in Scotland",
+          "url": "https://www.nature.scot/enjoying-outdoors/your-access-rights",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-16",
+      "title": "Belief and public life in Britain",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-17",
+      "title": "The making of the United Kingdom",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "UK Parliament · Act of Union 1707",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-18",
+      "title": "Alan Turing and the public imagination of AI",
+      "sourceReview": "legacy",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-19",
+      "title": "Computing and the birth of the Web",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "CERN · The birth of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-20",
+      "title": "Courts, juries and the language of justice",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-21",
+      "title": "FitzRoy and Britain's weather forecasts",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Met Office · History of the Shipping Forecast",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history/tragedy-and-warnings-the-origins-of-the-shipping-forecast",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-22",
+      "title": "Roads, driving and the British Highway Code",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Highway Code introduction",
+          "url": "https://www.gov.uk/guidance/the-highway-code/introduction",
+          "checkedOn": "2026-11-29"
+        },
+        {
+          "label": "nidirect · Northern Ireland Highway Code",
+          "url": "https://www.nidirect.gov.uk/articles/highway-code",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-23",
+      "title": "From the Grand Tour to responsible tourism",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-24",
+      "title": "Anatomy in the museum and the medical school",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-25",
+      "title": "Clean air and respiratory health",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-26",
+      "title": "The brain, language and the history of neuroscience",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-27",
+      "title": "Jenner and the social history of vaccination",
+      "sourceReview": "legacy",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-28",
+      "title": "Mental health, institutions and changing language",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-29",
+      "title": "Kew, gardens and the movement of plants",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-30",
+      "title": "Natural history and the public understanding of animals",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-31",
+      "title": "Chemistry, industry and the Royal Institution",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-32",
+      "title": "Newton, Faraday and scientific demonstration",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-33",
+      "title": "Greenwich, time and the exploration of space",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Royal Museums Greenwich · Airy Transit Circle",
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/airy-transit-circle-telescope",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-34",
+      "title": "Deep time and Britain's geological landscapes",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-35",
+      "title": "Climate science and the public debate on change",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "IPCC · AR6 Synthesis Report (2023)",
+          "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-36",
+      "title": "Programming as a shared craft",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-37",
+      "title": "Privacy and the culture of digital security",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-38",
+      "title": "Statistics in public life: Florence Nightingale and beyond",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-39",
+      "title": "Markets and the language of political economy",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-40",
+      "title": "Banks, money and the City of London",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Bank of England · Decimalisation",
+          "url": "https://www.bankofengland.co.uk/education/education-resources/shillings-to-pounds-converter",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-41",
+      "title": "Companies, accounts and responsibility",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-42",
+      "title": "Common law, contracts and everyday agreements",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-43",
+      "title": "Parliament, elections and devolution",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "House of Commons Library · Introduction to devolution",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8599/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-44",
+      "title": "Diplomacy, the Commonwealth and international English",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-45",
+      "title": "Ancient worlds in British museum collections",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-46",
+      "title": "Industrialisation and the remaking of societies",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-47",
+      "title": "The English novel and the reading public",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-48",
+      "title": "Shakespeare, the stage and poetic traditions",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "British Library · First Folio archive record",
+          "url": "https://searcharchives.bl.uk/catalog/041-001578118",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-49",
+      "title": "Public art, galleries and curatorial choices",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-50",
+      "title": "Concert halls, popular music and collective listening",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-51",
+      "title": "British cinema, television and screen storytelling",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-52",
+      "title": "Newspapers, broadcasting and public evidence",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-53",
+      "title": "Universities and academic communities",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-54",
+      "title": "Work, apprenticeships and career paths",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Skills for Careers · Apprenticeships",
+          "url": "https://www.skillsforcareers.education.gov.uk/pages/training-choice/apprenticeships",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-55",
+      "title": "Recipes as records of everyday history",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-56",
+      "title": "Food labels, nutrition and the politics of the table",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Food Standards Agency · Food allergen labelling guidance",
+          "url": "https://www.gov.uk/government/publications/food-allergen-labelling-and-information-requirements-technical-guidance",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-57",
+      "title": "Inns, hotels and the changing idea of hospitality",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-58",
+      "title": "Brunel and the infrastructures of everyday life",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-59",
+      "title": "Garden cities, housing and the public realm",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-60",
+      "title": "Coal, electricity and energy transitions",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-61",
+      "title": "Water, sanitation and public infrastructure",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-62",
+      "title": "Factories, warehouses and the movement of goods",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-63",
+      "title": "Swimming, athletics and public sporting spaces",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-64",
+      "title": "The bicycle as transport and competitive sport",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-65",
+      "title": "Rugby, cricket and different sporting traditions",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-66",
+      "title": "Veterinary medicine and animal welfare",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-67",
+      "title": "Ports, airports and international mobility",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-68",
+      "title": "Migration, belonging and the diversity of English",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": null
+    },
+    {
+      "id": "B2-69",
+      "title": "Englishes around the world",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "C1-01",
+      "title": "The NHS and the culture of clinical care",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "NHS England · NHS milestones",
+          "url": "https://www.england.nhs.uk/about/nhs-history/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How can a patient question a diagnosis without appearing to reject professional advice?",
+        "es": "¿Cómo puede un paciente cuestionar un diagnóstico sin parecer que rechaza el consejo profesional?"
+      }
+    },
+    {
+      "id": "C1-02",
+      "title": "From specimens to public confidence",
+      "sourceReview": "legacy",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What can a museum specimen reveal that a written description cannot?",
+        "es": "¿Qué puede revelar un espécimen de museo que no revele una descripción escrita?"
+      }
+    },
+    {
+      "id": "C1-03",
+      "title": "Penicillin and the history of microbiology",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Science Museum Group · Penicillin and the museum collection",
+          "url": "https://blog.sciencemuseum.org.uk/adopt-an-object-trail/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Explain why resistant bacteria and a resistant patient are different descriptions.",
+        "es": "Explica por qué bacterias resistentes y un paciente resistente son descripciones distintas."
+      }
+    },
+    {
+      "id": "C1-04",
+      "title": "The double helix and the ownership of discovery",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "King’s College London · Rosalind Franklin",
+          "url": "https://www.kcl.ac.uk/people/rosalind-franklin",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Distinguish between producing evidence and interpreting it in a scientific collaboration.",
+        "es": "Distingue entre producir pruebas e interpretarlas en una colaboración científica."
+      }
+    },
+    {
+      "id": "C1-05",
+      "title": "William Harvey and the heart as a pump",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Royal College of Physicians Museum · Harvey and circulation",
+          "url": "https://history.rcp.ac.uk/exhibitions/past-exhibitions/ceaseless-motion-experimentations-circulation",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Why might an experiment challenge an authoritative medical textbook?",
+        "es": "¿Por qué podría un experimento cuestionar un manual médico autorizado?"
+      }
+    },
+    {
+      "id": "C1-06",
+      "title": "Chemists, medicines and public trust",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "MHRA · Medicines packaging and patient leaflets",
+          "url": "https://www.gov.uk/guidance/medicines-packaging-labelling-and-patient-information-leaflets",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Rewrite a technical description of a medicine for a non-specialist without giving treatment advice.",
+        "es": "Reformula una descripción técnica de un medicamento para un no especialista sin dar consejos terapéuticos."
+      }
+    },
+    {
+      "id": "C1-07",
+      "title": "John Snow and the public health map",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why might a disease map need evidence about the local water supply to support its interpretation?",
+        "es": "¿Por qué podría un mapa de enfermedades necesitar pruebas sobre el suministro local de agua para respaldar su interpretación?"
+      }
+    },
+    {
+      "id": "C1-08",
+      "title": "Darwin, fieldwork and conservation",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Natural History Museum · Natural selection",
+          "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Explain the difference between adaptation in a population and a change during one animal's lifetime.",
+        "es": "Explica la diferencia entre adaptación en una población y cambio durante la vida de un animal."
+      }
+    },
+    {
+      "id": "C1-09",
+      "title": "From Georgian streets to adaptive reuse",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Historic England · Conservation areas",
+          "url": "https://historicengland.org.uk/advice/planning/conservation-areas/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Which features of a historic building might be kept when its use changes?",
+        "es": "¿Qué elementos de un edificio histórico podrían conservarse cuando cambia su uso?"
+      }
+    },
+    {
+      "id": "C1-10",
+      "title": "Archaeology and the stories beneath the ground",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can the position of an archaeological find help explain its original use?",
+        "es": "¿Cómo puede la posición de un hallazgo arqueológico ayudar a explicar su uso original?"
+      }
+    },
+    {
+      "id": "C1-11",
+      "title": "Wimbledon and the language of tennis",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Wimbledon · History",
+          "url": "https://www.wimbledon.com/en_GB/about/history",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Compare the experience of watching a tennis match on grass with reading a report of it.",
+        "es": "Compara la experiencia de ver un partido de tenis sobre hierba con leer una crónica del mismo."
+      }
+    },
+    {
+      "id": "C1-12",
+      "title": "Basketball, from the gym to global culture",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Naismith Basketball Hall of Fame · James Naismith",
+          "url": "https://www.hoophall.com/hall-of-famers/james-naismith",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Why can the rules of a game make it easier for players from different backgrounds to cooperate?",
+        "es": "¿Por qué pueden las reglas de un juego facilitar la cooperación entre jugadores de orígenes distintos?"
+      }
+    },
+    {
+      "id": "C1-13",
+      "title": "Football clubs and local belonging",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "The Football Association · History",
+          "url": "https://www.thefa.com/about-football-association/who-we-are/history",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Distinguish supporting a local club from simply following a successful team.",
+        "es": "Distingue apoyar a un club local de limitarse a seguir a un equipo exitoso."
+      }
+    },
+    {
+      "id": "C1-14",
+      "title": "The British seaside, work and holidays",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What might an old seaside postcard tell us about the holidays people could afford?",
+        "es": "¿Qué podría decirnos una postal antigua de la costa sobre las vacaciones que la gente podía permitirse?"
+      }
+    },
+    {
+      "id": "C1-15",
+      "title": "The right to roam and British hillwalking",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Access land (England)",
+          "url": "https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam",
+          "checkedOn": "2026-11-29"
+        },
+        {
+          "label": "NatureScot · Access rights in Scotland",
+          "url": "https://www.nature.scot/enjoying-outdoors/your-access-rights",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Why is a map of walking routes not sufficient evidence that all the routes are publicly accessible?",
+        "es": "¿Por qué no basta un mapa de rutas para demostrar que todas son de acceso público?"
+      }
+    },
+    {
+      "id": "C1-16",
+      "title": "Belief and public life in Britain",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish a religious tradition from a person's own beliefs.",
+        "es": "Distingue una tradición religiosa de las creencias personales de alguien."
+      }
+    },
+    {
+      "id": "C1-17",
+      "title": "The making of the United Kingdom",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "UK Parliament · Act of Union 1707",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Why should a historian date the expression United Kingdom when describing a political union?",
+        "es": "¿Por qué debe un historiador fechar la expresión Reino Unido al describir una unión política?"
+      }
+    },
+    {
+      "id": "C1-18",
+      "title": "Alan Turing and the public imagination of AI",
+      "sourceReview": "legacy",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish a historical computing achievement from a modern claim about artificial intelligence.",
+        "es": "Distingue un logro informático histórico de una afirmación moderna sobre inteligencia artificial."
+      }
+    },
+    {
+      "id": "C1-19",
+      "title": "Computing and the birth of the Web",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "CERN · The birth of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Explain why a web page, its server and the internet are not interchangeable terms.",
+        "es": "Explica por qué una página web, su servidor e internet no son términos intercambiables."
+      }
+    },
+    {
+      "id": "C1-20",
+      "title": "Courts, juries and the language of justice",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Explain the difference between a witness's statement and a court's finding.",
+        "es": "Explica la diferencia entre la declaración de un testigo y una conclusión judicial."
+      }
+    },
+    {
+      "id": "C1-21",
+      "title": "FitzRoy and Britain's weather forecasts",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Met Office · History of the Shipping Forecast",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history/tragedy-and-warnings-the-origins-of-the-shipping-forecast",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Compare the purpose of a forecast with that of a retrospective weather report.",
+        "es": "Compara la finalidad de una previsión con la de un informe meteorológico retrospectivo."
+      }
+    },
+    {
+      "id": "C1-22",
+      "title": "Roads, driving and the British Highway Code",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Highway Code introduction",
+          "url": "https://www.gov.uk/guidance/the-highway-code/introduction",
+          "checkedOn": "2026-11-29"
+        },
+        {
+          "label": "nidirect · Northern Ireland Highway Code",
+          "url": "https://www.nidirect.gov.uk/articles/highway-code",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Distinguish a legal requirement in a road code from a recommendation about safe behaviour.",
+        "es": "Distingue una exigencia jurídica de una recomendación sobre comportamiento seguro en un código de circulación."
+      }
+    },
+    {
+      "id": "C1-23",
+      "title": "From the Grand Tour to responsible tourism",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What difference is there between a travel account written by a visitor and one written by a resident?",
+        "es": "¿Qué diferencia hay entre un relato de viaje escrito por un visitante y uno escrito por un residente?"
+      }
+    },
+    {
+      "id": "C1-24",
+      "title": "Anatomy in the museum and the medical school",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can anatomical illustrations help students interpret unfamiliar terms?",
+        "es": "¿Cómo pueden ayudar las ilustraciones anatómicas a interpretar términos desconocidos?"
+      }
+    },
+    {
+      "id": "C1-25",
+      "title": "Clean air and respiratory health",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish smoke visible in a historic photograph from evidence of measured pollution exposure.",
+        "es": "Distingue el humo visible en una fotografía histórica de las pruebas de exposición medida a contaminación."
+      }
+    },
+    {
+      "id": "C1-26",
+      "title": "The brain, language and the history of neuroscience",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why is a neurological case study not necessarily representative of all language users?",
+        "es": "¿Por qué no representa necesariamente un caso neurológico a todos los hablantes?"
+      }
+    },
+    {
+      "id": "C1-27",
+      "title": "Jenner and the social history of vaccination",
+      "sourceReview": "legacy",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish the history of an early vaccine from contemporary guidance about vaccination.",
+        "es": "Distingue la historia de una vacuna temprana de las recomendaciones actuales sobre vacunación."
+      }
+    },
+    {
+      "id": "C1-28",
+      "title": "Mental health, institutions and changing language",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why might older institutional records use terms no longer considered appropriate for mental health?",
+        "es": "¿Por qué pueden los registros institucionales antiguos utilizar términos hoy inadecuados sobre salud mental?"
+      }
+    },
+    {
+      "id": "C1-29",
+      "title": "Kew, gardens and the movement of plants",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What information about a plant might its scientific label and its local name each provide?",
+        "es": "¿Qué información sobre una planta pueden aportar su etiqueta científica y su nombre local?"
+      }
+    },
+    {
+      "id": "C1-30",
+      "title": "Natural history and the public understanding of animals",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why does observing an animal in captivity not necessarily reveal its behaviour in the wild?",
+        "es": "¿Por qué observar un animal en cautividad no revela necesariamente su comportamiento en libertad?"
+      }
+    },
+    {
+      "id": "C1-31",
+      "title": "Chemistry, industry and the Royal Institution",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Compare the aim of a public chemistry demonstration with the aim of a laboratory investigation.",
+        "es": "Compara la finalidad de una demostración pública de química con la de una investigación de laboratorio."
+      }
+    },
+    {
+      "id": "C1-32",
+      "title": "Newton, Faraday and scientific demonstration",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What makes a scientific demonstration different from a proof that a theory is universally valid?",
+        "es": "¿Qué diferencia una demostración científica de una prueba de validez universal de una teoría?"
+      }
+    },
+    {
+      "id": "C1-33",
+      "title": "Greenwich, time and the exploration of space",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Royal Museums Greenwich · Airy Transit Circle",
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/airy-transit-circle-telescope",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Why would railway timetables benefit from an agreed time standard?",
+        "es": "¿Por qué se beneficiarían los horarios ferroviarios de una referencia horaria común?"
+      }
+    },
+    {
+      "id": "C1-34",
+      "title": "Deep time and Britain's geological landscapes",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What might a rock layer reveal about a landscape that is invisible on a modern street map?",
+        "es": "¿Qué puede revelar un estrato rocoso sobre un paisaje que no muestra un plano urbano moderno?"
+      }
+    },
+    {
+      "id": "C1-35",
+      "title": "Climate science and the public debate on change",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "IPCC · AR6 Synthesis Report (2023)",
+          "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Distinguish a report of one storm from a study of long-term climate trends.",
+        "es": "Distingue una noticia sobre una tormenta de un estudio de tendencias climáticas a largo plazo."
+      }
+    },
+    {
+      "id": "C1-36",
+      "title": "Programming as a shared craft",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why might a code comment be more useful if it explains a decision rather than repeating an instruction?",
+        "es": "¿Por qué puede ser más útil un comentario de código si explica una decisión en lugar de repetir una instrucción?"
+      }
+    },
+    {
+      "id": "C1-37",
+      "title": "Privacy and the culture of digital security",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish permission to access information from permission to publish it.",
+        "es": "Distingue el permiso para acceder a información del permiso para publicarla."
+      }
+    },
+    {
+      "id": "C1-38",
+      "title": "Statistics in public life: Florence Nightingale and beyond",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Explain why a chart should identify the population and time period represented.",
+        "es": "Explica por qué un gráfico debe identificar población y periodo representados."
+      }
+    },
+    {
+      "id": "C1-39",
+      "title": "Markets and the language of political economy",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish the price of a good from an argument about its social value.",
+        "es": "Distingue el precio de un bien de un argumento sobre su valor social."
+      }
+    },
+    {
+      "id": "C1-40",
+      "title": "Banks, money and the City of London",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Bank of England · Decimalisation",
+          "url": "https://www.bankofengland.co.uk/education/education-resources/shillings-to-pounds-converter",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Why should a historic ledger be interpreted using its contemporary currency and accounting conventions?",
+        "es": "¿Por qué debe interpretarse un libro contable histórico según su moneda y convenciones contables contemporáneas?"
+      }
+    },
+    {
+      "id": "C1-41",
+      "title": "Companies, accounts and responsibility",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish a company's reported profit from the cash it has available at a particular moment.",
+        "es": "Distingue el beneficio declarado de una empresa del efectivo disponible en un momento concreto."
+      }
+    },
+    {
+      "id": "C1-42",
+      "title": "Common law, contracts and everyday agreements",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why does a contractual clause need to identify who is responsible for a particular obligation?",
+        "es": "¿Por qué debe una cláusula contractual identificar a quién corresponde una obligación?"
+      }
+    },
+    {
+      "id": "C1-43",
+      "title": "Parliament, elections and devolution",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "House of Commons Library · Introduction to devolution",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8599/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Why should a news report distinguish the UK Parliament from a devolved legislature?",
+        "es": "¿Por qué debe una noticia distinguir el Parlamento británico de un parlamento autonómico?"
+      }
+    },
+    {
+      "id": "C1-44",
+      "title": "Diplomacy, the Commonwealth and international English",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish a diplomatic declaration from a legally enforceable international commitment.",
+        "es": "Distingue una declaración diplomática de un compromiso internacional jurídicamente exigible."
+      }
+    },
+    {
+      "id": "C1-45",
+      "title": "Ancient worlds in British museum collections",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why does a museum object's route from excavation to exhibition matter?",
+        "es": "¿Por qué importa el recorrido de un objeto de museo desde su excavación hasta su exposición?"
+      }
+    },
+    {
+      "id": "C1-46",
+      "title": "Industrialisation and the remaking of societies",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Compare a factory owner's description of industrialisation with a worker's possible perspective.",
+        "es": "Compara la descripción de la industrialización de un propietario con la posible perspectiva de un trabajador."
+      }
+    },
+    {
+      "id": "C1-47",
+      "title": "The English novel and the reading public",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can free indirect discourse make a narrator's apparent opinion difficult to separate from a character's?",
+        "es": "¿Cómo puede el estilo indirecto libre dificultar distinguir la aparente opinión del narrador de la del personaje?"
+      }
+    },
+    {
+      "id": "C1-48",
+      "title": "Shakespeare, the stage and poetic traditions",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "British Library · First Folio archive record",
+          "url": "https://searcharchives.bl.uk/catalog/041-001578118",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "What changes when a line of verse is performed aloud rather than read silently?",
+        "es": "¿Qué cambia cuando un verso se representa en voz alta en lugar de leerse en silencio?"
+      }
+    },
+    {
+      "id": "C1-49",
+      "title": "Public art, galleries and curatorial choices",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How does the wording of a gallery label influence what visitors notice in a painting?",
+        "es": "¿Cómo influye el texto de una cartela en lo que los visitantes observan de un cuadro?"
+      }
+    },
+    {
+      "id": "C1-50",
+      "title": "Concert halls, popular music and collective listening",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What difference does the venue make to the experience of listening to live music?",
+        "es": "¿Qué diferencia aporta el recinto a la experiencia de escuchar música en directo?"
+      }
+    },
+    {
+      "id": "C1-51",
+      "title": "British cinema, television and screen storytelling",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Compare the information available to a viewer in a film with information given by its narrator.",
+        "es": "Compara la información disponible para el espectador con la que ofrece el narrador de una película."
+      }
+    },
+    {
+      "id": "C1-52",
+      "title": "Newspapers, broadcasting and public evidence",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish a reporter's observation from an editorial judgement.",
+        "es": "Distingue la observación de un periodista de un juicio editorial."
+      }
+    },
+    {
+      "id": "C1-53",
+      "title": "Universities and academic communities",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why might conventions for acknowledging sources differ between academic disciplines?",
+        "es": "¿Por qué pueden variar las convenciones de atribución de fuentes entre disciplinas académicas?"
+      }
+    },
+    {
+      "id": "C1-54",
+      "title": "Work, apprenticeships and career paths",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Skills for Careers · Apprenticeships",
+          "url": "https://www.skillsforcareers.education.gov.uk/pages/training-choice/apprenticeships",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Distinguish a qualification, practical experience and an employer's assessment of competence.",
+        "es": "Distingue una titulación, experiencia práctica y evaluación de competencias por un empleador."
+      }
+    },
+    {
+      "id": "C1-55",
+      "title": "Recipes as records of everyday history",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What could a handwritten recipe reveal about household resources and habits?",
+        "es": "¿Qué puede revelar una receta manuscrita sobre recursos y hábitos domésticos?"
+      }
+    },
+    {
+      "id": "C1-56",
+      "title": "Food labels, nutrition and the politics of the table",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Food Standards Agency · Food allergen labelling guidance",
+          "url": "https://www.gov.uk/government/publications/food-allergen-labelling-and-information-requirements-technical-guidance",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Why is a stated serving size not necessarily the quantity a person actually eats?",
+        "es": "¿Por qué una ración indicada no equivale necesariamente a la cantidad que se consume?"
+      }
+    },
+    {
+      "id": "C1-57",
+      "title": "Inns, hotels and the changing idea of hospitality",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What might an old guest register tell us about patterns of travel?",
+        "es": "¿Qué puede decirnos un registro antiguo de huéspedes sobre pautas de viaje?"
+      }
+    },
+    {
+      "id": "C1-58",
+      "title": "Brunel and the infrastructures of everyday life",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why is a bridge both an engineering structure and a part of social infrastructure?",
+        "es": "¿Por qué es un puente tanto una estructura de ingeniería como parte de la infraestructura social?"
+      }
+    },
+    {
+      "id": "C1-59",
+      "title": "Garden cities, housing and the public realm",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might the layout of a neighbourhood influence access to everyday services?",
+        "es": "¿Cómo puede influir el trazado de un barrio en el acceso a servicios cotidianos?"
+      }
+    },
+    {
+      "id": "C1-60",
+      "title": "Coal, electricity and energy transitions",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish the source of electricity from the infrastructure that delivers it.",
+        "es": "Distingue la fuente de electricidad de la infraestructura que la distribuye."
+      }
+    },
+    {
+      "id": "C1-61",
+      "title": "Water, sanitation and public infrastructure",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why does the presence of a water pipe not by itself establish the safety of a water supply?",
+        "es": "¿Por qué la presencia de una tubería no demuestra por sí sola la seguridad del suministro de agua?"
+      }
+    },
+    {
+      "id": "C1-62",
+      "title": "Factories, warehouses and the movement of goods",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish a product's place of manufacture from the places through which it travels.",
+        "es": "Distingue el lugar de fabricación de un producto de los lugares por los que pasa."
+      }
+    },
+    {
+      "id": "C1-63",
+      "title": "Swimming, athletics and public sporting spaces",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can the design of a public sports facility encourage or discourage participation?",
+        "es": "¿Cómo puede el diseño de una instalación deportiva pública fomentar o desalentar la participación?"
+      }
+    },
+    {
+      "id": "C1-64",
+      "title": "The bicycle as transport and competitive sport",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why might an everyday cyclist and a professional competitor judge the same road differently?",
+        "es": "¿Por qué pueden un ciclista cotidiano y un profesional valorar de modo diferente una misma carretera?"
+      }
+    },
+    {
+      "id": "C1-65",
+      "title": "Rugby, cricket and different sporting traditions",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How do unfamiliar rules affect a new spectator's interpretation of a cricket or rugby match?",
+        "es": "¿Cómo afectan las reglas desconocidas a la interpretación de un partido de críquet o rugby por un nuevo espectador?"
+      }
+    },
+    {
+      "id": "C1-66",
+      "title": "Veterinary medicine and animal welfare",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish an owner's account of an animal's behaviour from a veterinary assessment.",
+        "es": "Distingue el relato del dueño sobre la conducta de un animal de una evaluación veterinaria."
+      }
+    },
+    {
+      "id": "C1-67",
+      "title": "Ports, airports and international mobility",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What can a port's passenger records tell us that a map of shipping routes cannot?",
+        "es": "¿Qué pueden decirnos los registros de pasajeros de un puerto que no muestra un mapa de rutas marítimas?"
+      }
+    },
+    {
+      "id": "C1-68",
+      "title": "Migration, belonging and the diversity of English",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might a multilingual speaker choose different varieties of English in different settings?",
+        "es": "¿Cómo puede un hablante multilingüe elegir variedades distintas del inglés según el entorno?"
+      }
+    },
+    {
+      "id": "C2-01",
+      "title": "The NHS and the culture of clinical care",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "NHS England · NHS milestones",
+          "url": "https://www.england.nhs.uk/about/nhs-history/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Compare a discharge summary written for a clinician with one addressed to a patient. Which distinctions must survive the change of register?",
+        "es": "Compara un informe de alta dirigido a un profesional con otro dirigido al paciente. ¿Qué distinciones deben conservarse al cambiar de registro?"
+      }
+    },
+    {
+      "id": "C2-02",
+      "title": "From specimens to public confidence",
+      "sourceReview": "legacy",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might a collection communicate uncertainty about the origin or identification of an object without undermining public trust?",
+        "es": "¿Cómo podría una colección comunicar incertidumbre sobre el origen o identificación de un objeto sin socavar la confianza pública?"
+      }
+    },
+    {
+      "id": "C2-03",
+      "title": "Penicillin and the history of microbiology",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Science Museum Group · Penicillin and the museum collection",
+          "url": "https://blog.sciencemuseum.org.uk/adopt-an-object-trail/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How might a museum balance the success of antibiotics with the history of resistance, without implying that one cancels the other?",
+        "es": "¿Cómo podría un museo equilibrar el éxito de los antibióticos con la historia de la resistencia sin dar a entender que uno anula la otra?"
+      }
+    },
+    {
+      "id": "C2-04",
+      "title": "The double helix and the ownership of discovery",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "King’s College London · Rosalind Franklin",
+          "url": "https://www.kcl.ac.uk/people/rosalind-franklin",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "What evidence would a historian need before attributing exclusive credit for a discovery to one person?",
+        "es": "¿Qué pruebas necesitaría un historiador antes de atribuir exclusivamente un descubrimiento a una persona?"
+      }
+    },
+    {
+      "id": "C2-05",
+      "title": "William Harvey and the heart as a pump",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Royal College of Physicians Museum · Harvey and circulation",
+          "url": "https://history.rcp.ac.uk/exhibitions/past-exhibitions/ceaseless-motion-experimentations-circulation",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "Distinguish a claim that Harvey revised earlier medical knowledge from a claim that he created it from nothing.",
+        "es": "Distingue afirmar que Harvey revisó conocimientos médicos anteriores de afirmar que los creó de la nada."
+      }
+    },
+    {
+      "id": "C2-06",
+      "title": "Chemists, medicines and public trust",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "MHRA · Medicines packaging and patient leaflets",
+          "url": "https://www.gov.uk/guidance/medicines-packaging-labelling-and-patient-information-leaflets",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How can a regulator communicate a rare risk without minimising it or causing disproportionate alarm?",
+        "es": "¿Cómo puede un regulador comunicar un riesgo infrecuente sin minimizarlo ni provocar alarma desproporcionada?"
+      }
+    },
+    {
+      "id": "C2-07",
+      "title": "John Snow and the public health map",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Distinguish the level of evidence needed for a causal claim from the evidence that might justify a precautionary decision.",
+        "es": "Distingue el grado de evidencia necesario para una afirmación causal del que podría justificar una decisión preventiva."
+      }
+    },
+    {
+      "id": "C2-08",
+      "title": "Darwin, fieldwork and conservation",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Natural History Museum · Natural selection",
+          "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How can a museum present the history of natural selection without reducing a collaborative process to a single heroic figure?",
+        "es": "¿Cómo puede un museo presentar la historia de la selección natural sin reducir un proceso colaborativo a una única figura heroica?"
+      }
+    },
+    {
+      "id": "C2-09",
+      "title": "From Georgian streets to adaptive reuse",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Historic England · Conservation areas",
+          "url": "https://historicengland.org.uk/advice/planning/conservation-areas/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How should an architectural critic weigh preservation, accessibility and actual environmental performance?",
+        "es": "¿Cómo debería un crítico de arquitectura ponderar conservación, accesibilidad y rendimiento ambiental real?"
+      }
+    },
+    {
+      "id": "C2-10",
+      "title": "Archaeology and the stories beneath the ground",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What is lost when a museum displays an object without its archaeological context or ownership history?",
+        "es": "¿Qué se pierde cuando un museo expone un objeto sin su contexto arqueológico ni su historial de propiedad?"
+      }
+    },
+    {
+      "id": "C2-11",
+      "title": "Wimbledon and the language of tennis",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Wimbledon · History",
+          "url": "https://www.wimbledon.com/en_GB/about/history",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How might sporting traditions coexist with changes in who can participate and who receives public recognition?",
+        "es": "¿Cómo pueden convivir las tradiciones deportivas con cambios en quién puede participar y quién recibe reconocimiento público?"
+      }
+    },
+    {
+      "id": "C2-12",
+      "title": "Basketball, from the gym to global culture",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Naismith Basketball Hall of Fame · James Naismith",
+          "url": "https://www.hoophall.com/hall-of-famers/james-naismith",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How might the global commercial success of basketball affect local forms of participation in the sport?",
+        "es": "¿Cómo puede el éxito comercial mundial del baloncesto afectar a las formas locales de participación en ese deporte?"
+      }
+    },
+    {
+      "id": "C2-13",
+      "title": "Football clubs and local belonging",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "The Football Association · History",
+          "url": "https://www.thefa.com/about-football-association/who-we-are/history",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How might commercial ownership change the relationship between a football club and its supporters?",
+        "es": "¿Cómo puede la propiedad comercial cambiar la relación entre un club de fútbol y sus aficionados?"
+      }
+    },
+    {
+      "id": "C2-14",
+      "title": "The British seaside, work and holidays",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How would you assess a nostalgic account of seaside tourism that overlooks the labour sustaining it?",
+        "es": "¿Cómo evaluarías un relato nostálgico del turismo costero que omite el trabajo que lo sostiene?"
+      }
+    },
+    {
+      "id": "C2-15",
+      "title": "The right to roam and British hillwalking",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Access land (England)",
+          "url": "https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam",
+          "checkedOn": "2026-11-29"
+        },
+        {
+          "label": "NatureScot · Access rights in Scotland",
+          "url": "https://www.nature.scot/enjoying-outdoors/your-access-rights",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How can the language of wilderness obscure earlier land use and competing rights?",
+        "es": "¿Cómo puede el lenguaje de la naturaleza salvaje ocultar usos anteriores del suelo y derechos contrapuestos?"
+      }
+    },
+    {
+      "id": "C2-16",
+      "title": "Belief and public life in Britain",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How could public institutions acknowledge religious heritage without assuming that all citizens share it?",
+        "es": "¿Cómo podrían las instituciones públicas reconocer el patrimonio religioso sin suponer que toda la ciudadanía lo comparte?"
+      }
+    },
+    {
+      "id": "C2-17",
+      "title": "The making of the United Kingdom",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "UK Parliament · Act of Union 1707",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How might economic interests, religious divisions and popular movements complicate a purely constitutional account of union?",
+        "es": "¿Cómo pueden los intereses económicos, las divisiones religiosas y los movimientos populares complicar una explicación puramente constitucional de la unión?"
+      }
+    },
+    {
+      "id": "C2-18",
+      "title": "Alan Turing and the public imagination of AI",
+      "sourceReview": "legacy",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What does a cultural account of Turing omit if it celebrates his scientific work but ignores his treatment by institutions?",
+        "es": "¿Qué omite un relato cultural de Turing si celebra su trabajo científico pero ignora el trato que recibió de las instituciones?"
+      }
+    },
+    {
+      "id": "C2-19",
+      "title": "Computing and the birth of the Web",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "CERN · The birth of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How can an account of the early Web illuminate tensions between open access and control of today's online services?",
+        "es": "¿Cómo puede un relato de los inicios de la Web iluminar tensiones entre acceso abierto y control de los servicios actuales?"
+      }
+    },
+    {
+      "id": "C2-20",
+      "title": "Courts, juries and the language of justice",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "Why is it important to identify the jurisdiction before generalising about jury trials?",
+        "es": "¿Por qué es importante identificar la jurisdicción antes de generalizar sobre juicios con jurado?"
+      }
+    },
+    {
+      "id": "C2-21",
+      "title": "FitzRoy and Britain's weather forecasts",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Met Office · History of the Shipping Forecast",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history/tragedy-and-warnings-the-origins-of-the-shipping-forecast",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "What responsibility does a forecasting institution have when communicating a serious but uncertain hazard?",
+        "es": "¿Qué responsabilidad tiene una institución meteorológica al comunicar un peligro grave pero incierto?"
+      }
+    },
+    {
+      "id": "C2-22",
+      "title": "Roads, driving and the British Highway Code",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "GOV.UK · Highway Code introduction",
+          "url": "https://www.gov.uk/guidance/the-highway-code/introduction",
+          "checkedOn": "2026-11-29"
+        },
+        {
+          "label": "nidirect · Northern Ireland Highway Code",
+          "url": "https://www.nidirect.gov.uk/articles/highway-code",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How might a transport policy evaluation change if it counted pedestrians' and disabled travellers' experiences as well as motorists' journey times?",
+        "es": "¿Cómo podría cambiar una evaluación de política de transporte si contase la experiencia de peatones y viajeros con discapacidad además del tiempo de los conductores?"
+      }
+    },
+    {
+      "id": "C2-23",
+      "title": "From the Grand Tour to responsible tourism",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can tourism literature reproduce unequal relationships between visitors and host communities?",
+        "es": "¿Cómo puede la literatura turística reproducir relaciones desiguales entre visitantes y comunidades anfitrionas?"
+      }
+    },
+    {
+      "id": "C2-24",
+      "title": "Anatomy in the museum and the medical school",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How should a medical museum balance educational value, consent and respect for human remains?",
+        "es": "¿Cómo debería equilibrar un museo médico valor educativo, consentimiento y respeto por restos humanos?"
+      }
+    },
+    {
+      "id": "C2-25",
+      "title": "Clean air and respiratory health",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might an air-quality policy distribute benefits and costs unequally between neighbourhoods?",
+        "es": "¿Cómo puede una política de calidad del aire distribuir desigualmente beneficios y costes entre barrios?"
+      }
+    },
+    {
+      "id": "C2-26",
+      "title": "The brain, language and the history of neuroscience",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might the language of a case report affect the dignity of the individual whose experience is described?",
+        "es": "¿Cómo puede el lenguaje de un informe clínico afectar a la dignidad de la persona cuya experiencia describe?"
+      }
+    },
+    {
+      "id": "C2-27",
+      "title": "Jenner and the social history of vaccination",
+      "sourceReview": "legacy",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can an account of public trust address both historical controversy and the quality of scientific evidence?",
+        "es": "¿Cómo puede un relato de la confianza pública abordar tanto la controversia histórica como la calidad de la evidencia científica?"
+      }
+    },
+    {
+      "id": "C2-28",
+      "title": "Mental health, institutions and changing language",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How could a historian quote a stigmatising expression while making its historical status and limitations clear?",
+        "es": "¿Cómo podría un historiador citar una expresión estigmatizante dejando claros su carácter histórico y sus limitaciones?"
+      }
+    },
+    {
+      "id": "C2-29",
+      "title": "Kew, gardens and the movement of plants",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can the history of botanical collections acknowledge the knowledge and labour of communities outside Britain?",
+        "es": "¿Cómo puede la historia de las colecciones botánicas reconocer el conocimiento y trabajo de comunidades de fuera de Gran Bretaña?"
+      }
+    },
+    {
+      "id": "C2-30",
+      "title": "Natural history and the public understanding of animals",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How should a natural history exhibit distinguish educational interpretation from claims supported by field research?",
+        "es": "¿Cómo debería una exposición de historia natural distinguir interpretación educativa de afirmaciones respaldadas por investigación de campo?"
+      }
+    },
+    {
+      "id": "C2-31",
+      "title": "Chemistry, industry and the Royal Institution",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can the history of industrial chemistry acknowledge productive innovation and environmental costs without conflating them?",
+        "es": "¿Cómo puede la historia de la química industrial reconocer innovación productiva y costes ambientales sin confundirlos?"
+      }
+    },
+    {
+      "id": "C2-32",
+      "title": "Newton, Faraday and scientific demonstration",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might the reputation of a famous scientist influence later retellings of an experiment?",
+        "es": "¿Cómo puede la reputación de un científico famoso influir en relatos posteriores de un experimento?"
+      }
+    },
+    {
+      "id": "C2-33",
+      "title": "Greenwich, time and the exploration of space",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Royal Museums Greenwich · Airy Transit Circle",
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/airy-transit-circle-telescope",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How does the history of Greenwich illustrate the difference between a scientific convention and a naturally privileged location?",
+        "es": "¿Cómo ilustra la historia de Greenwich la diferencia entre una convención científica y un lugar naturalmente privilegiado?"
+      }
+    },
+    {
+      "id": "C2-34",
+      "title": "Deep time and Britain's geological landscapes",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can geological timescales challenge everyday assumptions about permanent landscapes?",
+        "es": "¿Cómo pueden las escalas temporales geológicas cuestionar supuestos cotidianos sobre paisajes permanentes?"
+      }
+    },
+    {
+      "id": "C2-35",
+      "title": "Climate science and the public debate on change",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "IPCC · AR6 Synthesis Report (2023)",
+          "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How should a climate policy text separate scientific confidence from judgements about fairness and priorities?",
+        "es": "¿Cómo debería un texto de política climática separar confianza científica de juicios sobre equidad y prioridades?"
+      }
+    },
+    {
+      "id": "C2-36",
+      "title": "Programming as a shared craft",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can collaborative software projects make authorship, maintenance and responsibility visible?",
+        "es": "¿Cómo pueden los proyectos colaborativos de software hacer visibles autoría, mantenimiento y responsabilidad?"
+      }
+    },
+    {
+      "id": "C2-37",
+      "title": "Privacy and the culture of digital security",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can privacy notices communicate a meaningful choice rather than merely record formal consent?",
+        "es": "¿Cómo pueden los avisos de privacidad comunicar una elección significativa en lugar de limitarse a registrar consentimiento formal?"
+      }
+    },
+    {
+      "id": "C2-38",
+      "title": "Statistics in public life: Florence Nightingale and beyond",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might an attractive statistical graphic obscure a methodological limitation or an unequal distribution?",
+        "es": "¿Cómo puede un gráfico estadístico atractivo ocultar una limitación metodológica o una distribución desigual?"
+      }
+    },
+    {
+      "id": "C2-39",
+      "title": "Markets and the language of political economy",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might economic terminology conceal normative assumptions about whose welfare matters?",
+        "es": "¿Cómo puede la terminología económica ocultar supuestos normativos sobre el bienestar de quién importa?"
+      }
+    },
+    {
+      "id": "C2-40",
+      "title": "Banks, money and the City of London",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Bank of England · Decimalisation",
+          "url": "https://www.bankofengland.co.uk/education/education-resources/shillings-to-pounds-converter",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How can the institutional language of banking shape public ideas about confidence and responsibility?",
+        "es": "¿Cómo puede el lenguaje institucional de la banca moldear las ideas públicas sobre confianza y responsabilidad?"
+      }
+    },
+    {
+      "id": "C2-41",
+      "title": "Companies, accounts and responsibility",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might a corporate report disclose risks without communicating them clearly to non-specialist readers?",
+        "es": "¿Cómo puede un informe empresarial revelar riesgos sin comunicarlos claramente a lectores no especialistas?"
+      }
+    },
+    {
+      "id": "C2-42",
+      "title": "Common law, contracts and everyday agreements",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What can be lost when a legal obligation is paraphrased into plain English without preserving its exceptions?",
+        "es": "¿Qué puede perderse cuando se parafrasea una obligación jurídica en lenguaje claro sin conservar sus excepciones?"
+      }
+    },
+    {
+      "id": "C2-43",
+      "title": "Parliament, elections and devolution",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "House of Commons Library · Introduction to devolution",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8599/",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How might the same constitutional change be framed differently by institutions and political movements?",
+        "es": "¿Cómo podrían instituciones y movimientos políticos enmarcar de forma distinta un mismo cambio constitucional?"
+      }
+    },
+    {
+      "id": "C2-44",
+      "title": "Diplomacy, the Commonwealth and international English",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can the use of English in diplomacy facilitate communication while leaving inequalities of linguistic power intact?",
+        "es": "¿Cómo puede el uso del inglés en diplomacia facilitar comunicación y mantener desigualdades de poder lingüístico?"
+      }
+    },
+    {
+      "id": "C2-45",
+      "title": "Ancient worlds in British museum collections",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How should a museum distinguish legal ownership, ethical claims and provenance when presenting contested collections?",
+        "es": "¿Cómo debería un museo distinguir propiedad jurídica, reclamaciones éticas y procedencia al presentar colecciones controvertidas?"
+      }
+    },
+    {
+      "id": "C2-46",
+      "title": "Industrialisation and the remaking of societies",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might national accounts of industrial progress obscure the role of empire, labour or imported resources?",
+        "es": "¿Cómo pueden los relatos nacionales del progreso industrial ocultar el papel del imperio, el trabajo o los recursos importados?"
+      }
+    },
+    {
+      "id": "C2-47",
+      "title": "The English novel and the reading public",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can competing interpretations of a novel be evaluated without assuming that only one historical reading is legitimate?",
+        "es": "¿Cómo pueden evaluarse interpretaciones contrapuestas de una novela sin suponer que solo una lectura histórica es legítima?"
+      }
+    },
+    {
+      "id": "C2-48",
+      "title": "Shakespeare, the stage and poetic traditions",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "British Library · First Folio archive record",
+          "url": "https://searcharchives.bl.uk/catalog/041-001578118",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How might a modern production challenge the assumptions of a historical play without disguising the original text's context?",
+        "es": "¿Cómo puede una producción moderna cuestionar supuestos de una obra histórica sin ocultar el contexto del texto original?"
+      }
+    },
+    {
+      "id": "C2-49",
+      "title": "Public art, galleries and curatorial choices",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How could curatorial decisions make some histories visible while marginalising others?",
+        "es": "¿Cómo pueden las decisiones curatoriales hacer visibles unas historias y marginar otras?"
+      }
+    },
+    {
+      "id": "C2-50",
+      "title": "Concert halls, popular music and collective listening",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might institutional ideas of musical prestige influence which genres receive public support?",
+        "es": "¿Cómo pueden las ideas institucionales de prestigio musical influir en qué géneros reciben apoyo público?"
+      }
+    },
+    {
+      "id": "C2-51",
+      "title": "British cinema, television and screen storytelling",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might an adaptation change the cultural meaning of a story while retaining its main events?",
+        "es": "¿Cómo puede una adaptación cambiar el sentido cultural de un relato conservando sus acontecimientos principales?"
+      }
+    },
+    {
+      "id": "C2-52",
+      "title": "Newspapers, broadcasting and public evidence",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can the selection and prominence of facts shape a news narrative even when individual statements are accurate?",
+        "es": "¿Cómo pueden la selección y prominencia de hechos moldear un relato informativo aunque las afirmaciones individuales sean exactas?"
+      }
+    },
+    {
+      "id": "C2-53",
+      "title": "Universities and academic communities",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might academic gatekeeping affect whose knowledge is published, cited and recognised?",
+        "es": "¿Cómo puede el control del acceso académico afectar a qué conocimientos se publican, citan y reconocen?"
+      }
+    },
+    {
+      "id": "C2-54",
+      "title": "Work, apprenticeships and career paths",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Skills for Careers · Apprenticeships",
+          "url": "https://www.skillsforcareers.education.gov.uk/pages/training-choice/apprenticeships",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How might the prestige attached to different educational routes influence social mobility?",
+        "es": "¿Cómo puede el prestigio atribuido a distintas vías educativas influir en la movilidad social?"
+      }
+    },
+    {
+      "id": "C2-55",
+      "title": "Recipes as records of everyday history",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might a history of national cuisine obscure migration, trade and unpaid domestic labour?",
+        "es": "¿Cómo puede una historia de la cocina nacional ocultar migración, comercio y trabajo doméstico no remunerado?"
+      }
+    },
+    {
+      "id": "C2-56",
+      "title": "Food labels, nutrition and the politics of the table",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Food Standards Agency · Food allergen labelling guidance",
+          "url": "https://www.gov.uk/government/publications/food-allergen-labelling-and-information-requirements-technical-guidance",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": {
+        "en": "How can food policy balance public health goals with affordability and culturally diverse diets?",
+        "es": "¿Cómo puede la política alimentaria equilibrar objetivos de salud pública con asequibilidad y dietas culturalmente diversas?"
+      }
+    },
+    {
+      "id": "C2-57",
+      "title": "Inns, hotels and the changing idea of hospitality",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might the commercial language of hospitality frame the relationship between guests and workers?",
+        "es": "¿Cómo puede el lenguaje comercial de la hospitalidad enmarcar la relación entre huéspedes y trabajadores?"
+      }
+    },
+    {
+      "id": "C2-58",
+      "title": "Brunel and the infrastructures of everyday life",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might celebrating a named engineer obscure collective labour, financing and maintenance?",
+        "es": "¿Cómo puede celebrar a un ingeniero concreto ocultar trabajo colectivo, financiación y mantenimiento?"
+      }
+    },
+    {
+      "id": "C2-59",
+      "title": "Garden cities, housing and the public realm",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How should a critique of garden-city ideals consider who could afford the resulting housing?",
+        "es": "¿Cómo debería una crítica de los ideales de ciudad jardín considerar quién podía permitirse las viviendas resultantes?"
+      }
+    },
+    {
+      "id": "C2-60",
+      "title": "Coal, electricity and energy transitions",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might a history of energy transition reveal uneven burdens on workers and former industrial communities?",
+        "es": "¿Cómo puede una historia de la transición energética revelar cargas desiguales para trabajadores y antiguas comunidades industriales?"
+      }
+    },
+    {
+      "id": "C2-61",
+      "title": "Water, sanitation and public infrastructure",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might the history of sanitation show the relationship between collective investment and unequal access to public services?",
+        "es": "¿Cómo puede la historia del saneamiento mostrar la relación entre inversión colectiva y acceso desigual a servicios públicos?"
+      }
+    },
+    {
+      "id": "C2-62",
+      "title": "Factories, warehouses and the movement of goods",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "What does a focus on logistical efficiency leave out if it ignores conditions of work and environmental costs?",
+        "es": "¿Qué omite un enfoque en la eficiencia logística si ignora condiciones laborales y costes ambientales?"
+      }
+    },
+    {
+      "id": "C2-63",
+      "title": "Swimming, athletics and public sporting spaces",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might a policy promoting competitive sport differ from one promoting universal access to exercise?",
+        "es": "¿Cómo puede diferir una política de deporte competitivo de otra de acceso universal al ejercicio?"
+      }
+    },
+    {
+      "id": "C2-64",
+      "title": "The bicycle as transport and competitive sport",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might sporting prestige influence transport decisions that affect cyclists with other needs?",
+        "es": "¿Cómo puede el prestigio deportivo influir en decisiones de transporte que afectan a ciclistas con otras necesidades?"
+      }
+    },
+    {
+      "id": "C2-65",
+      "title": "Rugby, cricket and different sporting traditions",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can the diffusion of sports across the Commonwealth reflect both historical power relations and local reinvention?",
+        "es": "¿Cómo puede la difusión de deportes por la Commonwealth reflejar relaciones históricas de poder y reinvención local?"
+      }
+    },
+    {
+      "id": "C2-66",
+      "title": "Veterinary medicine and animal welfare",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can public debates about animal welfare distinguish scientific evidence, legal standards and ethical judgements?",
+        "es": "¿Cómo pueden los debates públicos sobre bienestar animal distinguir evidencia científica, normas jurídicas y juicios éticos?"
+      }
+    },
+    {
+      "id": "C2-67",
+      "title": "Ports, airports and international mobility",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How might the language of mobility obscure the difference between voluntary travel and migration under constraint?",
+        "es": "¿Cómo puede el lenguaje de la movilidad ocultar la diferencia entre viajar voluntariamente y migrar bajo restricciones?"
+      }
+    },
+    {
+      "id": "C2-68",
+      "title": "Migration, belonging and the diversity of English",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 0,
+      "reflection": {
+        "en": "How can institutions recognise linguistic diversity without treating a person's accent as a proxy for competence or belonging?",
+        "es": "¿Cómo pueden las instituciones reconocer diversidad lingüística sin tratar el acento como indicador de competencia o pertenencia?"
+      }
+    },
+    {
+      "id": "A1-33",
+      "title": "Informal greetings in English",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "A2-37",
+      "title": "Messaging etiquette",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B1-45",
+      "title": "Idioms and context",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-70",
+      "title": "English on both sides of the Atlantic",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-71",
+      "title": "American everyday institutions",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-72",
+      "title": "Australian English and identity",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-73",
+      "title": "Canada's multilingual landscape",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Government of Canada · Official languages and language skills",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/language-skills.html",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-74",
+      "title": "Te reo Māori and English",
+      "sourceReview": "pending",
+      "sources": [],
+      "sectionsAdded": 1,
+      "reflection": null
+    },
+    {
+      "id": "B2-75",
+      "title": "South Africa's linguistic diversity",
+      "sourceReview": "targeted",
+      "sources": [
+        {
+          "label": "Government of South Africa · Recognition of South African Sign Language",
+          "url": "https://www.gov.za/news/media-statements/minister-zizi-kodwa-south-african-sign-language-being-recognised-official",
+          "checkedOn": "2026-11-29"
+        }
+      ],
+      "sectionsAdded": 1,
+      "reflection": null
+    }
+  ]
+}
