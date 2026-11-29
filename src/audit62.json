@@ -1,0 +1,5499 @@
+{
+  "scope": "All 326 notes have links. New reading links are selected by topic; only the specific regional additions and V61 documented details have associated evidence. No claim of full factual verification of old prose.",
+  "notes": 326,
+  "sectionsBefore": 814,
+  "sectionsAfter": 860,
+  "withSourcesBefore": 95,
+  "withSourcesAfter": 326,
+  "newSourceAssociations": 268,
+  "distinctNewReferenceURLs": 63,
+  "regionalSections": 46,
+  "regionalAdded": {
+    "United States": 7,
+    "Northern Ireland": 7,
+    "Wales": 7,
+    "Singapore": 3,
+    "Australia": 4,
+    "Scotland": 5,
+    "Ireland": 3,
+    "New Zealand": 4,
+    "Canada": 4,
+    "South Africa": 2
+  },
+  "tagsBefore": {
+    "United Kingdom": 217,
+    "England": 7,
+    "United Kingdom · Ireland": 1,
+    "United Kingdom · United States": 1,
+    "United Kingdom · Canada": 1,
+    "United Kingdom · Australia": 1,
+    "United Kingdom and international": 37,
+    "United Kingdom · New Zealand": 1,
+    "United Kingdom · South Africa": 1,
+    "International": 8,
+    "United Kingdom · Jamaica": 1,
+    "United Kingdom · Trinidad and Tobago": 1,
+    "United Kingdom · Barbados": 1,
+    "United Kingdom · India": 1,
+    "United Kingdom · Singapore": 1,
+    "United Kingdom · Nigeria": 1,
+    "United Kingdom and international · Ghana": 1,
+    "United Kingdom · Kenya": 1,
+    "United Kingdom · Philippines": 1,
+    "United Kingdom · Malta": 1,
+    "United Kingdom · Fiji": 1,
+    "United Kingdom · Belize": 1,
+    "London": 3,
+    "England · Guyana": 1,
+    "United States and Canada": 3,
+    "United Kingdom · Scotland": 1,
+    "United Kingdom · Wales": 1,
+    "United Kingdom and Europe": 6,
+    "United Kingdom and Canada · Northern Ireland": 1,
+    "England and Wales": 3,
+    "United Kingdom and Mediterranean": 3,
+    "United Kingdom and Ireland": 3,
+    "United Kingdom and Commonwealth": 3,
+    "United Kingdom and Canada": 2,
+    "World English": 3,
+    "United Kingdom / United States": 1,
+    "United States": 1,
+    "Australia": 1,
+    "Canada": 1,
+    "New Zealand": 1,
+    "South Africa": 1
+  },
+  "tagsAfter": {
+    "United Kingdom": 307,
+    "United States": 14,
+    "England": 14,
+    "Northern Ireland": 8,
+    "Wales": 12,
+    "Singapore": 4,
+    "Australia": 6,
+    "Scotland": 7,
+    "Trinidad and Tobago": 2,
+    "Ireland": 6,
+    "Fiji": 2,
+    "Barbados": 2,
+    "New Zealand": 7,
+    "Canada": 13,
+    "International": 49,
+    "South Africa": 4,
+    "Jamaica": 2,
+    "India": 2,
+    "Nigeria": 2,
+    "Kenya": 2,
+    "Ghana": 2,
+    "Malta": 2,
+    "Philippines": 2,
+    "Belize": 2,
+    "Guyana": 2,
+    "Europe": 6,
+    "Mediterranean": 3,
+    "Commonwealth": 3
+  },
+  "added": [
+    {
+      "id": "A1-01",
+      "region": "United States",
+      "heading": "Names and introductions in the United States",
+      "reference": {
+        "label": "Library of Congress · Immigration and relocation in US history",
+        "url": "https://www.loc.gov/classroom-materials/immigration/"
+      }
+    },
+    {
+      "id": "A1-07",
+      "region": "Northern Ireland",
+      "heading": "Clothes and linen in Ulster",
+      "reference": {
+        "label": "National Museums NI · Costume and textiles",
+        "url": "https://collections.nationalmuseumsni.org/category/THES511031/costume-and-textiles"
+      }
+    },
+    {
+      "id": "A1-09",
+      "region": "Wales",
+      "heading": "Two languages at school in Wales",
+      "reference": {
+        "label": "Hwb · Languages, literacy and communication",
+        "url": "https://hwb.gov.wales/curriculum-for-wales/areas-of-learning-and-experience/languages-literacy-and-communication/designing-your-curriculum/"
+      }
+    },
+    {
+      "id": "A1-12",
+      "region": "Singapore",
+      "heading": "Eating at a hawker centre",
+      "reference": {
+        "label": "National Library Board Singapore · Documenting hawker culture",
+        "url": "https://curiocity.nlb.gov.sg/digital-stories/our-hawkers-through-time/documenting-our-hawker-culture-and-heritage/"
+      }
+    },
+    {
+      "id": "A1-16",
+      "region": "Australia",
+      "heading": "Football in Australia",
+      "reference": {
+        "label": "National Museum of Australia · Australian Rules football",
+        "url": "https://www.nma.gov.au/defining-moments/resources/australian-rules-football"
+      }
+    },
+    {
+      "id": "A1-20",
+      "region": "United States",
+      "heading": "Parks in the United States",
+      "reference": {
+        "label": "US National Park Service · History of the National Park Service",
+        "url": "https://www.nps.gov/orgs/1220/history-of-the-national-park-service.htm"
+      }
+    },
+    {
+      "id": "A1-22",
+      "region": "Wales",
+      "heading": "A working day in a Welsh mine",
+      "reference": {
+        "label": "Museum Wales · Big Pit mining galleries",
+        "url": "https://museum.wales/bigpit/mining-galleries/"
+      }
+    },
+    {
+      "id": "A1-25",
+      "region": "Scotland",
+      "heading": "A library in Scotland",
+      "reference": {
+        "label": "National Library of Scotland · Collections",
+        "url": "https://www.nls.uk/collections/"
+      }
+    },
+    {
+      "id": "A1-28",
+      "region": "Ireland",
+      "heading": "Celebrations in Ireland",
+      "reference": {
+        "label": "National Museum of Ireland · Irish folklife",
+        "url": "https://source.museum.ie/en-IE/About/Corporate-Information/Policies-Guidelines/Irish-Folklife-Division-Acquisitions-Strategy"
+      }
+    },
+    {
+      "id": "A1-31",
+      "region": "New Zealand",
+      "heading": "Packing for a walk in New Zealand",
+      "reference": {
+        "label": "Te Ara · Tramping, clubs and culture",
+        "url": "https://teara.govt.nz/en/tramping/page-1"
+      }
+    },
+    {
+      "id": "A1-32",
+      "region": "Wales",
+      "heading": "Reading bilingual signs in Wales",
+      "reference": {
+        "label": "Welsh Government · Bilingual communication and signage",
+        "url": "https://www.gov.wales/welsh-language-standards-communication-and-marketing-guidelines"
+      }
+    },
+    {
+      "id": "A2-01",
+      "region": "Canada",
+      "heading": "A short break in a Canadian park",
+      "reference": {
+        "label": "Parks Canada · National parks and reserves",
+        "url": "https://parks.canada.ca/pn-np"
+      }
+    },
+    {
+      "id": "A2-10",
+      "region": "Northern Ireland",
+      "heading": "Family memories in Ulster",
+      "reference": {
+        "label": "National Museums NI · Folklife questionnaires",
+        "url": "https://collections.nationalmuseumsni.org/fol.ufmq"
+      }
+    },
+    {
+      "id": "A2-12",
+      "region": "Scotland",
+      "heading": "Scotland through its archives",
+      "reference": {
+        "label": "National Library of Scotland · Collections",
+        "url": "https://www.nls.uk/collections/"
+      }
+    },
+    {
+      "id": "A2-16",
+      "region": "Australia",
+      "heading": "Migration and the Australian table",
+      "reference": {
+        "label": "National Museum of Australia · Migration experiences",
+        "url": "https://aws-digital-classroom.nma.gov.au/learning-modules/migration-experiences-defining-moments-1945-present?view_mode=student"
+      }
+    },
+    {
+      "id": "A2-18",
+      "region": "Northern Ireland",
+      "heading": "A museum of voices",
+      "reference": {
+        "label": "National Museums NI · Ulster Language and Dialect Archive",
+        "url": "https://www.nationalmuseumsni.org/ulster-language-and-dialect-archive"
+      }
+    },
+    {
+      "id": "A2-23",
+      "region": "New Zealand",
+      "heading": "Asking about a Māori name",
+      "reference": {
+        "label": "Te Ara · Te reo Māori",
+        "url": "https://teara.govt.nz/en/te-reo-maori-the-maori-language"
+      }
+    },
+    {
+      "id": "A2-32",
+      "region": "United States",
+      "heading": "Baseball and local communities",
+      "reference": {
+        "label": "Library of Congress · Baseball across a changing nation",
+        "url": "https://www.loc.gov/classroom-materials/baseball-across-a-changing-nation"
+      }
+    },
+    {
+      "id": "A2-36",
+      "region": "South Africa",
+      "heading": "Heritage and landscapes in South Africa",
+      "reference": {
+        "label": "South African History Online · Culture, heritage and identity",
+        "url": "https://sahistory.org.za/article/defining-culture-heritage-and-identity"
+      }
+    },
+    {
+      "id": "B1-02",
+      "region": "Scotland",
+      "heading": "Scotland’s industrial towns",
+      "reference": {
+        "label": "National Museums Scotland · Modern and contemporary history",
+        "url": "https://www.nms.ac.uk/collections/departments/scottish-history-archaeology/modern-and-contemporary-history"
+      }
+    },
+    {
+      "id": "B1-12",
+      "region": "New Zealand",
+      "heading": "Landscapes in Aotearoa New Zealand",
+      "reference": {
+        "label": "Te Ara · National parks",
+        "url": "https://teara.govt.nz/en/national-parks"
+      }
+    },
+    {
+      "id": "B1-16",
+      "region": "Northern Ireland",
+      "heading": "Textiles and shopping in Ulster",
+      "reference": {
+        "label": "National Museums NI · Costume and textiles",
+        "url": "https://collections.nationalmuseumsni.org/category/THES511031/costume-and-textiles"
+      }
+    },
+    {
+      "id": "B1-25",
+      "region": "Wales",
+      "heading": "Bilingual public communication",
+      "reference": {
+        "label": "Welsh Government · Bilingual communication and signage",
+        "url": "https://www.gov.wales/welsh-language-standards-communication-and-marketing-guidelines"
+      }
+    },
+    {
+      "id": "B1-26",
+      "region": "United States",
+      "heading": "Jazz and the city",
+      "reference": {
+        "label": "Smithsonian · What is jazz?",
+        "url": "https://americanhistory.si.edu/explore/projects/smithsonian-jazz/education/what-is-jazz"
+      }
+    },
+    {
+      "id": "B1-30",
+      "region": "Ireland",
+      "heading": "Festivals as changing traditions",
+      "reference": {
+        "label": "National Museum of Ireland · Irish folklife",
+        "url": "https://source.museum.ie/en-IE/About/Corporate-Information/Policies-Guidelines/Irish-Folklife-Division-Acquisitions-Strategy"
+      }
+    },
+    {
+      "id": "B1-35",
+      "region": "Wales",
+      "heading": "Coal and changing communities in Wales",
+      "reference": {
+        "label": "Museum Wales · Coal mining collections",
+        "url": "https://museum.wales/curatorial/industry/coal-mining/"
+      }
+    },
+    {
+      "id": "B1-41",
+      "region": "Canada",
+      "heading": "Belonging in a multilingual Canada",
+      "reference": {
+        "label": "Canadian Heritage · Multiculturalism",
+        "url": "https://www.canada.ca/en/canadian-heritage/services/about-multiculturalism-anti-racism.html"
+      }
+    },
+    {
+      "id": "B2-10",
+      "region": "Northern Ireland",
+      "heading": "Industrial objects as historical evidence",
+      "reference": {
+        "label": "National Museums NI · Industrial history, 1800–1900",
+        "url": "https://collections.nationalmuseumsni.org/category/NMNITHES506210/modern-history-1800-1900"
+      }
+    },
+    {
+      "id": "B2-14",
+      "region": "Canada",
+      "heading": "A coastal park and its communities",
+      "reference": {
+        "label": "Parks Canada · National parks and reserves",
+        "url": "https://parks.canada.ca/pn-np"
+      }
+    },
+    {
+      "id": "B2-47",
+      "region": "United States",
+      "heading": "Reading across the Atlantic",
+      "reference": {
+        "label": "British Library · United States of America collection",
+        "url": "https://www.bl.uk/about/projects/eccles-institute/america-collections"
+      }
+    },
+    {
+      "id": "B2-50",
+      "region": "United States",
+      "heading": "Improvisation and musical traditions",
+      "reference": {
+        "label": "Smithsonian · What is jazz?",
+        "url": "https://americanhistory.si.edu/explore/projects/smithsonian-jazz/education/what-is-jazz"
+      }
+    },
+    {
+      "id": "B2-60",
+      "region": "Wales",
+      "heading": "Mining heritage after industrial change",
+      "reference": {
+        "label": "Museum Wales · Coal mining collections",
+        "url": "https://museum.wales/curatorial/industry/coal-mining/"
+      }
+    },
+    {
+      "id": "B2-65",
+      "region": "Australia",
+      "heading": "A distinct football tradition",
+      "reference": {
+        "label": "National Museum of Australia · Australian Rules football",
+        "url": "https://www.nma.gov.au/defining-moments/resources/australian-rules-football"
+      }
+    },
+    {
+      "id": "C1-09",
+      "region": "Scotland",
+      "heading": "Industrial heritage and interpretation in Scotland",
+      "reference": {
+        "label": "National Museums Scotland · Modern and contemporary history",
+        "url": "https://www.nms.ac.uk/collections/departments/scottish-history-archaeology/modern-and-contemporary-history"
+      }
+    },
+    {
+      "id": "C1-23",
+      "region": "New Zealand",
+      "heading": "Outdoor recreation and local terminology",
+      "reference": {
+        "label": "Te Ara · Tramping, clubs and culture",
+        "url": "https://teara.govt.nz/en/tramping/page-1"
+      }
+    },
+    {
+      "id": "C1-44",
+      "region": "Singapore",
+      "heading": "Food heritage and international recognition",
+      "reference": {
+        "label": "National Library Board Singapore · Documenting hawker culture",
+        "url": "https://curiocity.nlb.gov.sg/digital-stories/our-hawkers-through-time/documenting-our-hawker-culture-and-heritage/"
+      }
+    },
+    {
+      "id": "C1-52",
+      "region": "United States",
+      "heading": "The archive and the American public sphere",
+      "reference": {
+        "label": "Library of Congress · American history research guides",
+        "url": "https://guides.loc.gov/american-history"
+      }
+    },
+    {
+      "id": "C1-62",
+      "region": "Northern Ireland",
+      "heading": "Industrial networks in Ulster",
+      "reference": {
+        "label": "National Museums NI · Industrial history, 1800–1900",
+        "url": "https://collections.nationalmuseumsni.org/category/NMNITHES506210/modern-history-1800-1900"
+      }
+    },
+    {
+      "id": "C1-68",
+      "region": "Canada",
+      "heading": "Official languages and actual language use",
+      "reference": {
+        "label": "Canadian Heritage · Official languages and bilingualism",
+        "url": "https://www.canada.ca/en/canadian-heritage/services/official-languages-bilingualism/about.html"
+      }
+    },
+    {
+      "id": "C2-37",
+      "region": "Wales",
+      "heading": "Public language design and access",
+      "reference": {
+        "label": "Welsh Government · Bilingual communication and signage",
+        "url": "https://www.gov.wales/welsh-language-standards-communication-and-marketing-guidelines"
+      }
+    },
+    {
+      "id": "C2-45",
+      "region": "Scotland",
+      "heading": "Reading industrial and imperial collections critically",
+      "reference": {
+        "label": "National Museums Scotland · Modern and contemporary history",
+        "url": "https://www.nms.ac.uk/collections/departments/scottish-history-archaeology/modern-and-contemporary-history"
+      }
+    },
+    {
+      "id": "C2-47",
+      "region": "Ireland",
+      "heading": "Archives and Irish historical narratives",
+      "reference": {
+        "label": "National Museum of Ireland · Historical collections",
+        "url": "https://source.museum.ie/en-IE/Collections-Research/Historical-Collections-Online-%281%29"
+      }
+    },
+    {
+      "id": "C2-53",
+      "region": "Australia",
+      "heading": "Migration histories and the choice of evidence",
+      "reference": {
+        "label": "National Museum of Australia · Migration experiences",
+        "url": "https://aws-digital-classroom.nma.gov.au/learning-modules/migration-experiences-defining-moments-1945-present?view_mode=student"
+      }
+    },
+    {
+      "id": "C2-55",
+      "region": "Singapore",
+      "heading": "Food traditions and the limits of labels",
+      "reference": {
+        "label": "National Library Board Singapore · Documenting hawker culture",
+        "url": "https://curiocity.nlb.gov.sg/digital-stories/our-hawkers-through-time/documenting-our-hawker-culture-and-heritage/"
+      }
+    },
+    {
+      "id": "C2-59",
+      "region": "Northern Ireland",
+      "heading": "Dialect archives and representativeness",
+      "reference": {
+        "label": "National Museums NI · Ulster Language and Dialect Archive",
+        "url": "https://www.nationalmuseumsni.org/ulster-language-and-dialect-archive"
+      }
+    },
+    {
+      "id": "C2-68",
+      "region": "South Africa",
+      "heading": "Language, belonging and heritage",
+      "reference": {
+        "label": "South African History Online · Culture, heritage and identity",
+        "url": "https://sahistory.org.za/article/defining-culture-heritage-and-identity"
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "A1-01",
+      "title": "Meeting people in Britain",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "Library of Congress · Immigration and relocation in US history",
+          "url": "https://www.loc.gov/classroom-materials/immigration/",
+          "kind": "regional"
+        },
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-02",
+      "title": "Terraced houses and family life",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Housing and the historic environment",
+          "url": "https://historicengland.org.uk/advice/planning/housing/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-03",
+      "title": "Pounds, pence and market stalls",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Bank of England · Decimalisation",
+          "url": "https://www.bankofengland.co.uk/education/education-resources/shillings-to-pounds-converter",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "A1-04",
+      "title": "A working day and the history of the clock",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-05",
+      "title": "Tea and changing British food",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Folklife questionnaires",
+          "url": "https://collections.nationalmuseumsni.org/fol.ufmq",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-06",
+      "title": "Finding your way in York",
+      "regions": [
+        "United Kingdom",
+        "England"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-07",
+      "title": "School uniforms and everyday clothes",
+      "regions": [
+        "United Kingdom",
+        "Northern Ireland"
+      ],
+      "sources": [
+        {
+          "label": "Department for Education · School uniforms (England)",
+          "url": "https://www.gov.uk/government/publications/school-uniform",
+          "kind": "documented"
+        },
+        {
+          "label": "National Museums NI · Costume and textiles",
+          "url": "https://collections.nationalmuseumsni.org/category/THES511031/costume-and-textiles",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "A1-08",
+      "title": "A room of one's own",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Housing and the historic environment",
+          "url": "https://historicengland.org.uk/advice/planning/housing/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-09",
+      "title": "The British school day",
+      "regions": [
+        "United Kingdom",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "Hwb · Languages, literacy and communication",
+          "url": "https://hwb.gov.wales/curriculum-for-wales/areas-of-learning-and-experience/languages-literacy-and-communication/designing-your-curriculum/",
+          "kind": "regional"
+        },
+        {
+          "label": "GOV.UK · Education and learning",
+          "url": "https://www.gov.uk/browse/education",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-10",
+      "title": "Calendars, bank holidays and seasons",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Bank holidays",
+          "url": "https://www.gov.uk/bank-holidays",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "A1-11",
+      "title": "Greenwich and the time on a timetable",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Royal Museums Greenwich · Airy Transit Circle",
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/airy-transit-circle-telescope",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "A1-12",
+      "title": "Cafés, tea rooms and ordering politely",
+      "regions": [
+        "United Kingdom",
+        "Singapore"
+      ],
+      "sources": [
+        {
+          "label": "National Library Board Singapore · Documenting hawker culture",
+          "url": "https://curiocity.nlb.gov.sg/digital-stories/our-hawkers-through-time/documenting-our-hawker-culture-and-heritage/",
+          "kind": "regional"
+        },
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-13",
+      "title": "Orchards, allotments and local produce",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Plants",
+          "url": "https://www.nhm.ac.uk/discover/plants.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-14",
+      "title": "Buses, railways and the Underground",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "National Rail · Travel information (Great Britain)",
+          "url": "https://www.nationalrail.co.uk/travel-information/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-15",
+      "title": "Rain, sunshine and British small talk",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Met Office · Weather and climate learning",
+          "url": "https://www.metoffice.gov.uk/research/library-and-archive/publications/learn",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-16",
+      "title": "Saturday sport and local clubs",
+      "regions": [
+        "United Kingdom",
+        "Australia"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Australia · Australian Rules football",
+          "url": "https://www.nma.gov.au/defining-moments/resources/australian-rules-football",
+          "kind": "regional"
+        },
+        {
+          "label": "Sport England · Active Lives surveys",
+          "url": "https://www.sportengland.org/research-and-data/data/active-lives",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-17",
+      "title": "Pets and the role of animal charities",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "RSPCA · Animal welfare information",
+          "url": "https://www.rspca.org.uk/adviceandwelfare",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-18",
+      "title": "The body in everyday and medical English",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-19",
+      "title": "Walking, parks and public health",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-20",
+      "title": "Public parks and shared spaces",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "US National Park Service · History of the National Park Service",
+          "url": "https://www.nps.gov/orgs/1220/history-of-the-national-park-service.htm",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "A1-21",
+      "title": "The kitchen as a place of change",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Food Standards Agency · Cooking your food",
+          "url": "https://www.food.gov.uk/safety-hygiene/cooking-your-food?ContensisTextOnly=true",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-22",
+      "title": "Jobs in a changing town",
+      "regions": [
+        "United Kingdom",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "Museum Wales · Big Pit mining galleries",
+          "url": "https://museum.wales/bigpit/mining-galleries/",
+          "kind": "regional"
+        },
+        {
+          "label": "GOV.UK · Working, jobs and pensions",
+          "url": "https://www.gov.uk/browse/working",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-23",
+      "title": "A night in a British guesthouse",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Citizens Advice · Consumer information",
+          "url": "https://www.citizensadvice.org.uk/consumer/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-24",
+      "title": "Telephone boxes and changing communication",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Ofcom · Communications and media",
+          "url": "https://www.ofcom.org.uk/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-25",
+      "title": "Clubs, hobbies and community learning",
+      "regions": [
+        "United Kingdom",
+        "Scotland"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Local library services",
+          "url": "https://www.gov.uk/local-library-services",
+          "kind": "documented"
+        },
+        {
+          "label": "National Library of Scotland · Collections",
+          "url": "https://www.nls.uk/collections/",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "A1-26",
+      "title": "Songs, choirs and expressing feelings",
+      "regions": [
+        "United Kingdom",
+        "Trinidad and Tobago"
+      ],
+      "sources": [
+        {
+          "label": "Smithsonian · What is jazz?",
+          "url": "https://americanhistory.si.edu/explore/projects/smithsonian-jazz/education/what-is-jazz",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-27",
+      "title": "Weekends, Sunday lunch and leisure",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Folklife questionnaires",
+          "url": "https://collections.nationalmuseumsni.org/fol.ufmq",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-28",
+      "title": "Birthdays, cards and celebrations",
+      "regions": [
+        "United Kingdom",
+        "Ireland"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Ireland · Irish folklife",
+          "url": "https://source.museum.ie/en-IE/About/Corporate-Information/Policies-Guidelines/Irish-Folklife-Division-Acquisitions-Strategy",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "A1-29",
+      "title": "Farms, hedgerows and country life",
+      "regions": [
+        "United Kingdom",
+        "Fiji"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Folklife questionnaires",
+          "url": "https://collections.nationalmuseumsni.org/fol.ufmq",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-30",
+      "title": "A holiday by the sea",
+      "regions": [
+        "United Kingdom",
+        "Barbados"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-31",
+      "title": "Packing for a railway holiday",
+      "regions": [
+        "United Kingdom",
+        "New Zealand"
+      ],
+      "sources": [
+        {
+          "label": "Te Ara · Tramping, clubs and culture",
+          "url": "https://teara.govt.nz/en/tramping/page-1",
+          "kind": "regional"
+        },
+        {
+          "label": "National Rail · Travel information (Great Britain)",
+          "url": "https://www.nationalrail.co.uk/travel-information/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-32",
+      "title": "Reading signs in shared places",
+      "regions": [
+        "United Kingdom",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "Welsh Government · Bilingual communication and signage",
+          "url": "https://www.gov.wales/welsh-language-standards-communication-and-marketing-guidelines",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "A2-01",
+      "title": "The British tradition of short breaks",
+      "regions": [
+        "United Kingdom",
+        "Scotland",
+        "Ireland",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Parks Canada · National parks and reserves",
+          "url": "https://parks.canada.ca/pn-np",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "A2-02",
+      "title": "The GP surgery and community pharmacies",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS England · NHS milestones",
+          "url": "https://www.england.nhs.uk/about/nhs-history/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "A2-03",
+      "title": "The invitation and the reply",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-04",
+      "title": "Housing types and regional differences",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Housing and the historic environment",
+          "url": "https://historicengland.org.uk/advice/planning/housing/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-05",
+      "title": "Adult education and learning beyond school",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Education and learning",
+          "url": "https://www.gov.uk/browse/education",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-06",
+      "title": "Restaurant service and resolving a problem",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "Citizens Advice · Consumer information",
+          "url": "https://www.citizensadvice.org.uk/consumer/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-07",
+      "title": "Housework and domestic technology",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-08",
+      "title": "Town centres and pedestrian streets",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Place-making and regeneration",
+          "url": "https://historicengland.org.uk/advice/planning/place-making-and-regeneration/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-09",
+      "title": "Descriptions, portraits and first impressions",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "British Library · Learning resources",
+          "url": "https://www.bl.uk/about/learn/learning-resources",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-10",
+      "title": "Family albums and oral history",
+      "regions": [
+        "United Kingdom",
+        "Northern Ireland"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Folklife questionnaires",
+          "url": "https://collections.nationalmuseumsni.org/fol.ufmq",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "A2-11",
+      "title": "From mail-order catalogues to online shopping",
+      "regions": [
+        "United Kingdom",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Citizens Advice · Consumer information",
+          "url": "https://www.citizensadvice.org.uk/consumer/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-12",
+      "title": "Festivals in the four nations",
+      "regions": [
+        "United Kingdom",
+        "Wales",
+        "Scotland"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Bank holidays",
+          "url": "https://www.gov.uk/bank-holidays",
+          "kind": "documented"
+        },
+        {
+          "label": "National Library of Scotland · Collections",
+          "url": "https://www.nls.uk/collections/",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "A2-13",
+      "title": "Libraries, councils and local services",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Local library services",
+          "url": "https://www.gov.uk/local-library-services",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "A2-14",
+      "title": "The cinema as a shared experience",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "BFI · British cinema",
+          "url": "https://www.bfi.org.uk/articles/subject/british-cinema",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-15",
+      "title": "Everyday inventions and digital life",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-16",
+      "title": "Food, migration and the British table",
+      "regions": [
+        "United Kingdom",
+        "Australia"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Australia · Migration experiences",
+          "url": "https://aws-digital-classroom.nma.gov.au/learning-modules/migration-experiences-defining-moments-1945-present?view_mode=student",
+          "kind": "regional"
+        },
+        {
+          "label": "Food Standards Agency · Cooking your food",
+          "url": "https://www.food.gov.uk/safety-hygiene/cooking-your-food?ContensisTextOnly=true",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-17",
+      "title": "Villages, farms and rural services",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Folklife questionnaires",
+          "url": "https://collections.nationalmuseumsni.org/fol.ufmq",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-18",
+      "title": "School projects and the museum visit",
+      "regions": [
+        "United Kingdom",
+        "Northern Ireland"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Ulster Language and Dialect Archive",
+          "url": "https://www.nationalmuseumsni.org/ulster-language-and-dialect-archive",
+          "kind": "regional"
+        },
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-19",
+      "title": "The Shipping Forecast and the radio",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Met Office · Origins of the Shipping Forecast",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history/tragedy-and-warnings-the-origins-of-the-shipping-forecast",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "A2-20",
+      "title": "Airports and the language of international travel",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Civil Aviation Authority · Air passengers",
+          "url": "https://www.caa.co.uk/air-passengers/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-21",
+      "title": "Changing patterns of work and daily habits",
+      "regions": [
+        "United Kingdom",
+        "New Zealand"
+      ],
+      "sources": [
+        {
+          "label": "Acas · Workplace advice (Great Britain)",
+          "url": "https://www.acas.org.uk/advice",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-22",
+      "title": "Consumer choice and the high street",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Returns and refunds",
+          "url": "https://www.gov.uk/accepting-returns-and-giving-refunds?trk=article-ssr-frontend-pulse_little-text-block",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "A2-23",
+      "title": "Asking for help in public places",
+      "regions": [
+        "United Kingdom",
+        "New Zealand"
+      ],
+      "sources": [
+        {
+          "label": "Te Ara · Te reo Māori",
+          "url": "https://teara.govt.nz/en/te-reo-maori-the-maori-language",
+          "kind": "regional"
+        },
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-24",
+      "title": "The difference between rules and advice",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Housing and local services",
+          "url": "https://www.gov.uk/browse/housing-local-services",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-25",
+      "title": "Qualifications, awards and personal achievement",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Education and learning",
+          "url": "https://www.gov.uk/browse/education",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-26",
+      "title": "Friendship and the language of disagreement",
+      "regions": [
+        "United Kingdom",
+        "South Africa"
+      ],
+      "sources": [
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-27",
+      "title": "Renting a home and reading a tenancy document",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Renters’ Rights Act overview (England)",
+          "url": "https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "A2-28",
+      "title": "Social media and digital identity",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Information Commissioner's Office · Information rights",
+          "url": "https://ico.org.uk/for-the-public/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-29",
+      "title": "Customer service and the written record",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Citizens Advice · Consumer information",
+          "url": "https://www.citizensadvice.org.uk/consumer/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-30",
+      "title": "Public speaking in the community",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-31",
+      "title": "Workplace conventions and the team",
+      "regions": [
+        "United Kingdom",
+        "Jamaica"
+      ],
+      "sources": [
+        {
+          "label": "Acas · Language and workplace conflict",
+          "url": "https://www.acas.org.uk/ditching-vague-language-essential-to-resolving-workplace-conflict",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-32",
+      "title": "Community sport and fitness centres",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "Library of Congress · Baseball across a changing nation",
+          "url": "https://www.loc.gov/classroom-materials/baseball-across-a-changing-nation",
+          "kind": "regional"
+        },
+        {
+          "label": "Sport England · Active Lives surveys",
+          "url": "https://www.sportengland.org/research-and-data/data/active-lives",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-33",
+      "title": "Appointments and patient information",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-34",
+      "title": "Distance learning before and after the internet",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Education and learning",
+          "url": "https://www.gov.uk/browse/education",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-35",
+      "title": "Railway disruption and public information",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "National Rail · Travel information (Great Britain)",
+          "url": "https://www.nationalrail.co.uk/travel-information/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-36",
+      "title": "Nature reserves and watching wildlife",
+      "regions": [
+        "United Kingdom",
+        "Trinidad and Tobago",
+        "South Africa"
+      ],
+      "sources": [
+        {
+          "label": "South African History Online · Culture, heritage and identity",
+          "url": "https://sahistory.org.za/article/defining-culture-heritage-and-identity",
+          "kind": "regional"
+        },
+        {
+          "label": "Natural History Museum · Discover",
+          "url": "https://www.nhm.ac.uk/discover.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-01",
+      "title": "Community centres and the culture of volunteering",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Volunteer opportunities",
+          "url": "https://www.gov.uk/volunteering",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B1-02",
+      "title": "A Victorian town through its buildings",
+      "regions": [
+        "United Kingdom",
+        "England",
+        "Scotland"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Conservation areas",
+          "url": "https://historicengland.org.uk/advice/planning/conservation-areas/",
+          "kind": "documented"
+        },
+        {
+          "label": "National Museums Scotland · Modern and contemporary history",
+          "url": "https://www.nms.ac.uk/collections/departments/scottish-history-archaeology/modern-and-contemporary-history",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "B1-03",
+      "title": "Responsible visitors in historic places",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Place-making and regeneration",
+          "url": "https://historicengland.org.uk/advice/planning/place-making-and-regeneration/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-04",
+      "title": "Cooperation and decision-making at work",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Acas · Language and workplace conflict",
+          "url": "https://www.acas.org.uk/ditching-vague-language-essential-to-resolving-workplace-conflict",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-05",
+      "title": "The headline and the historical source",
+      "regions": [
+        "United Kingdom",
+        "Barbados"
+      ],
+      "sources": [
+        {
+          "label": "British Library · Explore the collection",
+          "url": "https://www.bl.uk/collection/explore-the-collection",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-06",
+      "title": "Second-hand bicycles and repair culture",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-07",
+      "title": "Education and the many routes into a career",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Apprenticeships · Skills for Careers",
+          "url": "https://www.skillsforcareers.education.gov.uk/pages/training-choice/apprenticeships",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B1-08",
+      "title": "Relationships and the changing household",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Folklife questionnaires",
+          "url": "https://collections.nationalmuseumsni.org/fol.ufmq",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-09",
+      "title": "The social history of healthy living",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-10",
+      "title": "Lost property and the public railway",
+      "regions": [
+        "United Kingdom",
+        "India"
+      ],
+      "sources": [
+        {
+          "label": "National Rail · Travel information (Great Britain)",
+          "url": "https://www.nationalrail.co.uk/travel-information/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-11",
+      "title": "Broadcasting and the way audiences receive information",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Ofcom · Communications and media",
+          "url": "https://www.ofcom.org.uk/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-12",
+      "title": "Protecting landscapes used by people",
+      "regions": [
+        "United Kingdom",
+        "New Zealand"
+      ],
+      "sources": [
+        {
+          "label": "Te Ara · National parks",
+          "url": "https://teara.govt.nz/en/national-parks",
+          "kind": "regional"
+        },
+        {
+          "label": "Natural History Museum · Discover",
+          "url": "https://www.nhm.ac.uk/discover.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-13",
+      "title": "Public safety and the distinction between accusation and fact",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How laws are made",
+          "url": "https://www.parliament.uk/about/how/laws/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-14",
+      "title": "Student accommodation and international campus life",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Education and learning",
+          "url": "https://www.gov.uk/browse/education",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-15",
+      "title": "Weddings, ceremonies and family traditions",
+      "regions": [
+        "United Kingdom",
+        "Singapore"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Ireland · Irish folklife",
+          "url": "https://source.museum.ie/en-IE/About/Corporate-Information/Policies-Guidelines/Irish-Folklife-Division-Acquisitions-Strategy",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-16",
+      "title": "Department stores and the changing consumer",
+      "regions": [
+        "United Kingdom",
+        "Northern Ireland"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Returns and refunds",
+          "url": "https://www.gov.uk/accepting-returns-and-giving-refunds?trk=article-ssr-frontend-pulse_little-text-block",
+          "kind": "documented"
+        },
+        {
+          "label": "National Museums NI · Costume and textiles",
+          "url": "https://collections.nationalmuseumsni.org/category/THES511031/costume-and-textiles",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "B1-17",
+      "title": "The language of British workplace correspondence",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "Acas · Workplace advice (Great Britain)",
+          "url": "https://www.acas.org.uk/advice",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-18",
+      "title": "Charities, shops and voluntary organisations",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "National Careers Service · Volunteering advice",
+          "url": "https://nationalcareers.service.gov.uk/careers-advice/advice-on-volunteering/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B1-19",
+      "title": "Seasonal work and first job applications",
+      "regions": [
+        "United Kingdom",
+        "Jamaica"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Working, jobs and pensions",
+          "url": "https://www.gov.uk/browse/working",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-20",
+      "title": "Housing, local government and settling into a town",
+      "regions": [
+        "United Kingdom",
+        "Nigeria"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Local government structure (England)",
+          "url": "https://www.gov.uk/guidance/local-government-structure-and-elections",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-21",
+      "title": "Charity runs and participation in sport",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Sport England · Active Lives surveys",
+          "url": "https://www.sportengland.org/research-and-data/data/active-lives",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-22",
+      "title": "Local tennis courts and football pitches",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Sport England · Active Lives surveys",
+          "url": "https://www.sportengland.org/research-and-data/data/active-lives",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-23",
+      "title": "Food choices, advertising and household budgets",
+      "regions": [
+        "United Kingdom",
+        "Kenya"
+      ],
+      "sources": [
+        {
+          "label": "Food Standards Agency · Food labelling and information",
+          "url": "https://www.food.gov.uk/our-work/chapter-4-informing-consumers-latest-developments-in-food-labelling-and-information",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-24",
+      "title": "The public library as a civic institution",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Libraries as a statutory service",
+          "url": "https://www.gov.uk/government/publications/guidance-on-libraries-as-a-statutory-service/libraries-as-a-statutory-service",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B1-25",
+      "title": "Language exchange and the diversity of British English",
+      "regions": [
+        "United Kingdom",
+        "Canada",
+        "Ghana",
+        "International",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "Welsh Government · Bilingual communication and signage",
+          "url": "https://www.gov.wales/welsh-language-standards-communication-and-marketing-guidelines",
+          "kind": "regional"
+        },
+        {
+          "label": "National Museums NI · Ulster Language and Dialect Archive",
+          "url": "https://www.nationalmuseumsni.org/ulster-language-and-dialect-archive",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-26",
+      "title": "Music scenes and the identity of cities",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "Smithsonian · What is jazz?",
+          "url": "https://americanhistory.si.edu/explore/projects/smithsonian-jazz/education/what-is-jazz",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "B1-27",
+      "title": "Film criticism and different kinds of audience",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "BFI · British cinema",
+          "url": "https://www.bfi.org.uk/articles/subject/british-cinema",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-28",
+      "title": "Travel writing and the journeys people remember",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "British Library · Explore the collection",
+          "url": "https://www.bl.uk/collection/explore-the-collection",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-29",
+      "title": "Debating societies and public speaking",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How Parliament works",
+          "url": "https://www.parliament.uk/about/how/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-30",
+      "title": "Festivals, heritage and community identity",
+      "regions": [
+        "United Kingdom",
+        "Kenya",
+        "Ireland"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Ireland · Irish folklife",
+          "url": "https://source.museum.ie/en-IE/About/Corporate-Information/Policies-Guidelines/Irish-Folklife-Division-Acquisitions-Strategy",
+          "kind": "regional"
+        },
+        {
+          "label": "National Museums NI · Folklife questionnaires",
+          "url": "https://collections.nationalmuseumsni.org/fol.ufmq",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-31",
+      "title": "Public rules, conventions and the meaning of fairness",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How laws are made",
+          "url": "https://www.parliament.uk/about/how/laws/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-32",
+      "title": "Working weeks, calendars and coordination",
+      "regions": [
+        "United Kingdom",
+        "Malta"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Bank holidays",
+          "url": "https://www.gov.uk/bank-holidays",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B1-33",
+      "title": "Work-life balance and the language of wellbeing",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-34",
+      "title": "The internet and the changing public conversation",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Information Commissioner's Office · Information rights",
+          "url": "https://ico.org.uk/for-the-public/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-35",
+      "title": "Local climate action and the legacy of industry",
+      "regions": [
+        "United Kingdom",
+        "Philippines",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "Museum Wales · Coal mining collections",
+          "url": "https://museum.wales/curatorial/industry/coal-mining/",
+          "kind": "regional"
+        },
+        {
+          "label": "Met Office · Weather and climate learning",
+          "url": "https://www.metoffice.gov.uk/research/library-and-archive/publications/learn",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-36",
+      "title": "Reading groups and the life of books",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "British Library · Learning resources",
+          "url": "https://www.bl.uk/about/learn/learning-resources",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-37",
+      "title": "Photography as a record of a journey",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "National Library of Scotland · Collections",
+          "url": "https://www.nls.uk/collections/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-38",
+      "title": "The public laboratory and scientific exhibitions",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-39",
+      "title": "Telephone networks and choosing a service",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Ofcom · Communications and media",
+          "url": "https://www.ofcom.org.uk/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-40",
+      "title": "Live music and the work behind a festival",
+      "regions": [
+        "United Kingdom",
+        "Malta"
+      ],
+      "sources": [
+        {
+          "label": "Smithsonian · What is jazz?",
+          "url": "https://americanhistory.si.edu/explore/projects/smithsonian-jazz/education/what-is-jazz",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-41",
+      "title": "Living abroad and negotiating belonging",
+      "regions": [
+        "International",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Canadian Heritage · Multiculturalism",
+          "url": "https://www.canada.ca/en/canadian-heritage/services/about-multiculturalism-anti-racism.html",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "B1-42",
+      "title": "Airline disruption and the passenger's journey",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Civil Aviation Authority · Air passengers",
+          "url": "https://www.caa.co.uk/air-passengers/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-43",
+      "title": "Museums and the public interpretation of art",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-44",
+      "title": "Household waste, recycling and the history of energy use",
+      "regions": [
+        "United Kingdom",
+        "New Zealand"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Housing and local services",
+          "url": "https://www.gov.uk/browse/housing-local-services",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-01",
+      "title": "The NHS and the culture of clinical care",
+      "regions": [
+        "United Kingdom",
+        "Fiji"
+      ],
+      "sources": [
+        {
+          "label": "NHS England",
+          "url": "https://www.england.nhs.uk/about/nhs-history/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-02",
+      "title": "From specimens to public confidence",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "History of Science Museum",
+          "url": "https://www.hsm.ox.ac.uk/collections",
+          "kind": "inherited"
+        }
+      ]
+    },
+    {
+      "id": "B2-03",
+      "title": "Penicillin and the history of microbiology",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "History of Science Museum",
+          "url": "https://www.hsm.ox.ac.uk/original-penicillin-culture-and-specimen",
+          "kind": "inherited"
+        },
+        {
+          "label": "Science Museum Group · Penicillin and the museum collection",
+          "url": "https://blog.sciencemuseum.org.uk/adopt-an-object-trail/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-04",
+      "title": "The double helix and the ownership of discovery",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "King’s College London · Rosalind Franklin",
+          "url": "https://www.kcl.ac.uk/people/rosalind-franklin",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-05",
+      "title": "William Harvey and the heart as a pump",
+      "regions": [
+        "United Kingdom",
+        "England"
+      ],
+      "sources": [
+        {
+          "label": "Royal College of Physicians Museum · Harvey and circulation",
+          "url": "https://history.rcp.ac.uk/exhibitions/past-exhibitions/ceaseless-motion-experimentations-circulation",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-06",
+      "title": "Chemists, medicines and public trust",
+      "regions": [
+        "United Kingdom",
+        "Belize"
+      ],
+      "sources": [
+        {
+          "label": "MHRA · Medicines packaging and patient leaflets",
+          "url": "https://www.gov.uk/guidance/medicines-packaging-labelling-and-patient-information-leaflets",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-07",
+      "title": "John Snow and the public health map",
+      "regions": [
+        "United Kingdom",
+        "England"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-08",
+      "title": "Darwin, fieldwork and conservation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Natural selection",
+          "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-09",
+      "title": "From Georgian streets to adaptive reuse",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Conservation areas",
+          "url": "https://historicengland.org.uk/advice/planning/conservation-areas/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-10",
+      "title": "Archaeology and the stories beneath the ground",
+      "regions": [
+        "United Kingdom",
+        "Northern Ireland"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Industrial history, 1800–1900",
+          "url": "https://collections.nationalmuseumsni.org/category/NMNITHES506210/modern-history-1800-1900",
+          "kind": "regional"
+        },
+        {
+          "label": "Historic England · Introductions to heritage assets",
+          "url": "https://historicengland.org.uk/listing/selection-criteria/ihas/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-11",
+      "title": "Wimbledon and the language of tennis",
+      "regions": [
+        "United Kingdom",
+        "England",
+        "Guyana"
+      ],
+      "sources": [
+        {
+          "label": "Wimbledon",
+          "url": "https://www.wimbledon.com/en_GB/about/history",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-12",
+      "title": "Basketball, from the gym to global culture",
+      "regions": [
+        "United States",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Naismith Basketball Hall of Fame · James Naismith",
+          "url": "https://www.hoophall.com/hall-of-famers/james-naismith",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-13",
+      "title": "Football clubs and local belonging",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "The Football Association · History",
+          "url": "https://www.thefa.com/about-football-association/who-we-are/history",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-14",
+      "title": "The British seaside, work and holidays",
+      "regions": [
+        "United Kingdom",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Parks Canada · National parks and reserves",
+          "url": "https://parks.canada.ca/pn-np",
+          "kind": "regional"
+        },
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-15",
+      "title": "The right to roam and British hillwalking",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Access land (England)",
+          "url": "https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam",
+          "kind": "documented"
+        },
+        {
+          "label": "NatureScot · Access rights in Scotland",
+          "url": "https://www.nature.scot/enjoying-outdoors/your-access-rights",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-16",
+      "title": "Belief and public life in Britain",
+      "regions": [
+        "United Kingdom",
+        "Scotland"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Folklife questionnaires",
+          "url": "https://collections.nationalmuseumsni.org/fol.ufmq",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-17",
+      "title": "The making of the United Kingdom",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8599/",
+          "kind": "inherited"
+        },
+        {
+          "label": "UK Parliament · Act of Union 1707",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-18",
+      "title": "Alan Turing and the public imagination of AI",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GCHQ",
+          "url": "https://www.gchq.gov.uk/information/alan-turing",
+          "kind": "inherited"
+        }
+      ]
+    },
+    {
+      "id": "B2-19",
+      "title": "Computing and the birth of the Web",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "CERN · The birth of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-20",
+      "title": "Courts, juries and the language of justice",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How laws are made",
+          "url": "https://www.parliament.uk/about/how/laws/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-21",
+      "title": "FitzRoy and Britain's weather forecasts",
+      "regions": [
+        "United Kingdom",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "Met Office",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history",
+          "kind": "inherited"
+        },
+        {
+          "label": "Met Office · History of the Shipping Forecast",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history/tragedy-and-warnings-the-origins-of-the-shipping-forecast",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-22",
+      "title": "Roads, driving and the British Highway Code",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Highway Code introduction",
+          "url": "https://www.gov.uk/guidance/the-highway-code/introduction",
+          "kind": "documented"
+        },
+        {
+          "label": "nidirect · Northern Ireland Highway Code",
+          "url": "https://www.nidirect.gov.uk/articles/highway-code",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-23",
+      "title": "From the Grand Tour to responsible tourism",
+      "regions": [
+        "United Kingdom",
+        "Europe"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-24",
+      "title": "Anatomy in the museum and the medical school",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-25",
+      "title": "Clean air and respiratory health",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-26",
+      "title": "The brain, language and the history of neuroscience",
+      "regions": [
+        "United Kingdom",
+        "Northern Ireland",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-27",
+      "title": "Jenner and the social history of vaccination",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Royal College of Physicians Museum",
+          "url": "https://history.rcp.ac.uk/collections/art-and-objects/medical-collections",
+          "kind": "inherited"
+        }
+      ]
+    },
+    {
+      "id": "B2-28",
+      "title": "Mental health, institutions and changing language",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-29",
+      "title": "Kew, gardens and the movement of plants",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Plants",
+          "url": "https://www.nhm.ac.uk/discover/plants.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-30",
+      "title": "Natural history and the public understanding of animals",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Discover",
+          "url": "https://www.nhm.ac.uk/discover.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-31",
+      "title": "Chemistry, industry and the Royal Institution",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-32",
+      "title": "Newton, Faraday and scientific demonstration",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-33",
+      "title": "Greenwich, time and the exploration of space",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Royal Museums Greenwich · Airy Transit Circle",
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/airy-transit-circle-telescope",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-34",
+      "title": "Deep time and Britain's geological landscapes",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Fossils",
+          "url": "https://www.nhm.ac.uk/discover/fossils.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-35",
+      "title": "Climate science and the public debate on change",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "IPCC · AR6 Synthesis Report (2023)",
+          "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-36",
+      "title": "Programming as a shared craft",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-37",
+      "title": "Privacy and the culture of digital security",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Information Commissioner's Office · Information rights",
+          "url": "https://ico.org.uk/for-the-public/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-38",
+      "title": "Statistics in public life: Florence Nightingale and beyond",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-39",
+      "title": "Markets and the language of political economy",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Bank of England · How money has changed over time",
+          "url": "https://www.bankofengland.co.uk/explainers/how-has-money-changed-over-time",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-40",
+      "title": "Banks, money and the City of London",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Bank of England · Decimalisation",
+          "url": "https://www.bankofengland.co.uk/education/education-resources/shillings-to-pounds-converter",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-41",
+      "title": "Companies, accounts and responsibility",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Acas · Workplace advice (Great Britain)",
+          "url": "https://www.acas.org.uk/advice",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-42",
+      "title": "Common law, contracts and everyday agreements",
+      "regions": [
+        "United Kingdom",
+        "England",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How laws are made",
+          "url": "https://www.parliament.uk/about/how/laws/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-43",
+      "title": "Parliament, elections and devolution",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8599/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-44",
+      "title": "Diplomacy, the Commonwealth and international English",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How Parliament works",
+          "url": "https://www.parliament.uk/about/how/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-45",
+      "title": "Ancient worlds in British museum collections",
+      "regions": [
+        "United Kingdom",
+        "Mediterranean"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Introductions to heritage assets",
+          "url": "https://historicengland.org.uk/listing/selection-criteria/ihas/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-46",
+      "title": "Industrialisation and the remaking of societies",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-47",
+      "title": "The English novel and the reading public",
+      "regions": [
+        "United Kingdom",
+        "Ireland",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "British Library · United States of America collection",
+          "url": "https://www.bl.uk/about/projects/eccles-institute/america-collections",
+          "kind": "regional"
+        },
+        {
+          "label": "British Library · Explore the collection",
+          "url": "https://www.bl.uk/collection/explore-the-collection",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-48",
+      "title": "Shakespeare, the stage and poetic traditions",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "British Library · First Folio archive record",
+          "url": "https://searcharchives.bl.uk/catalog/041-001578118",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-49",
+      "title": "Public art, galleries and curatorial choices",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-50",
+      "title": "Concert halls, popular music and collective listening",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "Smithsonian · What is jazz?",
+          "url": "https://americanhistory.si.edu/explore/projects/smithsonian-jazz/education/what-is-jazz",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "B2-51",
+      "title": "British cinema, television and screen storytelling",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "BFI · Introduction to the collections",
+          "url": "https://www.bfi.org.uk/bfi-national-archive/inside-archive/introduction-bfi-collections",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-52",
+      "title": "Newspapers, broadcasting and public evidence",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Ofcom · Communications and media",
+          "url": "https://www.ofcom.org.uk/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-53",
+      "title": "Universities and academic communities",
+      "regions": [
+        "United Kingdom",
+        "India"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Education and learning",
+          "url": "https://www.gov.uk/browse/education",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-54",
+      "title": "Work, apprenticeships and career paths",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Skills for Careers · Apprenticeships",
+          "url": "https://www.skillsforcareers.education.gov.uk/pages/training-choice/apprenticeships",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-55",
+      "title": "Recipes as records of everyday history",
+      "regions": [
+        "United Kingdom",
+        "Philippines",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Food Standards Agency · Cooking your food",
+          "url": "https://www.food.gov.uk/safety-hygiene/cooking-your-food?ContensisTextOnly=true",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-56",
+      "title": "Food labels, nutrition and the politics of the table",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Food Standards Agency · Food allergen labelling guidance",
+          "url": "https://www.gov.uk/government/publications/food-allergen-labelling-and-information-requirements-technical-guidance",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-57",
+      "title": "Inns, hotels and the changing idea of hospitality",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-58",
+      "title": "Brunel and the infrastructures of everyday life",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-59",
+      "title": "Garden cities, housing and the public realm",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Housing and the historic environment",
+          "url": "https://historicengland.org.uk/advice/planning/housing/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-60",
+      "title": "Coal, electricity and energy transitions",
+      "regions": [
+        "United Kingdom",
+        "Belize",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "Museum Wales · Coal mining collections",
+          "url": "https://museum.wales/curatorial/industry/coal-mining/",
+          "kind": "regional"
+        },
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-61",
+      "title": "Water, sanitation and public infrastructure",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-62",
+      "title": "Factories, warehouses and the movement of goods",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-63",
+      "title": "Swimming, athletics and public sporting spaces",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Sport England · Active Lives surveys",
+          "url": "https://www.sportengland.org/research-and-data/data/active-lives",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-64",
+      "title": "The bicycle as transport and competitive sport",
+      "regions": [
+        "United Kingdom",
+        "Europe"
+      ],
+      "sources": [
+        {
+          "label": "National Rail · Travel information (Great Britain)",
+          "url": "https://www.nationalrail.co.uk/travel-information/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-65",
+      "title": "Rugby, cricket and different sporting traditions",
+      "regions": [
+        "United Kingdom",
+        "Commonwealth",
+        "Australia"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Australia · Australian Rules football",
+          "url": "https://www.nma.gov.au/defining-moments/resources/australian-rules-football",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "B2-66",
+      "title": "Veterinary medicine and animal welfare",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "RSPCA · Animal welfare information",
+          "url": "https://www.rspca.org.uk/adviceandwelfare",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-67",
+      "title": "Ports, airports and international mobility",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Civil Aviation Authority · Air passengers",
+          "url": "https://www.caa.co.uk/air-passengers/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-68",
+      "title": "Migration, belonging and the diversity of English",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Library of Congress · Immigration and relocation in US history",
+          "url": "https://www.loc.gov/classroom-materials/immigration/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-69",
+      "title": "Englishes around the world",
+      "regions": [
+        "Australia",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-01",
+      "title": "The NHS and the culture of clinical care",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS England",
+          "url": "https://www.england.nhs.uk/about/nhs-history/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-02",
+      "title": "From specimens to public confidence",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "History of Science Museum",
+          "url": "https://www.hsm.ox.ac.uk/collections",
+          "kind": "inherited"
+        }
+      ]
+    },
+    {
+      "id": "C1-03",
+      "title": "Penicillin and the history of microbiology",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "History of Science Museum",
+          "url": "https://www.hsm.ox.ac.uk/original-penicillin-culture-and-specimen",
+          "kind": "inherited"
+        },
+        {
+          "label": "Science Museum Group · Penicillin and the museum collection",
+          "url": "https://blog.sciencemuseum.org.uk/adopt-an-object-trail/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-04",
+      "title": "The double helix and the ownership of discovery",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "King’s College London · Rosalind Franklin",
+          "url": "https://www.kcl.ac.uk/people/rosalind-franklin",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-05",
+      "title": "William Harvey and the heart as a pump",
+      "regions": [
+        "United Kingdom",
+        "England"
+      ],
+      "sources": [
+        {
+          "label": "Royal College of Physicians Museum · Harvey and circulation",
+          "url": "https://history.rcp.ac.uk/exhibitions/past-exhibitions/ceaseless-motion-experimentations-circulation",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-06",
+      "title": "Chemists, medicines and public trust",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "MHRA · Medicines packaging and patient leaflets",
+          "url": "https://www.gov.uk/guidance/medicines-packaging-labelling-and-patient-information-leaflets",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-07",
+      "title": "John Snow and the public health map",
+      "regions": [
+        "United Kingdom",
+        "England"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-08",
+      "title": "Darwin, fieldwork and conservation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Natural selection",
+          "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-09",
+      "title": "From Georgian streets to adaptive reuse",
+      "regions": [
+        "United Kingdom",
+        "Scotland"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Conservation areas",
+          "url": "https://historicengland.org.uk/advice/planning/conservation-areas/",
+          "kind": "documented"
+        },
+        {
+          "label": "National Museums Scotland · Modern and contemporary history",
+          "url": "https://www.nms.ac.uk/collections/departments/scottish-history-archaeology/modern-and-contemporary-history",
+          "kind": "regional"
+        }
+      ]
+    },
+    {
+      "id": "C1-10",
+      "title": "Archaeology and the stories beneath the ground",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Introductions to heritage assets",
+          "url": "https://historicengland.org.uk/listing/selection-criteria/ihas/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-11",
+      "title": "Wimbledon and the language of tennis",
+      "regions": [
+        "United Kingdom",
+        "England"
+      ],
+      "sources": [
+        {
+          "label": "Wimbledon",
+          "url": "https://www.wimbledon.com/en_GB/about/history",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-12",
+      "title": "Basketball, from the gym to global culture",
+      "regions": [
+        "United States",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Naismith Basketball Hall of Fame · James Naismith",
+          "url": "https://www.hoophall.com/hall-of-famers/james-naismith",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-13",
+      "title": "Football clubs and local belonging",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "The Football Association · History",
+          "url": "https://www.thefa.com/about-football-association/who-we-are/history",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-14",
+      "title": "The British seaside, work and holidays",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-15",
+      "title": "The right to roam and British hillwalking",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Access land (England)",
+          "url": "https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam",
+          "kind": "documented"
+        },
+        {
+          "label": "NatureScot · Access rights in Scotland",
+          "url": "https://www.nature.scot/enjoying-outdoors/your-access-rights",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-16",
+      "title": "Belief and public life in Britain",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Folklife questionnaires",
+          "url": "https://collections.nationalmuseumsni.org/fol.ufmq",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-17",
+      "title": "The making of the United Kingdom",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8599/",
+          "kind": "inherited"
+        },
+        {
+          "label": "UK Parliament · Act of Union 1707",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-18",
+      "title": "Alan Turing and the public imagination of AI",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GCHQ",
+          "url": "https://www.gchq.gov.uk/information/alan-turing",
+          "kind": "inherited"
+        }
+      ]
+    },
+    {
+      "id": "C1-19",
+      "title": "Computing and the birth of the Web",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "CERN · The birth of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-20",
+      "title": "Courts, juries and the language of justice",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How laws are made",
+          "url": "https://www.parliament.uk/about/how/laws/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-21",
+      "title": "FitzRoy and Britain's weather forecasts",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Met Office",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history",
+          "kind": "inherited"
+        },
+        {
+          "label": "Met Office · History of the Shipping Forecast",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history/tragedy-and-warnings-the-origins-of-the-shipping-forecast",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-22",
+      "title": "Roads, driving and the British Highway Code",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Highway Code introduction",
+          "url": "https://www.gov.uk/guidance/the-highway-code/introduction",
+          "kind": "documented"
+        },
+        {
+          "label": "nidirect · Northern Ireland Highway Code",
+          "url": "https://www.nidirect.gov.uk/articles/highway-code",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-23",
+      "title": "From the Grand Tour to responsible tourism",
+      "regions": [
+        "United Kingdom",
+        "Europe",
+        "New Zealand"
+      ],
+      "sources": [
+        {
+          "label": "Te Ara · Tramping, clubs and culture",
+          "url": "https://teara.govt.nz/en/tramping/page-1",
+          "kind": "regional"
+        },
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-24",
+      "title": "Anatomy in the museum and the medical school",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-25",
+      "title": "Clean air and respiratory health",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-26",
+      "title": "The brain, language and the history of neuroscience",
+      "regions": [
+        "United Kingdom",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-27",
+      "title": "Jenner and the social history of vaccination",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Royal College of Physicians Museum",
+          "url": "https://history.rcp.ac.uk/collections/art-and-objects/medical-collections",
+          "kind": "inherited"
+        }
+      ]
+    },
+    {
+      "id": "C1-28",
+      "title": "Mental health, institutions and changing language",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-29",
+      "title": "Kew, gardens and the movement of plants",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Plants",
+          "url": "https://www.nhm.ac.uk/discover/plants.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-30",
+      "title": "Natural history and the public understanding of animals",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Discover",
+          "url": "https://www.nhm.ac.uk/discover.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-31",
+      "title": "Chemistry, industry and the Royal Institution",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-32",
+      "title": "Newton, Faraday and scientific demonstration",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-33",
+      "title": "Greenwich, time and the exploration of space",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Royal Museums Greenwich · Airy Transit Circle",
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/airy-transit-circle-telescope",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-34",
+      "title": "Deep time and Britain's geological landscapes",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Fossils",
+          "url": "https://www.nhm.ac.uk/discover/fossils.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-35",
+      "title": "Climate science and the public debate on change",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "IPCC · AR6 Synthesis Report (2023)",
+          "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-36",
+      "title": "Programming as a shared craft",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-37",
+      "title": "Privacy and the culture of digital security",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Information Commissioner's Office · Information rights",
+          "url": "https://ico.org.uk/for-the-public/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-38",
+      "title": "Statistics in public life: Florence Nightingale and beyond",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-39",
+      "title": "Markets and the language of political economy",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Bank of England · How money has changed over time",
+          "url": "https://www.bankofengland.co.uk/explainers/how-has-money-changed-over-time",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-40",
+      "title": "Banks, money and the City of London",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Bank of England · Decimalisation",
+          "url": "https://www.bankofengland.co.uk/education/education-resources/shillings-to-pounds-converter",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-41",
+      "title": "Companies, accounts and responsibility",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Acas · Workplace advice (Great Britain)",
+          "url": "https://www.acas.org.uk/advice",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-42",
+      "title": "Common law, contracts and everyday agreements",
+      "regions": [
+        "United Kingdom",
+        "England",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How laws are made",
+          "url": "https://www.parliament.uk/about/how/laws/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-43",
+      "title": "Parliament, elections and devolution",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8599/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-44",
+      "title": "Diplomacy, the Commonwealth and international English",
+      "regions": [
+        "International",
+        "Singapore"
+      ],
+      "sources": [
+        {
+          "label": "National Library Board Singapore · Documenting hawker culture",
+          "url": "https://curiocity.nlb.gov.sg/digital-stories/our-hawkers-through-time/documenting-our-hawker-culture-and-heritage/",
+          "kind": "regional"
+        },
+        {
+          "label": "UK Parliament · How Parliament works",
+          "url": "https://www.parliament.uk/about/how/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-45",
+      "title": "Ancient worlds in British museum collections",
+      "regions": [
+        "United Kingdom",
+        "Mediterranean"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Introductions to heritage assets",
+          "url": "https://historicengland.org.uk/listing/selection-criteria/ihas/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-46",
+      "title": "Industrialisation and the remaking of societies",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-47",
+      "title": "The English novel and the reading public",
+      "regions": [
+        "United Kingdom",
+        "Ireland"
+      ],
+      "sources": [
+        {
+          "label": "British Library · Explore the collection",
+          "url": "https://www.bl.uk/collection/explore-the-collection",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-48",
+      "title": "Shakespeare, the stage and poetic traditions",
+      "regions": [
+        "United Kingdom",
+        "Nigeria"
+      ],
+      "sources": [
+        {
+          "label": "British Library · First Folio archive record",
+          "url": "https://searcharchives.bl.uk/catalog/041-001578118",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-49",
+      "title": "Public art, galleries and curatorial choices",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-50",
+      "title": "Concert halls, popular music and collective listening",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Smithsonian · What is jazz?",
+          "url": "https://americanhistory.si.edu/explore/projects/smithsonian-jazz/education/what-is-jazz",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-51",
+      "title": "British cinema, television and screen storytelling",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "BFI · Introduction to the collections",
+          "url": "https://www.bfi.org.uk/bfi-national-archive/inside-archive/introduction-bfi-collections",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-52",
+      "title": "Newspapers, broadcasting and public evidence",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "Library of Congress · American history research guides",
+          "url": "https://guides.loc.gov/american-history",
+          "kind": "regional"
+        },
+        {
+          "label": "Ofcom · Communications and media",
+          "url": "https://www.ofcom.org.uk/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-53",
+      "title": "Universities and academic communities",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Education and learning",
+          "url": "https://www.gov.uk/browse/education",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-54",
+      "title": "Work, apprenticeships and career paths",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Skills for Careers · Apprenticeships",
+          "url": "https://www.skillsforcareers.education.gov.uk/pages/training-choice/apprenticeships",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-55",
+      "title": "Recipes as records of everyday history",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Food Standards Agency · Cooking your food",
+          "url": "https://www.food.gov.uk/safety-hygiene/cooking-your-food?ContensisTextOnly=true",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-56",
+      "title": "Food labels, nutrition and the politics of the table",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Food Standards Agency · Food allergen labelling guidance",
+          "url": "https://www.gov.uk/government/publications/food-allergen-labelling-and-information-requirements-technical-guidance",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C1-57",
+      "title": "Inns, hotels and the changing idea of hospitality",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-58",
+      "title": "Brunel and the infrastructures of everyday life",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-59",
+      "title": "Garden cities, housing and the public realm",
+      "regions": [
+        "United Kingdom",
+        "Guyana"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Housing and the historic environment",
+          "url": "https://historicengland.org.uk/advice/planning/housing/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-60",
+      "title": "Coal, electricity and energy transitions",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-61",
+      "title": "Water, sanitation and public infrastructure",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-62",
+      "title": "Factories, warehouses and the movement of goods",
+      "regions": [
+        "United Kingdom",
+        "International",
+        "Northern Ireland"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Industrial history, 1800–1900",
+          "url": "https://collections.nationalmuseumsni.org/category/NMNITHES506210/modern-history-1800-1900",
+          "kind": "regional"
+        },
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-63",
+      "title": "Swimming, athletics and public sporting spaces",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Sport England · Active Lives surveys",
+          "url": "https://www.sportengland.org/research-and-data/data/active-lives",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-64",
+      "title": "The bicycle as transport and competitive sport",
+      "regions": [
+        "United Kingdom",
+        "Europe"
+      ],
+      "sources": [
+        {
+          "label": "National Rail · Travel information (Great Britain)",
+          "url": "https://www.nationalrail.co.uk/travel-information/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-65",
+      "title": "Rugby, cricket and different sporting traditions",
+      "regions": [
+        "United Kingdom",
+        "Commonwealth"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Australia · Australian Rules football",
+          "url": "https://www.nma.gov.au/defining-moments/resources/australian-rules-football",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-66",
+      "title": "Veterinary medicine and animal welfare",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "RSPCA · Animal welfare information",
+          "url": "https://www.rspca.org.uk/adviceandwelfare",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-67",
+      "title": "Ports, airports and international mobility",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Civil Aviation Authority · Air passengers",
+          "url": "https://www.caa.co.uk/air-passengers/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C1-68",
+      "title": "Migration, belonging and the diversity of English",
+      "regions": [
+        "United Kingdom",
+        "International",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Canadian Heritage · Official languages and bilingualism",
+          "url": "https://www.canada.ca/en/canadian-heritage/services/official-languages-bilingualism/about.html",
+          "kind": "regional"
+        },
+        {
+          "label": "Library of Congress · Immigration and relocation in US history",
+          "url": "https://www.loc.gov/classroom-materials/immigration/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-01",
+      "title": "The NHS and the culture of clinical care",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS England",
+          "url": "https://www.england.nhs.uk/about/nhs-history/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-02",
+      "title": "From specimens to public confidence",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "History of Science Museum",
+          "url": "https://www.hsm.ox.ac.uk/collections",
+          "kind": "inherited"
+        }
+      ]
+    },
+    {
+      "id": "C2-03",
+      "title": "Penicillin and the history of microbiology",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "History of Science Museum",
+          "url": "https://www.hsm.ox.ac.uk/original-penicillin-culture-and-specimen",
+          "kind": "inherited"
+        },
+        {
+          "label": "Science Museum Group · Penicillin and the museum collection",
+          "url": "https://blog.sciencemuseum.org.uk/adopt-an-object-trail/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-04",
+      "title": "The double helix and the ownership of discovery",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "King’s College London · Rosalind Franklin",
+          "url": "https://www.kcl.ac.uk/people/rosalind-franklin",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-05",
+      "title": "William Harvey and the heart as a pump",
+      "regions": [
+        "United Kingdom",
+        "England"
+      ],
+      "sources": [
+        {
+          "label": "Royal College of Physicians Museum · Harvey and circulation",
+          "url": "https://history.rcp.ac.uk/exhibitions/past-exhibitions/ceaseless-motion-experimentations-circulation",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-06",
+      "title": "Chemists, medicines and public trust",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "MHRA · Medicines packaging and patient leaflets",
+          "url": "https://www.gov.uk/guidance/medicines-packaging-labelling-and-patient-information-leaflets",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-07",
+      "title": "John Snow and the public health map",
+      "regions": [
+        "United Kingdom",
+        "England"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-08",
+      "title": "Darwin, fieldwork and conservation",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Natural selection",
+          "url": "https://www.nhm.ac.uk/discover/what-is-natural-selection.html",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-09",
+      "title": "From Georgian streets to adaptive reuse",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Conservation areas",
+          "url": "https://historicengland.org.uk/advice/planning/conservation-areas/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-10",
+      "title": "Archaeology and the stories beneath the ground",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Introductions to heritage assets",
+          "url": "https://historicengland.org.uk/listing/selection-criteria/ihas/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-11",
+      "title": "Wimbledon and the language of tennis",
+      "regions": [
+        "United Kingdom",
+        "England"
+      ],
+      "sources": [
+        {
+          "label": "Wimbledon",
+          "url": "https://www.wimbledon.com/en_GB/about/history",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-12",
+      "title": "Basketball, from the gym to global culture",
+      "regions": [
+        "United States",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Naismith Basketball Hall of Fame · James Naismith",
+          "url": "https://www.hoophall.com/hall-of-famers/james-naismith",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-13",
+      "title": "Football clubs and local belonging",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "The Football Association · History",
+          "url": "https://www.thefa.com/about-football-association/who-we-are/history",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-14",
+      "title": "The British seaside, work and holidays",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-15",
+      "title": "The right to roam and British hillwalking",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Access land (England)",
+          "url": "https://www.gov.uk/right-of-way-open-access-land/use-your-right-to-roam",
+          "kind": "documented"
+        },
+        {
+          "label": "NatureScot · Access rights in Scotland",
+          "url": "https://www.nature.scot/enjoying-outdoors/your-access-rights",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-16",
+      "title": "Belief and public life in Britain",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Folklife questionnaires",
+          "url": "https://collections.nationalmuseumsni.org/fol.ufmq",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-17",
+      "title": "The making of the United Kingdom",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8599/",
+          "kind": "inherited"
+        },
+        {
+          "label": "UK Parliament · Act of Union 1707",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-18",
+      "title": "Alan Turing and the public imagination of AI",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GCHQ",
+          "url": "https://www.gchq.gov.uk/information/alan-turing",
+          "kind": "inherited"
+        }
+      ]
+    },
+    {
+      "id": "C2-19",
+      "title": "Computing and the birth of the Web",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "CERN · The birth of the Web",
+          "url": "https://home.cern/science/computing/the-birth-of-the-web",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-20",
+      "title": "Courts, juries and the language of justice",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How laws are made",
+          "url": "https://www.parliament.uk/about/how/laws/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-21",
+      "title": "FitzRoy and Britain's weather forecasts",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Met Office",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history",
+          "kind": "inherited"
+        },
+        {
+          "label": "Met Office · History of the Shipping Forecast",
+          "url": "https://www.metoffice.gov.uk/about-us/who-we-are/our-history/tragedy-and-warnings-the-origins-of-the-shipping-forecast",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-22",
+      "title": "Roads, driving and the British Highway Code",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "GOV.UK · Highway Code introduction",
+          "url": "https://www.gov.uk/guidance/the-highway-code/introduction",
+          "kind": "documented"
+        },
+        {
+          "label": "nidirect · Northern Ireland Highway Code",
+          "url": "https://www.nidirect.gov.uk/articles/highway-code",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-23",
+      "title": "From the Grand Tour to responsible tourism",
+      "regions": [
+        "United Kingdom",
+        "Europe"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-24",
+      "title": "Anatomy in the museum and the medical school",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-25",
+      "title": "Clean air and respiratory health",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-26",
+      "title": "The brain, language and the history of neuroscience",
+      "regions": [
+        "United Kingdom",
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-27",
+      "title": "Jenner and the social history of vaccination",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Royal College of Physicians Museum",
+          "url": "https://history.rcp.ac.uk/collections/art-and-objects/medical-collections",
+          "kind": "inherited"
+        }
+      ]
+    },
+    {
+      "id": "C2-28",
+      "title": "Mental health, institutions and changing language",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "NHS · Healthy living",
+          "url": "https://www.nhs.uk/live-well/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-29",
+      "title": "Kew, gardens and the movement of plants",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Plants",
+          "url": "https://www.nhm.ac.uk/discover/plants.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-30",
+      "title": "Natural history and the public understanding of animals",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Discover",
+          "url": "https://www.nhm.ac.uk/discover.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-31",
+      "title": "Chemistry, industry and the Royal Institution",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-32",
+      "title": "Newton, Faraday and scientific demonstration",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-33",
+      "title": "Greenwich, time and the exploration of space",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Royal Museums Greenwich · Airy Transit Circle",
+          "url": "https://www.rmg.co.uk/royal-observatory/attractions/airy-transit-circle-telescope",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-34",
+      "title": "Deep time and Britain's geological landscapes",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Natural History Museum · Fossils",
+          "url": "https://www.nhm.ac.uk/discover/fossils.html",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-35",
+      "title": "Climate science and the public debate on change",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "IPCC · AR6 Synthesis Report (2023)",
+          "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-36",
+      "title": "Programming as a shared craft",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-37",
+      "title": "Privacy and the culture of digital security",
+      "regions": [
+        "United Kingdom",
+        "International",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "Welsh Government · Bilingual communication and signage",
+          "url": "https://www.gov.wales/welsh-language-standards-communication-and-marketing-guidelines",
+          "kind": "regional"
+        },
+        {
+          "label": "Information Commissioner's Office · Information rights",
+          "url": "https://ico.org.uk/for-the-public/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-38",
+      "title": "Statistics in public life: Florence Nightingale and beyond",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Science Museum · Objects and stories",
+          "url": "https://www.sciencemuseum.org.uk/objects-and-stories",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-39",
+      "title": "Markets and the language of political economy",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Bank of England · How money has changed over time",
+          "url": "https://www.bankofengland.co.uk/explainers/how-has-money-changed-over-time",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-40",
+      "title": "Banks, money and the City of London",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Bank of England · Decimalisation",
+          "url": "https://www.bankofengland.co.uk/education/education-resources/shillings-to-pounds-converter",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-41",
+      "title": "Companies, accounts and responsibility",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Acas · Workplace advice (Great Britain)",
+          "url": "https://www.acas.org.uk/advice",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-42",
+      "title": "Common law, contracts and everyday agreements",
+      "regions": [
+        "United Kingdom",
+        "England",
+        "Wales"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How laws are made",
+          "url": "https://www.parliament.uk/about/how/laws/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-43",
+      "title": "Parliament, elections and devolution",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8599/",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-44",
+      "title": "Diplomacy, the Commonwealth and international English",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "UK Parliament · How Parliament works",
+          "url": "https://www.parliament.uk/about/how/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-45",
+      "title": "Ancient worlds in British museum collections",
+      "regions": [
+        "United Kingdom",
+        "Mediterranean",
+        "Scotland"
+      ],
+      "sources": [
+        {
+          "label": "National Museums Scotland · Modern and contemporary history",
+          "url": "https://www.nms.ac.uk/collections/departments/scottish-history-archaeology/modern-and-contemporary-history",
+          "kind": "regional"
+        },
+        {
+          "label": "Historic England · Introductions to heritage assets",
+          "url": "https://historicengland.org.uk/listing/selection-criteria/ihas/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-46",
+      "title": "Industrialisation and the remaking of societies",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-47",
+      "title": "The English novel and the reading public",
+      "regions": [
+        "United Kingdom",
+        "Ireland"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Ireland · Historical collections",
+          "url": "https://source.museum.ie/en-IE/Collections-Research/Historical-Collections-Online-%281%29",
+          "kind": "regional"
+        },
+        {
+          "label": "British Library · Explore the collection",
+          "url": "https://www.bl.uk/collection/explore-the-collection",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-48",
+      "title": "Shakespeare, the stage and poetic traditions",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "British Library · First Folio archive record",
+          "url": "https://searcharchives.bl.uk/catalog/041-001578118",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-49",
+      "title": "Public art, galleries and curatorial choices",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-50",
+      "title": "Concert halls, popular music and collective listening",
+      "regions": [
+        "United Kingdom",
+        "Ghana"
+      ],
+      "sources": [
+        {
+          "label": "Smithsonian · What is jazz?",
+          "url": "https://americanhistory.si.edu/explore/projects/smithsonian-jazz/education/what-is-jazz",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-51",
+      "title": "British cinema, television and screen storytelling",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "BFI · Introduction to the collections",
+          "url": "https://www.bfi.org.uk/bfi-national-archive/inside-archive/introduction-bfi-collections",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-52",
+      "title": "Newspapers, broadcasting and public evidence",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Ofcom · Communications and media",
+          "url": "https://www.ofcom.org.uk/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-53",
+      "title": "Universities and academic communities",
+      "regions": [
+        "United Kingdom",
+        "Australia"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Australia · Migration experiences",
+          "url": "https://aws-digital-classroom.nma.gov.au/learning-modules/migration-experiences-defining-moments-1945-present?view_mode=student",
+          "kind": "regional"
+        },
+        {
+          "label": "GOV.UK · Education and learning",
+          "url": "https://www.gov.uk/browse/education",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-54",
+      "title": "Work, apprenticeships and career paths",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Skills for Careers · Apprenticeships",
+          "url": "https://www.skillsforcareers.education.gov.uk/pages/training-choice/apprenticeships",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-55",
+      "title": "Recipes as records of everyday history",
+      "regions": [
+        "United Kingdom",
+        "International",
+        "Singapore"
+      ],
+      "sources": [
+        {
+          "label": "National Library Board Singapore · Documenting hawker culture",
+          "url": "https://curiocity.nlb.gov.sg/digital-stories/our-hawkers-through-time/documenting-our-hawker-culture-and-heritage/",
+          "kind": "regional"
+        },
+        {
+          "label": "Food Standards Agency · Cooking your food",
+          "url": "https://www.food.gov.uk/safety-hygiene/cooking-your-food?ContensisTextOnly=true",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-56",
+      "title": "Food labels, nutrition and the politics of the table",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Food Standards Agency · Food allergen labelling guidance",
+          "url": "https://www.gov.uk/government/publications/food-allergen-labelling-and-information-requirements-technical-guidance",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "C2-57",
+      "title": "Inns, hotels and the changing idea of hospitality",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Images by theme",
+          "url": "https://historicengland.org.uk/education/schools-resources/images-by-theme/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-58",
+      "title": "Brunel and the infrastructures of everyday life",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-59",
+      "title": "Garden cities, housing and the public realm",
+      "regions": [
+        "United Kingdom",
+        "Northern Ireland"
+      ],
+      "sources": [
+        {
+          "label": "National Museums NI · Ulster Language and Dialect Archive",
+          "url": "https://www.nationalmuseumsni.org/ulster-language-and-dialect-archive",
+          "kind": "regional"
+        },
+        {
+          "label": "Historic England · Housing and the historic environment",
+          "url": "https://historicengland.org.uk/advice/planning/housing/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-60",
+      "title": "Coal, electricity and energy transitions",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-61",
+      "title": "Water, sanitation and public infrastructure",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-62",
+      "title": "Factories, warehouses and the movement of goods",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Historic England · Industrial and infrastructure heritage",
+          "url": "https://historicengland.org.uk/research/current/discover-and-understand/industry-and-infrastructure/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-63",
+      "title": "Swimming, athletics and public sporting spaces",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Sport England · Active Lives surveys",
+          "url": "https://www.sportengland.org/research-and-data/data/active-lives",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-64",
+      "title": "The bicycle as transport and competitive sport",
+      "regions": [
+        "United Kingdom",
+        "Europe"
+      ],
+      "sources": [
+        {
+          "label": "National Rail · Travel information (Great Britain)",
+          "url": "https://www.nationalrail.co.uk/travel-information/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-65",
+      "title": "Rugby, cricket and different sporting traditions",
+      "regions": [
+        "United Kingdom",
+        "Commonwealth"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Australia · Australian Rules football",
+          "url": "https://www.nma.gov.au/defining-moments/resources/australian-rules-football",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-66",
+      "title": "Veterinary medicine and animal welfare",
+      "regions": [
+        "United Kingdom"
+      ],
+      "sources": [
+        {
+          "label": "RSPCA · Animal welfare information",
+          "url": "https://www.rspca.org.uk/adviceandwelfare",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-67",
+      "title": "Ports, airports and international mobility",
+      "regions": [
+        "United Kingdom",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "Civil Aviation Authority · Air passengers",
+          "url": "https://www.caa.co.uk/air-passengers/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "C2-68",
+      "title": "Migration, belonging and the diversity of English",
+      "regions": [
+        "United Kingdom",
+        "South Africa",
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "South African History Online · Culture, heritage and identity",
+          "url": "https://sahistory.org.za/article/defining-culture-heritage-and-identity",
+          "kind": "regional"
+        },
+        {
+          "label": "Library of Congress · Immigration and relocation in US history",
+          "url": "https://www.loc.gov/classroom-materials/immigration/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A1-33",
+      "title": "Informal greetings in English",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "A2-37",
+      "title": "Messaging etiquette",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B1-45",
+      "title": "Idioms and context",
+      "regions": [
+        "International"
+      ],
+      "sources": [
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-70",
+      "title": "English on both sides of the Atlantic",
+      "regions": [
+        "United Kingdom",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "British Council · Speaking practice",
+          "url": "https://learnenglish.britishcouncil.org/free-resources/speaking",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-71",
+      "title": "American everyday institutions",
+      "regions": [
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "Library of Congress · American history research guides",
+          "url": "https://guides.loc.gov/american-history",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-72",
+      "title": "Australian English and identity",
+      "regions": [
+        "Australia"
+      ],
+      "sources": [
+        {
+          "label": "National Museum of Australia · Defining Moments Digital Classroom",
+          "url": "https://aws-digital-classroom.nma.gov.au/",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-73",
+      "title": "Canada's multilingual landscape",
+      "regions": [
+        "Canada"
+      ],
+      "sources": [
+        {
+          "label": "Government of Canada · Official languages and language skills",
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/language-skills.html",
+          "kind": "documented"
+        }
+      ]
+    },
+    {
+      "id": "B2-74",
+      "title": "Te reo Māori and English",
+      "regions": [
+        "New Zealand"
+      ],
+      "sources": [
+        {
+          "label": "Te Ara · Te reo Māori",
+          "url": "https://teara.govt.nz/en/te-reo-maori-the-maori-language",
+          "kind": "further"
+        }
+      ]
+    },
+    {
+      "id": "B2-75",
+      "title": "South Africa's linguistic diversity",
+      "regions": [
+        "South Africa"
+      ],
+      "sources": [
+        {
+          "label": "Government of South Africa · Recognition of South African Sign Language",
+          "url": "https://www.gov.za/news/media-statements/minister-zizi-kodwa-south-african-sign-language-being-recognised-official",
+          "kind": "documented"
+        }
+      ]
+    }
+  ]
+}

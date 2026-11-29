@@ -1,0 +1,24 @@
+{
+  "allNonCulturalENDataIdentical": true,
+  "allOriginalCulturalSectionsPreserved": true,
+  "allCultureIdsAndRelatedPreserved": true,
+  "noInternalCultureNoticeStrings": true,
+  "syntaxChecks": [
+    {
+      "script": 0,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": 1,
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": 2,
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "firebaseFilesUnchanged": true
+}
