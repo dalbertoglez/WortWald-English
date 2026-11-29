@@ -1,3 +1,29 @@
+# WortWald English 61 — Cultural Heritage Edition
+
+Mejora exclusiva de Cultura: 115 secciones nuevas, 136 reflexiones abiertas y fuentes contrastadas para afirmaciones concretas de 86 notas. Notas de contexto y promoción intactas. Actualización acumulada desde V57: `GUIA_ACTUALIZACION_V61.md`. Reconstrucción: `bash build.sh`.
+
+## Histórico V60
+
+# WortWald English 60 — Advanced Precision Edition
+
+Revisión C1–C2 y segunda pasada B1–B2. Promoción, Firebase y notas intactas. Actualización desde V59 o acumulada desde V57. Consulta `GUIA_ACTUALIZACION_V60.md`; reconstrucción `bash build.sh`.
+
+## Histórico V59
+
+# WortWald English 59 — Intermediate Quality Edition
+
+Auditoría B1–B2, correcciones gramaticales, ejemplos contextualizados y retirada del panel de vocabulario complementario. Auditoría de notas culturales y de contexto sin modificaciones. Promoción intacta. Diferencial acumulado desde V57. Consulta `GUIA_ACTUALIZACION_V59.md` y `AUDITORIA_NOTAS_V59.md`.
+
+## Histórico V58
+
+# WortWald English 58 — Foundations & Natural English
+
+Revisión pedagógica A1–A2: ejemplos bilingües, contextos de lectura y escucha, acepciones, traducciones alternativas, coherencia gramatical y planificación. Promoción y calificación de V57 intactas.
+
+Consulta `GUIA_ACTUALIZACION_V58.md`; reconstrucción `bash build.sh`. Informe: `src/audit58.json`.
+
+## Histórico V57
+
 # WortWald English 57 — Fair Assessment Edition
 
 Reforma del comparador de respuestas y del muestreo de los exámenes de nivel. La calificación orientativa «Aprobado sin promoción» no altera los umbrales, los requisitos por destreza, la ruta, ni los desbloqueos. Se conserva todo el banco educativo de V56 y la configuración Firebase.
