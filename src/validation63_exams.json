@@ -1,0 +1,827 @@
+{
+  "browser": "passed",
+  "cases": [
+    {
+      "id": "exam-1",
+      "q": {
+        "kind": "dictation",
+        "prompt": "Escucha y escribe la frase completa.",
+        "answer": "Lucas reads “let”.",
+        "audio": "Lucas reads “let”."
+      },
+      "given": "Lucas reads: \"Let\".",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "exam-7",
+      "q": {
+        "kind": "dictation",
+        "prompt": "Escucha y escribe la palabra o expresión.",
+        "answer": "saucepan",
+        "audio": "saucepan"
+      },
+      "given": "Saucepan.",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "exam-10",
+      "q": {
+        "kind": "type",
+        "prompt": "Escribe la entrada inglesa del fascículo: «no».",
+        "answer": "nope"
+      },
+      "given": "no.",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "exam-12",
+      "q": {
+        "kind": "dictation",
+        "prompt": "Escucha y escribe la palabra o expresión.",
+        "answer": "headscarf",
+        "audio": "headscarf"
+      },
+      "given": "Head's carve.",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "exam-14",
+      "q": {
+        "kind": "type",
+        "enCommunication07": "test",
+        "prompt": "Escribe la expresión inglesa de la nota «Pedir que repitan o hablen despacio»: No he entendido tu nombre.",
+        "answer": "I didn't catch your name."
+      },
+      "given": "I have not understood your name.",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "exam-19",
+      "q": {
+        "kind": "type",
+        "prompt": "Escribe la entrada inglesa del fascículo: «detector de humo».",
+        "answer": "smoke alarm"
+      },
+      "given": "gas detector",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "period-missing",
+      "q": {
+        "kind": "dictation",
+        "audio": "I am ready.",
+        "answer": "I am ready.",
+        "prompt": "Escucha y escribe la frase completa."
+      },
+      "given": "I am ready",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "question-mark",
+      "q": {
+        "kind": "dictation",
+        "audio": "Where are you?",
+        "answer": "Where are you?",
+        "prompt": "Escucha y escribe la frase completa."
+      },
+      "given": "Where are you",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "numeric-period",
+      "q": {
+        "kind": "type",
+        "answer": "I am 20.",
+        "prompt": "Traduce al inglés: Tengo 20 años."
+      },
+      "given": "I am 20",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "decimal",
+      "q": {
+        "kind": "dictation",
+        "audio": "It costs 1.50.",
+        "answer": "It costs 1.50.",
+        "prompt": "Escucha y escribe la frase completa."
+      },
+      "given": "It costs 150",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "decimal-2",
+      "q": {
+        "kind": "type",
+        "answer": "1.5",
+        "prompt": "Escribe el número."
+      },
+      "given": "15",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "no-negation-loss",
+      "q": {
+        "kind": "type",
+        "answer": "She is not ready.",
+        "prompt": "Pasa a la negativa (sin contracciones)."
+      },
+      "given": "She is ready.",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "no-contractions",
+      "q": {
+        "kind": "type",
+        "answer": "She is not ready.",
+        "prompt": "Pasa a la negativa (sin contracciones)."
+      },
+      "given": "She isn't ready.",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "free-contractions",
+      "q": {
+        "kind": "type",
+        "answer": "She is not ready.",
+        "prompt": "Traduce al inglés: No está preparada."
+      },
+      "given": "She isn't ready",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "dictation-no-synonyms",
+      "q": {
+        "kind": "dictation",
+        "audio": "nope",
+        "answer": "nope",
+        "prompt": "Escucha y escribe la palabra."
+      },
+      "given": "no",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "dictation-no-expansion",
+      "q": {
+        "kind": "dictation",
+        "audio": "I'm here.",
+        "answer": "I'm here.",
+        "prompt": "Escucha y escribe la frase."
+      },
+      "given": "I am here.",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "brit-us",
+      "q": {
+        "kind": "type",
+        "answer": "The centre is open.",
+        "prompt": "Traduce al inglés: El centro está abierto."
+      },
+      "given": "The center is open.",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "brit-us-explicit",
+      "q": {
+        "kind": "type",
+        "answer": "colour",
+        "prompt": "Escribe la grafía británica."
+      },
+      "given": "color",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "regional-lex",
+      "q": {
+        "kind": "type",
+        "answer": "lorry",
+        "prompt": "Traduce al inglés: «camión»."
+      },
+      "given": "truck",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "regional-dictation",
+      "q": {
+        "kind": "dictation",
+        "answer": "lorry",
+        "audio": "lorry",
+        "prompt": "Escucha y escribe la palabra."
+      },
+      "given": "truck",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "smoke-detector",
+      "q": {
+        "kind": "type",
+        "answer": "smoke alarm",
+        "prompt": "Traduce al inglés: «detector de humo»."
+      },
+      "given": "smoke detector",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "strict-register",
+      "q": {
+        "kind": "type",
+        "answer": "nope",
+        "prompt": "Escribe la expresión coloquial de no."
+      },
+      "given": "no",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "spelling-exact",
+      "q": {
+        "kind": "ww34Spell",
+        "answer": "saucepan",
+        "prompt": "Escribe la palabra con la ortografía exacta."
+      },
+      "given": "saucepann",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "capitalisation",
+      "q": {
+        "kind": "type",
+        "answer": "Monday",
+        "prompt": "Escribe con mayúscula inicial."
+      },
+      "given": "monday",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "ambiguous-tense",
+      "q": {
+        "kind": "type",
+        "answer": "He has gone.",
+        "prompt": "Traduce al inglés: Se ha ido."
+      },
+      "given": "He is gone.",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "wrong-meaning",
+      "q": {
+        "kind": "type",
+        "answer": "dub",
+        "prompt": "Traduce al inglés (poner voces en otro idioma a una película): «doblar»."
+      },
+      "given": "fold",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "choice-no-alias",
+      "q": {
+        "kind": "choice",
+        "answer": "nope",
+        "choices": [
+          "nope",
+          "never",
+          "yes"
+        ],
+        "prompt": "Elige la opción."
+      },
+      "given": "no",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "comma-meaning",
+      "q": {
+        "kind": "dictation",
+        "answer": "Let's eat, Grandma.",
+        "audio": "Let's eat, Grandma.",
+        "prompt": "Escucha y escribe la frase."
+      },
+      "given": "Let's eat Grandma.",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "apostrophe-meaning",
+      "q": {
+        "kind": "type",
+        "answer": "the boys' room",
+        "prompt": "Completa el posesivo."
+      },
+      "given": "the boy's room",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "wrong-tense",
+      "q": {
+        "kind": "type",
+        "answer": "She went home.",
+        "prompt": "Traduce al inglés: Ella fue a casa."
+      },
+      "given": "She goes home.",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "id": "optional-intro-comma",
+      "q": {
+        "kind": "dictation",
+        "prompt": "Escucha y escribe la frase.",
+        "answer": "After lunch, I go home.",
+        "audio": "After lunch, I go home."
+      },
+      "given": "After lunch I go home.",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "id": "relative-clause-comma",
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés.",
+        "answer": "My brothers, who live in London, are here."
+      },
+      "given": "My brothers who live in London are here.",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «contar con».",
+        "answer": "rely on"
+      },
+      "given": "depend on",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «investigar».",
+        "answer": "look into"
+      },
+      "given": "investigate",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «posponer».",
+        "answer": "put off"
+      },
+      "given": "postpone",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «rechazar».",
+        "answer": "turn down"
+      },
+      "given": "reject",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «en realidad».",
+        "answer": "actually"
+      },
+      "given": "in fact",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «finalmente».",
+        "answer": "eventually"
+      },
+      "given": "in the end",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «ayudar».",
+        "answer": "assist"
+      },
+      "given": "help",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «elevar; plantear».",
+        "answer": "raise"
+      },
+      "given": "rise",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «sensato».",
+        "answer": "sensible"
+      },
+      "given": "sensitive",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «recibo».",
+        "answer": "receipt"
+      },
+      "given": "recipe",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «económico».",
+        "answer": "economic"
+      },
+      "given": "economical",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "dictation",
+        "prompt": "Escucha y escribe la expresión.",
+        "answer": "put off",
+        "audio": "put off"
+      },
+      "given": "postpone",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «diagnóstico provisional».",
+        "answer": "working diagnosis"
+      },
+      "given": "provisional diagnosis",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «implicar necesariamente».",
+        "answer": "entail"
+      },
+      "given": "imply",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «responsabilidad jurídica».",
+        "answer": "liability"
+      },
+      "given": "legal liability",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «afectar».",
+        "answer": "affect"
+      },
+      "given": "effect",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «provocar».",
+        "answer": "bring about"
+      },
+      "given": "cause",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «encontrarse con».",
+        "answer": "come across"
+      },
+      "given": "encounter",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «compensar».",
+        "answer": "make up for"
+      },
+      "given": "compensate for",
+      "expected": true,
+      "result": true,
+      "exam": true
+    },
+    {
+      "q": {
+        "kind": "type",
+        "prompt": "Traduce al inglés: «elogio».",
+        "answer": "compliment"
+      },
+      "given": "complement",
+      "expected": false,
+      "result": false,
+      "exam": false
+    },
+    {
+      "q": {
+        "kind": "dictation",
+        "prompt": "Escucha y escribe la expresión.",
+        "answer": "bring about",
+        "audio": "bring about"
+      },
+      "given": "cause",
+      "expected": false,
+      "result": false,
+      "exam": false
+    }
+  ],
+  "samples": [
+    {
+      "level": "A1",
+      "count": 20,
+      "skills": {
+        "reading": 5,
+        "audio": 5,
+        "vocab": 5,
+        "grammar": 5
+      },
+      "authored60": 0,
+      "ok": true
+    },
+    {
+      "level": "A2",
+      "count": 20,
+      "skills": {
+        "reading": 5,
+        "grammar": 5,
+        "vocab": 5,
+        "audio": 5
+      },
+      "authored60": 0,
+      "ok": true
+    },
+    {
+      "level": "B1",
+      "count": 20,
+      "skills": {
+        "vocab": 5,
+        "grammar": 5,
+        "reading": 5,
+        "audio": 5
+      },
+      "authored60": 0,
+      "ok": true
+    },
+    {
+      "level": "B2",
+      "count": 20,
+      "skills": {
+        "grammar": 5,
+        "audio": 5,
+        "reading": 5,
+        "vocab": 5
+      },
+      "authored60": 0,
+      "ok": true
+    },
+    {
+      "level": "C1",
+      "count": 20,
+      "skills": {
+        "audio": 5,
+        "reading": 5,
+        "vocab": 5,
+        "grammar": 5
+      },
+      "authored60": 0,
+      "ok": true
+    },
+    {
+      "level": "C2",
+      "count": 20,
+      "skills": {
+        "vocab": 5,
+        "grammar": 5,
+        "audio": 5,
+        "reading": 5
+      },
+      "authored60": 0,
+      "ok": true
+    },
+    {
+      "level": "B1",
+      "scope": "route",
+      "count": 100,
+      "skills": {
+        "grammar": 25,
+        "vocab": 25,
+        "audio": 25,
+        "reading": 25
+      },
+      "ok": true
+    },
+    {
+      "level": "B2",
+      "scope": "specific",
+      "count": 100,
+      "skills": {
+        "reading": 25,
+        "grammar": 25,
+        "vocab": 25,
+        "audio": 25
+      },
+      "ok": true
+    },
+    {
+      "level": "C1",
+      "scope": "route",
+      "count": 100,
+      "skills": {
+        "vocab": 25,
+        "grammar": 25,
+        "reading": 25,
+        "audio": 25
+      },
+      "ok": true
+    },
+    {
+      "level": "C2",
+      "scope": "specific",
+      "count": 100,
+      "skills": {
+        "grammar": 25,
+        "audio": 25,
+        "reading": 25,
+        "vocab": 25
+      },
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "correctionPass": 53,
+  "correctionTotal": 53,
+  "contexts": [
+    {
+      "id": "C1-01",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C1-07",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C1-09",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C1-36",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C1-46",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C1-51",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C2-01",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C2-16",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C2-36",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C2-41",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C2-51",
+      "ok": true,
+      "bank": 2
+    },
+    {
+      "id": "C2-61",
+      "ok": true,
+      "bank": 2
+    }
+  ],
+  "supplementHidden": true
+}

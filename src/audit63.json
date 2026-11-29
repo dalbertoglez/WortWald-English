@@ -1,0 +1,1737 @@
+{
+  "scope": "Structural audit of every note; targeted original bilingual dialogues and questions, not a manual review of each legacy phrase or question. Clarification drills retained as optional reference, excluded from new generation where at least three alternatives exist.",
+  "notes": 562,
+  "questionsBefore": 10330,
+  "questionsAfter": 10408,
+  "phrasesBefore": 7050,
+  "phrasesAfter": 7206,
+  "stats": {
+    "templateNotes": 263,
+    "removedTemplateParagraphs": 526,
+    "clarificationPhraseOccurrences": 2630,
+    "clarificationQuestions": 5260,
+    "spanishTitles": 317,
+    "dialogues": 78,
+    "newQuestions": 78,
+    "newPhraseOccurrences": 156
+  },
+  "newDialoguesByLevel": {
+    "A1": 18,
+    "A2": 12,
+    "B1": 12,
+    "B2": 12,
+    "C1": 12,
+    "C2": 12
+  },
+  "noQuestionsBefore": 113,
+  "noQuestionsAfter": 113,
+  "items": [
+    {
+      "id": "own13-A1-01",
+      "level": "A1",
+      "situation": "Presentarte a una compañera de clase"
+    },
+    {
+      "id": "own13-A1-02",
+      "level": "A1",
+      "situation": "Enseñar una foto de familia"
+    },
+    {
+      "id": "own13-A1-03",
+      "level": "A1",
+      "situation": "Pagar en una tienda"
+    },
+    {
+      "id": "own13-A1-04",
+      "level": "A1",
+      "situation": "Hablar de la rutina"
+    },
+    {
+      "id": "own13-A1-05",
+      "level": "A1",
+      "situation": "Ofrecer una bebida"
+    },
+    {
+      "id": "own13-A1-06",
+      "level": "A1",
+      "situation": "Pedir indicaciones en la calle"
+    },
+    {
+      "id": "own13-A1-07",
+      "level": "A1",
+      "situation": "Probarse ropa"
+    },
+    {
+      "id": "own13-A1-08",
+      "level": "A1",
+      "situation": "Buscar un objeto en casa"
+    },
+    {
+      "id": "own13-A1-09",
+      "level": "A1",
+      "situation": "Pedir material en clase"
+    },
+    {
+      "id": "own13-A1-10",
+      "level": "A1",
+      "situation": "Acordar una fecha"
+    },
+    {
+      "id": "own13-A1-11",
+      "level": "A1",
+      "situation": "Concertar una cita"
+    },
+    {
+      "id": "own13-A1-12",
+      "level": "A1",
+      "situation": "Pedir en una cafetería"
+    },
+    {
+      "id": "own13-A1-13",
+      "level": "A1",
+      "situation": "Comprar fruta"
+    },
+    {
+      "id": "own13-A1-14",
+      "level": "A1",
+      "situation": "Subir al autobús"
+    },
+    {
+      "id": "own13-A1-15",
+      "level": "A1",
+      "situation": "Salir con mal tiempo"
+    },
+    {
+      "id": "own13-A1-23",
+      "level": "A1",
+      "situation": "Llegar al hotel"
+    },
+    {
+      "id": "own13-A1-24",
+      "level": "A1",
+      "situation": "Contestar al teléfono"
+    },
+    {
+      "id": "own13-A1-32",
+      "level": "A1",
+      "situation": "Entender un cartel"
+    },
+    {
+      "id": "own13-A2-01",
+      "level": "A2",
+      "situation": "Organizar una escapada"
+    },
+    {
+      "id": "own13-A2-03",
+      "level": "A2",
+      "situation": "Rechazar una invitación con cortesía"
+    },
+    {
+      "id": "own13-A2-04",
+      "level": "A2",
+      "situation": "Comparar dos viviendas"
+    },
+    {
+      "id": "own13-A2-06",
+      "level": "A2",
+      "situation": "Resolver un error en un restaurante"
+    },
+    {
+      "id": "own13-A2-07",
+      "level": "A2",
+      "situation": "Repartir tareas domésticas"
+    },
+    {
+      "id": "own13-A2-11",
+      "level": "A2",
+      "situation": "Devolver una compra en línea"
+    },
+    {
+      "id": "own13-A2-15",
+      "level": "A2",
+      "situation": "Pedir ayuda con un dispositivo"
+    },
+    {
+      "id": "own13-A2-18",
+      "level": "A2",
+      "situation": "Preparar un trabajo escolar"
+    },
+    {
+      "id": "own13-A2-20",
+      "level": "A2",
+      "situation": "Confirmar la puerta de embarque"
+    },
+    {
+      "id": "own13-A2-27",
+      "level": "A2",
+      "situation": "Visitar una vivienda de alquiler"
+    },
+    {
+      "id": "own13-A2-35",
+      "level": "A2",
+      "situation": "Buscar una alternativa de transporte"
+    },
+    {
+      "id": "own13-A2-36",
+      "level": "A2",
+      "situation": "Observar animales sin molestarlos"
+    },
+    {
+      "id": "own13-B1-01",
+      "level": "B1",
+      "situation": "Acordar tareas de voluntariado"
+    },
+    {
+      "id": "own13-B1-04",
+      "level": "B1",
+      "situation": "Negociar una decisión de equipo"
+    },
+    {
+      "id": "own13-B1-06",
+      "level": "B1",
+      "situation": "Inspeccionar una bicicleta usada"
+    },
+    {
+      "id": "own13-B1-10",
+      "level": "B1",
+      "situation": "Dar datos sobre una maleta perdida"
+    },
+    {
+      "id": "own13-B1-14",
+      "level": "B1",
+      "situation": "Informarse de un curso en el extranjero"
+    },
+    {
+      "id": "own13-B1-19",
+      "level": "B1",
+      "situation": "Hablar de disponibilidad laboral"
+    },
+    {
+      "id": "own13-B1-24",
+      "level": "B1",
+      "situation": "Renovar un préstamo de biblioteca"
+    },
+    {
+      "id": "own13-B1-27",
+      "level": "B1",
+      "situation": "Comentar una película"
+    },
+    {
+      "id": "own13-B1-29",
+      "level": "B1",
+      "situation": "Responder a una pregunta en público"
+    },
+    {
+      "id": "own13-B1-39",
+      "level": "B1",
+      "situation": "Elegir una tarifa de móvil"
+    },
+    {
+      "id": "own13-B1-42",
+      "level": "B1",
+      "situation": "Reclamar equipaje en un aeropuerto"
+    },
+    {
+      "id": "own13-B1-44",
+      "level": "B1",
+      "situation": "Consultar normas de reciclaje"
+    },
+    {
+      "id": "own13-B2-02",
+      "level": "B2",
+      "situation": "Aclarar una incidencia de laboratorio"
+    },
+    {
+      "id": "own13-B2-08",
+      "level": "B2",
+      "situation": "Interpretar una observación ecológica"
+    },
+    {
+      "id": "own13-B2-09",
+      "level": "B2",
+      "situation": "Leer un plano de arquitectura"
+    },
+    {
+      "id": "own13-B2-18",
+      "level": "B2",
+      "situation": "Describir un sistema de IA"
+    },
+    {
+      "id": "own13-B2-21",
+      "level": "B2",
+      "situation": "Interpretar un pronóstico"
+    },
+    {
+      "id": "own13-B2-38",
+      "level": "B2",
+      "situation": "Describir un gráfico"
+    },
+    {
+      "id": "own13-B2-42",
+      "level": "B2",
+      "situation": "Aclarar una cláusula de un contrato"
+    },
+    {
+      "id": "own13-B2-47",
+      "level": "B2",
+      "situation": "Debatir una perspectiva narrativa"
+    },
+    {
+      "id": "own13-B2-52",
+      "level": "B2",
+      "situation": "Comprobar una noticia"
+    },
+    {
+      "id": "own13-B2-53",
+      "level": "B2",
+      "situation": "Consultar un requisito universitario"
+    },
+    {
+      "id": "own13-B2-57",
+      "level": "B2",
+      "situation": "Reclamar por ruido en un hotel"
+    },
+    {
+      "id": "own13-B2-62",
+      "level": "B2",
+      "situation": "Coordinar una entrega en un almacén"
+    },
+    {
+      "id": "own13-C1-01",
+      "level": "C1",
+      "situation": "Distinguir observación e hipótesis en un traspaso"
+    },
+    {
+      "id": "own13-C1-07",
+      "level": "C1",
+      "situation": "Interpretar un estudio observacional"
+    },
+    {
+      "id": "own13-C1-09",
+      "level": "C1",
+      "situation": "Debatir la reutilización de un edificio"
+    },
+    {
+      "id": "own13-C1-10",
+      "level": "C1",
+      "situation": "Interpretar una excavación"
+    },
+    {
+      "id": "own13-C1-18",
+      "level": "C1",
+      "situation": "Evaluar un modelo con datos nuevos"
+    },
+    {
+      "id": "own13-C1-35",
+      "level": "C1",
+      "situation": "Precisar un argumento sobre clima"
+    },
+    {
+      "id": "own13-C1-38",
+      "level": "C1",
+      "situation": "Explicar una limitación estadística"
+    },
+    {
+      "id": "own13-C1-42",
+      "level": "C1",
+      "situation": "Interpretar lenguaje contractual"
+    },
+    {
+      "id": "own13-C1-49",
+      "level": "C1",
+      "situation": "Discutir la atribución de una obra"
+    },
+    {
+      "id": "own13-C1-52",
+      "level": "C1",
+      "situation": "Valorar una fuente periodística"
+    },
+    {
+      "id": "own13-C1-57",
+      "level": "C1",
+      "situation": "Recuperar la confianza de un huésped"
+    },
+    {
+      "id": "own13-C1-62",
+      "level": "C1",
+      "situation": "Analizar un cuello de botella"
+    },
+    {
+      "id": "own13-C2-02",
+      "level": "C2",
+      "situation": "Interpretar un informe diagnóstico ficticio"
+    },
+    {
+      "id": "own13-C2-07",
+      "level": "C2",
+      "situation": "Analizar una afirmación causal"
+    },
+    {
+      "id": "own13-C2-09",
+      "level": "C2",
+      "situation": "Matizar una crítica arquitectónica"
+    },
+    {
+      "id": "own13-C2-18",
+      "level": "C2",
+      "situation": "Delimitar la responsabilidad de un sistema generativo"
+    },
+    {
+      "id": "own13-C2-21",
+      "level": "C2",
+      "situation": "Comunicar incertidumbre meteorológica"
+    },
+    {
+      "id": "own13-C2-36",
+      "level": "C2",
+      "situation": "Interpretar una garantía de software"
+    },
+    {
+      "id": "own13-C2-38",
+      "level": "C2",
+      "situation": "Interpretar la robustez de un análisis"
+    },
+    {
+      "id": "own13-C2-42",
+      "level": "C2",
+      "situation": "Interpretar un argumento jurídico ficticio"
+    },
+    {
+      "id": "own13-C2-47",
+      "level": "C2",
+      "situation": "Interpretar ironía en una novela"
+    },
+    {
+      "id": "own13-C2-52",
+      "level": "C2",
+      "situation": "Examinar un encuadre periodístico"
+    },
+    {
+      "id": "own13-C2-58",
+      "level": "C2",
+      "situation": "Evaluar costes a lo largo de la vida útil"
+    },
+    {
+      "id": "own13-C2-62",
+      "level": "C2",
+      "situation": "Analizar resiliencia de suministros"
+    }
+  ],
+  "clarificationNotes": [
+    {
+      "id": "own13-A1-10",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A1-14",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A1-16",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A1-20",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A1-21",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A1-22",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A1-26",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A1-30",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A1-31",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A1-32",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-01",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-02",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-03",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-05",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-06",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-11",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-12",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-15",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-16",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-21",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-24",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-25",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-26",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-27",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-28",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-29",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-30",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-A2-33",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-01",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-02",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-03",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-04",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-05",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-06",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-07",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-08",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-10",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-12",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-14",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-15",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-16",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-17",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-18",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-19",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-20",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-21",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-22",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-23",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-24",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-25",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-26",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-27",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-28",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-29",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-30",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-31",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-32",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-33",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-34",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-37",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-38",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-39",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-40",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-41",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-42",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-43",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B1-44",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-01",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-02",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-03",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-04",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-05",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-06",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-07",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-08",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-09",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-10",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-11",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-12",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-13",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-14",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-15",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-16",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-17",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-18",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-19",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-20",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-21",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-22",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-23",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-24",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-25",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-26",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-27",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-28",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-29",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-30",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-31",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-32",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-33",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-34",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-36",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-39",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-40",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-41",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-42",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-43",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-44",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-45",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-46",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-48",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-49",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-50",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-51",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-52",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-53",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-55",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-56",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-57",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-58",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-59",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-60",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-61",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-62",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-63",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-64",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-65",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-66",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-67",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-B2-69",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-01",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-02",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-03",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-04",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-05",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-06",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-07",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-08",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-09",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-10",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-11",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-12",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-13",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-14",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-15",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-16",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-17",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-18",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-19",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-20",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-21",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-22",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-23",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-24",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-25",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-26",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-27",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-28",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-29",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-30",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-31",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-32",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-33",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-34",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-35",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-36",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-39",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-40",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-41",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-42",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-43",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-44",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-45",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-47",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-48",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-49",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-50",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-51",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-52",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-53",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-54",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-55",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-56",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-57",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-58",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-59",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-60",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-61",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-62",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-63",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-64",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-65",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-66",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-67",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C1-68",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-01",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-02",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-03",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-04",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-05",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-06",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-07",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-08",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-09",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-10",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-11",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-12",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-13",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-14",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-15",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-16",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-17",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-18",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-19",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-20",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-21",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-22",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-23",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-24",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-25",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-26",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-27",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-28",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-29",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-30",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-31",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-32",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-33",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-34",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-35",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-36",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-37",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-38",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-39",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-40",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-41",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-42",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-43",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-44",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-45",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-46",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-47",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-48",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-49",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-50",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-51",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-52",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-53",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-54",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-55",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-56",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-57",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-58",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-59",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-60",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-61",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-62",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-63",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-64",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-65",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-66",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-67",
+      "phrases": 10,
+      "questions": 20
+    },
+    {
+      "id": "own13-C2-68",
+      "phrases": 10,
+      "questions": 20
+    }
+  ]
+}

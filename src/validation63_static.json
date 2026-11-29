@@ -1,0 +1,15 @@
+{
+  "otherDataIdentical": true,
+  "cultureDataIdentical": true,
+  "notesAndChapterLinksPreserved": true,
+  "existingQuestionIndicesAndGroupsPreserved": true,
+  "allChoicesStructurallyValid": true,
+  "syntaxChecks": [
+    true,
+    true,
+    true
+  ],
+  "singleTerritoryFilter": true,
+  "sourceRebuildExact": true,
+  "firebaseUnchanged": true
+}
