@@ -1,0 +1,25 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json,traceback
+R=Path(__file__).resolve().parents[1];out={'browser':'pending','errors':[]}
+def save():
+ (R/'src/validation62.json').write_text(json.dumps(out,ensure_ascii=False,indent=2));print({k:v for k,v in out.items() if k not in ('regressions','failedArticles')},flush=True)
+try:
+ with sync_playwright() as p:
+  b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu']);page=b.new_page(viewport={'width':390,'height':844});page.on('pageerror',lambda e:out['errors'].append(str(e)))
+  page.evaluate('''()=>{for(const name of ['localStorage','sessionStorage']){let m=new Map();Object.defineProperty(window,name,{value:{getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,String(v)),removeItem:k=>m.delete(k),clear:()=>m.clear(),key:i=>Array.from(m.keys())[i]??null,get length(){return m.size;}}});}}''')
+  page.set_content((R/'docs/index.html').read_text(),wait_until='domcontentloaded',timeout=45000);page.wait_for_function('window.WWEnglish?.v62?.version===62',timeout=45000);out['browser']='booted';save()
+  ids=[x['id'] for x in json.loads((R/'src/audit62.json').read_text())['items']]
+  samples=page.evaluate('''ids=>ids.flatMap(id=>['en','es'].flatMap(lang=>['library','dossier','lesson'].map(mode=>{const n=WWEnglish.v62.culture(id);let el=document.createElement('div');el.innerHTML=WWEnglish.v62.article(id,lang,mode);let body=el.querySelector('.en05-article');return {id,lang,mode,ok:!!body&&body.getAttribute('data-en05-lang')===lang&&body.getAttribute('data-en05-mode')===mode&&body.querySelectorAll('.en05-section').length===n.sections.length+(n.ww61.reflection?1:0)&&!(/External references pending|verification pending|pendientes de incorporación|pendiente de revisión|not been fact-checked|ww61-source-status/i.test(body.innerHTML))&&!!body.querySelector('.ww61-background')===n.ww61.sharedBackground&&!!body.querySelector('.ww61-reflection')===!!n.ww61.reflection&&body.querySelectorAll('.en05-sources a').length===n.sources.length&&Array.from(body.querySelectorAll('.ww62-regional a')).every(a=>n.sources.some(z=>z.url===a.href))&&body.querySelectorAll('.ww62-regional').length===n.sections.filter(s=>s.ww62Region).length&&!body.querySelector('.en-flag')};})))''',ids)
+  out['articlePass']=sum(x['ok'] for x in samples);out['articleTotal']=len(samples);out['failedArticles']=[x for x in samples if not x['ok']];save()
+  rows=json.loads((R/'tests/assessment57_cases.json').read_text());out['regressions']=page.evaluate('(rows)=>rows.map(x=>WWEnglish.v57.judge(x.q,x.given).ok===x.expected&&WWEnglish.exam19Equal(x.q,x.given)===x.expected)',rows)
+  page.evaluate("()=>{document.querySelector('[data-value=\"culture\"]')?.click()}");out['libraryVisible']=page.locator('#en05-results').count()>0
+  out['filters']={}
+  if out['libraryVisible']:
+   for region in ['United States','Wales','Scotland','Northern Ireland','Canada','Australia','New Zealand','Ireland','South Africa','Singapore']:
+    page.locator('#en05-region').select_option(region); actual=page.locator('[data-en05-open]').evaluate_all('(els)=>els.map(e=>e.dataset.en05Open)');expected=page.evaluate('(r)=>Object.values(WWEnglish.cultureNotes).filter(n=>n.ww62.regions.includes(r)).map(n=>n.cid)',region);out['filters'][region]=len(actual)>0 and sorted(actual)==sorted(expected)
+   page.locator('#en05-region').select_option('Wales');page.locator('#en05-level').select_option('A1');out['combinedFilter']=page.locator('[data-en05-open="A1-32"]').count()==1 and all(x.startswith('A1-') for x in page.locator('[data-en05-open]').evaluate_all('(els)=>els.map(e=>e.dataset.en05Open)'))
+   page.locator('#en05-search').fill('A1-32');page.locator('[data-en05-open="A1-32"]').click(timeout=5000);out['articleVisible']=page.locator('.ww62-regional').count()==1;page.locator('[data-en05-language="es"]').first.click(timeout=5000);out['spanishVisible']=page.locator('.en05-article[data-en05-lang="es"]').count()==1;out['mobileNoOverflow']=page.evaluate('document.documentElement.scrollWidth <= innerWidth+1');page.screenshot(path='/tmp/ww62culture.png',full_page=False)
+   page.evaluate("()=>WWEnglish.openCulture('C2-37')");page.locator('.ww61-background summary').click(timeout=5000);out['expandable']=page.locator('.ww61-background[open]').count()==1;page.set_viewport_size({'width':1280,'height':900});out['desktopNoOverflow']=page.evaluate('document.documentElement.scrollWidth <= innerWidth+1');page.screenshot(path='/tmp/ww62desktop.png',full_page=False)
+  out['browser']='passed' if out['articlePass']==out['articleTotal'] and all(out['regressions']) and not out['errors'] and all(out['filters'].values()) and all(out.get(k,False) for k in ['libraryVisible','articleVisible','spanishVisible','expandable','mobileNoOverflow','desktopNoOverflow','combinedFilter']) else 'partial';save();b.close()
+except Exception as e:out['browser']='partial';out['error']=str(e);save();traceback.print_exc()
