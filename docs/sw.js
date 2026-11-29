@@ -1,5 +1,5 @@
 // Cache only public application assets. Do not cache authentication or private user data.
-const CACHE='wwenglish01-v55';
+const CACHE='wwenglish01-v56';
 const FILES=['./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
 const URLS=FILES.map(f=>new URL(f,self.registration.scope).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(new URL(f,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
