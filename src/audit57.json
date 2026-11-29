@@ -1,0 +1,219 @@
+{
+  "scope": "Static audit of the stored EN payload, excluding art and archived original texts. Runtime-generated questions are filtered separately by assessment57.js. Flags are candidates for review, not confirmed linguistic errors.",
+  "chapters": 326,
+  "grammar_cards": 480,
+  "chapter_word_entries": 23960,
+  "word_entries_by_level": {
+    "A1": 3422,
+    "A2": 4083,
+    "B1": 4126,
+    "B2": 4183,
+    "C1": 4153,
+    "C2": 3993
+  },
+  "word_entries_with_shared_spanish_gloss": {
+    "A1": 561,
+    "A2": 733,
+    "B1": 641,
+    "B2": 805,
+    "C1": 673,
+    "C2": 542
+  },
+  "distinct_spanish_glosses_with_multiple_english_forms": 1294,
+  "explicit_question_objects": 46216,
+  "explicit_questions_by_level": {
+    "A1": 953,
+    "A2": 1496,
+    "B1": 2466,
+    "B2": 4146,
+    "C1": 3941,
+    "C2": 3972,
+    "sin nivel explícito": 29242
+  },
+  "flag_counts": {
+    "template_candidate": 268
+  },
+  "flag_examples": {
+    "template_candidate": [
+      {
+        "path": "EN/chapters/9/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "month"
+      },
+      {
+        "path": "EN/chapters/13/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "stay"
+      },
+      {
+        "path": "EN/chapters/15/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "swimming"
+      },
+      {
+        "path": "EN/chapters/18/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "rest"
+      },
+      {
+        "path": "EN/chapters/19/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "slide"
+      },
+      {
+        "path": "EN/chapters/20/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "spoon"
+      },
+      {
+        "path": "EN/chapters/21/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "doctor"
+      },
+      {
+        "path": "EN/chapters/25/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "excited"
+      },
+      {
+        "path": "EN/chapters/29/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "sand"
+      },
+      {
+        "path": "EN/chapters/30/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "passport"
+      },
+      {
+        "path": "EN/chapters/31/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "push"
+      },
+      {
+        "path": "EN/chapters/32/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "luggage"
+      },
+      {
+        "path": "EN/chapters/33/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "pain"
+      },
+      {
+        "path": "EN/chapters/34/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "covered"
+      },
+      {
+        "path": "EN/chapters/35/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "furniture"
+      },
+      {
+        "path": "EN/chapters/36/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "mistake"
+      },
+      {
+        "path": "EN/chapters/37/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "knife"
+      },
+      {
+        "path": "EN/chapters/39/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "traffic lights"
+      },
+      {
+        "path": "EN/chapters/42/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "checkout"
+      },
+      {
+        "path": "EN/chapters/43/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "audience"
+      },
+      {
+        "path": "EN/chapters/44/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "signature"
+      },
+      {
+        "path": "EN/chapters/46/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "update"
+      },
+      {
+        "path": "EN/chapters/47/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "main course"
+      },
+      {
+        "path": "EN/chapters/50/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "forecast"
+      },
+      {
+        "path": "EN/chapters/52/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "schedule"
+      },
+      {
+        "path": "EN/chapters/55/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "obligation"
+      },
+      {
+        "path": "EN/chapters/56/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "prize"
+      },
+      {
+        "path": "EN/chapters/57/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "misunderstanding"
+      },
+      {
+        "path": "EN/chapters/58/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "furnished"
+      },
+      {
+        "path": "EN/chapters/59/extra09/reading/2",
+        "prompt": "Which expression appears in their notes?",
+        "answer": "profile"
+      }
+    ]
+  },
+  "grammar_ref_candidates": [],
+  "grammar_refs_above_chapter_level": {},
+  "literary": {
+    "newPassages": 105,
+    "newQuestions": 315,
+    "totalPassages": 234,
+    "totalQuestions": 724,
+    "newBooks": 5,
+    "totalBooks": 35,
+    "sourceBooks": 12,
+    "excluded": [
+      "1984.pdf",
+      "Tarzan of the Apes.pdf",
+      "The Time Machine.pdf"
+    ],
+    "sourceNote": "User-supplied Planet eBook PDFs, source page numbers refer to PDF pages; original prose only, no images or modern editorial material. Edition and territorial rights are not cleared.",
+    "levels": {
+      "B2": 40,
+      "B1": 29,
+      "C2": 10,
+      "C1": 16,
+      "A2": 10
+    }
+  },
+  "notes": [
+    "Shared Spanish gloss may be true synonymy, spelling variant, multiple meanings, or ambiguity; no automatic equivalence is inferred.",
+    "Archive questions remain unchanged; validation applies when questions are drawn for new exams.",
+    "CEFR labels and naturalness require manual review."
+  ]
+}
