@@ -1,3 +1,9 @@
+# WortWald English 62 — World Culture Edition
+
+Segunda edición cultural: 46 nuevos apuntes bilingües sobre diez territorios, 326 notas con referencias, filtro geográfico, diseño Soft Ruby unificado y retirada de avisos editoriales de la interfaz. Notas de contexto, promoción y Firebase conservados. Consulta `GUIA_ACTUALIZACION_V62.md`; diferencial desde V61.
+
+## Histórico V61
+
 # WortWald English 61 — Cultural Heritage Edition
 
 Mejora exclusiva de Cultura: 115 secciones nuevas, 136 reflexiones abiertas y fuentes contrastadas para afirmaciones concretas de 86 notas. Notas de contexto y promoción intactas. Actualización acumulada desde V57: `GUIA_ACTUALIZACION_V61.md`. Reconstrucción: `bash build.sh`.
