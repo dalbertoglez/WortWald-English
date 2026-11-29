@@ -1,3 +1,9 @@
+# WortWald English 63 — English in Context
+
+Lector Soft Ruby de Comunicación, 78 diálogos bilingües y ejercicios contextualizados; títulos en castellano, reducción de plantillas y un único filtro geográfico en Cultura. Actualización desde V62: `GUIA_ACTUALIZACION_V63.md`. Reconstrucción: `bash build.sh`.
+
+## Histórico V62
+
 # WortWald English 62 — World Culture Edition
 
 Segunda edición cultural: 46 nuevos apuntes bilingües sobre diez territorios, 326 notas con referencias, filtro geográfico, diseño Soft Ruby unificado y retirada de avisos editoriales de la interfaz. Notas de contexto, promoción y Firebase conservados. Consulta `GUIA_ACTUALIZACION_V62.md`; diferencial desde V61.
