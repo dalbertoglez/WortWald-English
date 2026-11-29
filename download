@@ -1,0 +1,31 @@
+# No learner data, account exports, tokens, private keys or credentials.
+*progreso*.json
+*progress*.json
+.env
+.env.*
+*serviceAccount*.json
+*service-account*.json
+*.pem
+*.key
+__pycache__/
+WortWald_English_46_COMPACTO.html
+src/WortWald_English_46.html
+
+# Datos de estudiantes, dependencias y credenciales privadas
+node_modules/
+.firebase/
+*.log
+__pycache__/
+wortwald-url.txt
+WortWald-local-*.json
+WortWald-nube-*.json
+*service-account*.json
+*.keystore
+*.jks
+.env*
+
+WortWald_English_54_COMPACTO.html
+src/WortWald_English_54.html
+
+WortWald_English_55_COMPACTO.html
+src/WortWald_English_55.html

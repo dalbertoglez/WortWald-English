@@ -1,42 +1,26 @@
-# WortWald English 53 — Connected & Narrative Edition
+# WortWald English 55 — Soft Ruby
 
-Base: V52. La interfaz general, los 326 fascículos, el diccionario, los planes de examen, el banco general y el corpus literario se conservan. Se modifican solo los juegos narrativos, el adaptador de cuenta y el empaquetado web instalable.
+Actualización visual sobre V54. Suaviza el fondo de la cabecera de ejercicios sin perder contraste; conserva todos los contenidos, progreso, PWA y Firebase. No se recibió el ZIP de libros: la ampliación literaria queda pendiente. Se incluye una auditoría estructural del banco literario en `src/audit55.json`.
 
-## Contenido narrativo
+Consulta `GUIA_ACTUALIZACION_V55.md` para publicar, comprobar la actualización y revisar las limitaciones. Para reconstruir, ejecuta `bash build.sh` (Python 3). Este script genera el compacto V55 y actualiza `docs/index.html` sin alterar la configuración Firebase.
 
-- 12 aventuras, 48 capítulos, 8 retos principales por capítulo (384), 48 retos alternativos (432 en total).
-- 96 decisiones críticas principales: una bifurcación y una decisión final por capítulo. La bifurcación equivocada inserta una escena de recuperación propia; fallar esa escena o la decisión final termina la misión. Los fallos lingüísticos mantienen las vidas y la reparación original.
-- 48 finales narrativos. Los capítulos ya completados y los intentos guardados de V51/V52 se conservan; los nuevos intentos utilizan las colas ampliadas.
-- Puntuación íntegra; segmentación de oraciones y pausas de 180–250 ms entre ellas. Comas, dos puntos y punto y coma quedan en la oración, para que la voz los interprete. Se conserva la voz elegida y el control de cancelación por pantalla.
-- Modo de pruebas: 48 capítulos abiertos, estado temporal; no se guarda en el progreso real ni se envía al sistema remoto.
+## Histórico V54
 
-## Qué archivo utilizar
+# WortWald English 54 — Ruby Edition
 
-- `WortWald_English_53_COMPACTO.html`: edición autónoma para probar en el navegador; no permite iniciar sesión con Google por `file://`.
-- `WortWald_English_53_GITHUB_PWA.zip`: paquete de repositorio, con `docs/index.html`, manifiesto, iconos, service worker, adaptador Firebase, reglas, pruebas y fuentes reproducibles.
-- `WortWald_English_53_FUENTES_EDITABLES.zip`: código y contenidos, auditoría y prueba de navegador, HTML completo y compacto, configuración del repositorio.
-- `windows/Abrir_WortWald.cmd`: lanzador opcional para Windows que usa la asociación HTTPS del sistema (el navegador predeterminado). No es un EXE/MSI. La PWA se instala desde el navegador que se prefiera si este admite instalaciones.
+Versión basada en el repositorio V53 entregado. Conserva los 326 fascículos, diccionario, progreso local, perfiles, exámenes, aventuras y textos literarios originales. Véase `GUIA_ACTUALIZACION_V54.md` para publicación y sesión única. La documentación V53 se conserva en `src/README53.md` y `GUIA_FIREBASE_PWA53.md` como referencia histórica.
 
-No se ha compilado un APK ni un instalador EXE/MSI firmado. Una PWA es el formato instalable elegido para conservar exactamente la misma interfaz web y evitar un navegador incrustado. Requiere publicar mediante HTTPS, excepto para una prueba local. La instalación física y el inicio de sesión real no se han probado aquí.
+## Cambios V54
 
-## Construcción reproducible
+- Barra de ejercicios con degradado rubí, controles adaptables, contraste y pista de progreso en una fila propia.
+- Avisos en línea, controles inferiores en el flujo de las aventuras y Literary English, indicadores de misión y ruta alternativa, retroalimentación visible.
+- Cuenta Google con una sesión conectada a la vez mediante documento de sesión, escucha en tiempo real, verificación en transacción y reglas nuevas. Conserva las copias locales.
+- Modo de pruebas al final de Configuración, dentro de Herramientas avanzadas; desaparece del menú principal, conserva el aviso mientras esté activo.
+- Literary English: 12 preguntas nuevas de interpretación, gramática, estilo y evidencia; 409 preguntas en 30 obras; 129 fragmentos conservados. Tipografía de lectura, tamaño regulable, fuente original y explicación de respuesta.
+- PWA v54 con los mismos identificadores de instalación, iconos y configuración Firebase.
 
-En el repositorio, ejecutar `bash build.sh` (Python 3). La compilación utiliza `src/base52.html.gz`, `branches53.tsv`, `outcomes53.tsv`, `version53.js`, `cloud53.js`, `style53.css`, `compact_template.html` y `build53.py`. No se necesita la red para generar el HTML. El comando actualiza `docs/index.html`, pero no toca la configuración Firebase. El HTML autónomo y el de `docs` son el mismo código comprimido.
+## Construcción
 
-## Guardado remoto
+Ejecutar `bash build.sh` (Python 3). Construye `src/WortWald_English_54.html` y `WortWald_English_54_COMPACTO.html`, y copia el compacto a `docs/index.html`. No se necesita red ni se sobrescribe `docs/firebase-config.json`. Los archivos `src/base52.html.gz`, `branches53.tsv`, `outcomes53.tsv`, `version53.js`, `style53.css`, `session54.js`, `cloud54.js`, `ui54.js`, `style54.css`, `literary54.tsv` y `build54.py` son las fuentes de la edición. Los archivos V53 se conservan para trazabilidad.
 
-Con Google habilitado en el proyecto, la cuenta se asocia a un perfil local mediante SHA-256 de proyecto y UID. La sesión Firebase se mantiene en el navegador. El botón «Continuar con Google» utiliza el SDK web; no pide ni almacena contraseñas de Gmail. Invitado y perfiles locales siguen disponibles. El límite previo de cinco perfiles en el navegador se conserva (incluidas las vinculaciones locales a Google); el invitado no cuenta. Un perfil Google ya vinculado se selecciona mediante la cuenta autenticada.
-
-El progreso se guarda localmente con el motor habitual. Una cuenta conectada envía una copia comprimida del progreso y las preferencias seis segundos después de los cambios; también comprueba cambios cada 30 segundos y cuando vuelve la conexión. Hay un botón «Guardar ahora». No se garantiza que una petición asíncrona termine si el sistema cierra la aplicación abruptamente; el progreso local es la primera copia. Los cambios no enviados se reintentan al reabrir el perfil y recuperar la conexión.
-
-Firestore usa `users/{uid}/wortwald/snapshot` y `users/{uid}/wortwald/snapshot/chunks/{0..23}`. La cabecera tiene revisión, número de fragmentos, SHA-256, fecha del servidor y formato. Los fragmentos (máximo 240.000 caracteres base64 por documento; 24 por copia) contienen el JSON comprimido, sin el diccionario ni el banco de preguntas. La escritura de cabecera y fragmentos es atómica mediante una transacción. Los límites de tamaño y el digest protegen la integridad del formato. SHA-256 no cifra los datos ni sustituye las reglas de seguridad.
-
-Una cuenta nueva sin avance local puede restaurar una copia de nube. Si el mismo perfil tiene versiones distintas, se detiene el guardado y se pueden descargar ambas copias. Solo una decisión explícita permite sustituir una de ellas; no hay una fusión granular automática. Si otro dispositivo guarda durante la decisión, la operación se rechaza. Usa una única sesión activa por cuenta en esta primera edición. La configuración de voz u otras preferencias locales puede depender del dispositivo. No subir certificados, contraseñas, archivos de credenciales privadas ni copias reales del progreso al repositorio.
-
-Las reglas de Firestore proporcionadas están diseñadas para permitir solamente al UID autenticado por Google leer y escribir su propia copia, con validación de forma y revisión. No son un sistema antifraude de exámenes: el progreso se calcula en el cliente y el propio usuario puede modificar sus datos. No hay panel de administración ni borrado automatizado de cuenta y datos remotos. Antes de abrir al público, verificar reglas con emulador y probar dos cuentas reales; añadir privacidad, eliminación de datos y recuperación de incidencias.
-
-El archivo `docs/firebase-config.json` está desactivado (`enabled: false`) hasta que el propietario configure el proyecto. No se ha conectado ninguna base real. La prueba de navegador usa almacenamiento, voz y Firestore simulados; las pruebas de reglas con el emulador se incluyen, pero no se han ejecutado aquí. La navegación a HTTPS se bloqueó en el entorno, por lo que tampoco se ha probado la instalación física PWA ni el flujo OAuth real.
-
-## Configuración e instalación
-
-Consultar `GUIA_FIREBASE_PWA53.md` (incluida en el repositorio) para instrucciones exactas y pruebas previas a activar usuarios.
+La edición autónoma permite jugar localmente; el inicio con Google requiere publicación HTTPS y Firebase configurado. No se ha compilado APK ni instalador nativo.
