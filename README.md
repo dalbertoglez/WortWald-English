@@ -1,3 +1,11 @@
+# WortWald English 57 — Fair Assessment Edition
+
+Reforma del comparador de respuestas y del muestreo de los exámenes de nivel. La calificación orientativa «Aprobado sin promoción» no altera los umbrales, los requisitos por destreza, la ruta, ni los desbloqueos. Se conserva todo el banco educativo de V56 y la configuración Firebase.
+
+Consulta `GUIA_ACTUALIZACION_V57.md`. Reconstrucción: `bash build.sh`; auditoría: `python3 src/audit57.py`. Casos de regresión: `tests/assessment57_cases.json`.
+
+## Histórico V56
+
 # WortWald English 56 — Literary Classics Edition
 
 Ampliación de Literary English sobre V55: 105 nuevos fragmentos originales procedentes de 12 PDF aportados, 315 nuevas preguntas, cinco nuevas obras y catálogo desplegable. Total: 234 fragmentos, 724 preguntas y 35 obras. Se conserva el banco previo, Soft Ruby, Firebase y el progreso. Las referencias remiten a página del PDF original; las ediciones enlazadas pueden ser alternativas.
