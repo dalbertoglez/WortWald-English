@@ -1,3 +1,11 @@
+# WortWald English 56 — Literary Classics Edition
+
+Ampliación de Literary English sobre V55: 105 nuevos fragmentos originales procedentes de 12 PDF aportados, 315 nuevas preguntas, cinco nuevas obras y catálogo desplegable. Total: 234 fragmentos, 724 preguntas y 35 obras. Se conserva el banco previo, Soft Ruby, Firebase y el progreso. Las referencias remiten a página del PDF original; las ediciones enlazadas pueden ser alternativas.
+
+Consulta `GUIA_ACTUALIZACION_V56.md` para actualizar la PWA, reconstruir el proyecto y revisar las limitaciones. Ejecuta `bash build.sh` con Python 3. No se necesitan los PDF para la compilación. Antes de distribución comercial deben comprobarse los derechos editoriales y territoriales de los textos.
+
+## Histórico V55
+
 # WortWald English 55 — Soft Ruby
 
 Actualización visual sobre V54. Suaviza el fondo de la cabecera de ejercicios sin perder contraste; conserva todos los contenidos, progreso, PWA y Firebase. No se recibió el ZIP de libros: la ampliación literaria queda pendiente. Se incluye una auditoría estructural del banco literario en `src/audit55.json`.
