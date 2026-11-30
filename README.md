@@ -1,3 +1,27 @@
+# WortWald English 69 — Vocabulary Completion Edition
+
+Cobertura estructural de ejemplos bilingües A1–C2: 23.960/23.960 apariciones curriculares. Diccionario general: 18.040/18.271. Actualización acumulativa desde V65: `GUIA_ACTUALIZACION_V69.md`. Reconstrucción desde V68: `bash build.sh /ruta/WortWald_English_68_COMPACTO.html`. Validación de navegador pendiente.
+
+## Histórico V68
+
+# WortWald English 68 — Vocabulary Completion Edition
+
+Cobertura A1 y A2 completa, ampliación B1–C2. Actualización acumulativa desde V65: `GUIA_ACTUALIZACION_V68.md`. Reconstrucción desde V67: `bash build.sh /ruta/WortWald_English_67_COMPACTO.html`.
+
+## Histórico V67
+
+# WortWald English 67 — Vocabulary Excellence Edition
+
+Cobertura A1 completa y ampliación A2–C2. Actualización acumulativa desde V65: `GUIA_ACTUALIZACION_V67.md`. Reconstrucción desde V66: `bash build.sh /ruta/WortWald_English_66_COMPACTO.html`.
+
+## Histórico V66
+
+# WortWald English 66 — Vocabulary & Reliability Edition
+
+Ampliación de ejemplos bilingües y auditoría técnica sin cambios de interfaz, promoción ni aleatorización. Consulta `GUIA_ACTUALIZACION_V66.md`, `AUDITORIA_TECNICA_V66.md` y los informes de `src/`.
+
+## Histórico V65
+
 # WortWald English 65 — Quality & Adaptive Review
 
 Auditoría A1–C2, autoevaluación de notas coloquiales, repaso opcional según errores, ampliación literaria y optimización de descodificación. Reglas de promoción y aleatorización conservadas. Actualización acumulativa desde V63: `GUIA_ACTUALIZACION_V65.md`. Reconstrucción: `bash build.sh`.
