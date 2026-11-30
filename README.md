@@ -1,3 +1,15 @@
+# WortWald English 65 — Quality & Adaptive Review
+
+Auditoría A1–C2, autoevaluación de notas coloquiales, repaso opcional según errores, ampliación literaria y optimización de descodificación. Reglas de promoción y aleatorización conservadas. Actualización acumulativa desde V63: `GUIA_ACTUALIZACION_V65.md`. Reconstrucción: `bash build.sh`.
+
+## Histórico V64
+
+# WortWald English 64 — Learning Insights
+
+Diagnóstico por destreza, revisión filtrable, mínimos de superación visibles y contexto de errores conservado en los informes recientes. Promoción y contenidos intactos. Actualización desde V63: `GUIA_ACTUALIZACION_V64.md`. Reconstrucción: `bash build.sh`.
+
+## Histórico V63
+
 # WortWald English 63 — English in Context
 
 Lector Soft Ruby de Comunicación, 78 diálogos bilingües y ejercicios contextualizados; títulos en castellano, reducción de plantillas y un único filtro geográfico en Cultura. Actualización desde V62: `GUIA_ACTUALIZACION_V63.md`. Reconstrucción: `bash build.sh`.

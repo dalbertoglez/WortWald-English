@@ -1,0 +1,19 @@
+# WortWald English 65 — Quality & Adaptive Review
+
+## Actualización desde V63
+1. Exporta una copia de tu progreso en la aplicación antes de actualizar.
+2. Prueba primero el HTML compacto de V65. La validación de navegador no pudo completarse por una restricción del entorno de pruebas.
+3. Descomprime `WortWald_English_65_PWA_SOLO_CAMBIOS_DESDE_63.zip` en la raíz de tu repositorio, sustituyendo los archivos correspondientes. No borres otros archivos. El paquete contiene los cambios acumulados V64 y V65.
+4. Confirma los cambios en GitHub. Abre la PWA con conexión para que reciba el nuevo service worker v65. Si sigue mostrando la edición anterior, cierra todas las pestañas de WortWald y vuelve a abrirla. No borres los datos locales ni el almacenamiento del navegador.
+5. No necesitas cambiar Firebase ni publicar reglas nuevas. La configuración de Firebase se conserva y no se incluye en el diferencial.
+
+## Cambios V65
+- Auditoría estructural de los 326 fascículos, las 480 fichas gramaticales y los seis niveles. Nuevos ejemplos bilingües de acepción concreta, reutilización de ejemplos previamente redactados cuando coinciden lema y traducción, reparaciones de gramática y consignas. Se conservan identificadores, orden, número de preguntas gramaticales y requisitos de promoción. Las colisiones restantes entre enunciados idénticos y soluciones distintas requieren evaluación individual; varias son legítimas en preguntas de opción múltiple. Quedan entradas sin ejemplo propio. No se afirma una revisión lingüística humana exhaustiva.
+- 113 notas coloquiales que carecían de ejercicios reciben 224 preguntas de significado con explicación, sin borrar el material anterior. Son ejercicios receptivos basados en las expresiones y acepciones existentes, no 224 diálogos nuevos.
+- En Repaso personalizado, nueva opción «Priorizar mis dificultades recientes». Utiliza hasta diez exámenes del historial, excluye omisiones, pondera la recencia y refuerza temas gramaticales y fascículos identificados cuando están disponibles. Combina candidatos prioritarios y normales, respeta filtros, desbloqueos, minijuegos y el selector aleatorio existente; sin historial suficiente se mantiene el repaso habitual. No implementa un calendario nuevo de repetición espaciada ni modifica la promoción. Las preguntas nuevas de contexto aparecen en las notas; su disponibilidad curricular depende de las reglas existentes.
+- Literary English: 12 fragmentos originales adicionales de 12 obras ya catalogadas, procedentes de los PDF aportados, con 24 preguntas específicas y referencias de página. Total 246 fragmentos, 748 preguntas, 35 obras. Los derechos de cada edición para publicación comercial quedan pendientes, así como la revisión de la dificultad literaria.
+- Rendimiento: descodificación Base64 mediante API nativa si está disponible o bucle de bytes, índice por ID de fascículo y caché de texto normalizado para búsquedas de contexto. El benchmark aislado Node 22 comparó los mismos bytes: mediana anterior 1676,6 ms; nueva 85,9 ms (tres repeticiones). No mide tiempo completo de apertura ni garantiza un resultado equivalente en móviles. Aleatorización Fisher–Yates y selector histórico sin cambios.
+- Incluye V64: informes de diagnóstico, contexto de errores y mínimos de superación visibles.
+
+## Pruebas
+`node tests/diagnostics64.test.cjs` (17/17), `node tests/adaptive65.test.cjs` (9/9), sintaxis JavaScript y verificación estructural. Chromium bloqueó tanto file:// como HTTP localhost con ERR_BLOCKED_BY_ADMINISTRATOR. No se han completado pruebas de interfaz, exámenes integrados, instalación real, sincronización Firebase o mediciones de apertura completas. Se recomienda probar primero el HTML autónomo y una copia de progreso. La compilación se generó desde V64 y no se repitió toda la cadena histórica desde V52. La fuente de compilación incremental está en `src/build65.py`.
