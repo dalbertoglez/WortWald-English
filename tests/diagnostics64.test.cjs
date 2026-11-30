@@ -1,0 +1,30 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+// Isolated tests of the exact shipped diagnostics source. Legacy functions stubbed; browser tests are separate.
+const levels=['A1','A2','B1','B2','C1','C2'],skills=['vocab','grammar','reading','audio'];
+const ctx={LEVELS:levels,en13ExamSkills:skills,en20Skills:[...skills,'writing'],chapterById:id=>({id,level:id.split('-')[0]}),en20Rule:(c,m)=>({total:['C1','C2'].includes(c.level)?55:54,area:['C1','C2'].includes(c.level)||m==='checkpoint'?10:9}),en13ExamResults(){},en20Results(){},en30InterimView(){},en22HistoryView(){},en13ExamResult(){},WWEnglish:{},esc:s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),en22Score(t){if(!t.responses)t.responses=t.qs.map(q=>({level:q.level,skill:q.skill,correct:q.correct,ww57Reason:q.ww57Reason,skipped:q.skipped}));},progress:{},save(){}};
+vm.createContext(ctx);vm.runInContext(fs.readFileSync(require('node:path').join(__dirname,'../src/diagnostics64.js'),'utf8'),ctx);const api=ctx.WWEnglish.v64;
+let n=0;function test(name,fn){fn();n++;console.log('PASS',name);}
+const rows=skills.flatMap(k=>Array.from({length:5},(_,i)=>({level:'A1',skill:k,correct:i<4,skipped:false,ww57Reason:i===0?'format':i<4?'exact':'difference',ww64:{mode:k==='audio'?'dictation':k,grammar:k==='grammar'?'present':'',topic:'Grammar · Present simple'}})));rows[19].skipped=true;
+const r={examMode:'general',questionsScheduled:20,total:16,responses:rows};
+const d=api.diagnose(r);test('correct, errors, omissions and accepted variants separate',()=>assert.deepEqual([d.correct,d.wrong,d.omitted,d.accepted],[16,3,1,4]));
+test('general 18/20 plus 4/5 minima',()=>{assert.equal(d.min.length,5);assert.equal(d.min[0].required,18);assert.equal(d.min[0].met,false);assert.ok(d.min.slice(1).every(x=>x.met));});
+test('grammar and mode grouping',()=>{assert.equal(d.grammar[0].wrong,1);assert.equal(d.byType.length,4);});
+test('diagnose never mutates result',()=>{const before=JSON.stringify(r);api.diagnose(r);api.preview(r);assert.equal(JSON.stringify(r),before);});
+const ok=JSON.parse(JSON.stringify(r));ok.responses[4].correct=true;ok.responses[9].correct=true;ok.total=18;
+test('18 correct, all skill minima',()=>assert.ok(api.diagnose(ok).min.every(x=>x.met)));
+const low=JSON.parse(JSON.stringify(ok));low.responses[0].correct=false;low.responses[1].correct=false;low.responses[14].correct=true;low.responses[19].correct=true;low.responses[19].skipped=false;
+test('18 correct but insufficient skill',()=>{const m=api.diagnose(low).min;assert.equal(m[0].met,true);assert.equal(m[1].met,false);});
+test('legacy incomplete record no invented minimum',()=>{const v=api.diagnose({examMode:'general',questionsScheduled:20,total:1,responses:[{level:'A1',skill:'vocab',correct:true}]});assert.equal(v.complete,false);assert.equal(v.min.length,0);assert.equal(v.metadata,0);});
+test('no responses',()=>assert.equal(api.diagnose({}).n,0));
+const rr=skills.flatMap(k=>Array.from({length:25},(_,i)=>({level:i<22?'B2':'B1',skill:k,correct:i<21||i>=22,skipped:false})));const fixed={examMode:'specific',examLevel:'B2',en28Scope:'specific',questionsScheduled:100,total:96,responses:rr};
+test('specific target 80/88, total 90 and 20/25 per area',()=>{const m=api.diagnose(fixed).min;assert.equal(m.length,6);assert.equal(m[1].total,88);assert.equal(m[1].required,80);assert.equal(m[0].required,90);assert.ok(m.slice(2).every(x=>x.required===20));});
+test('route 100 questions no invented 88 target',()=>{const x={...fixed,en28Scope:'route',responses:rr.map(q=>({...q,level:'B2'}))};assert.equal(api.diagnose(x).min.length,5);});
+const unit={cid:'C1-01',mode:'unit',total:55,responses:[...skills,'writing'].flatMap(k=>Array.from({length:12},(_,i)=>({level:'C1',skill:k,correct:i<11})))};
+test('C1 unit 55/60 and 10/12 five areas',()=>{const m=api.diagnose(unit).min;assert.equal(m.length,6);assert.equal(m[0].required,55);assert.ok(m.slice(1).every(x=>x.required===10));});
+test('A1 unit and checkpoint thresholds',()=>{const x={...unit,cid:'A1-01',responses:unit.responses.map(q=>({...q,level:'A1'}))};assert.equal(api.diagnose(x).min[0].required,54);assert.equal(api.diagnose(x).min[1].required,9);assert.equal(api.diagnose({...x,mode:'checkpoint'}).min[1].required,10);});
+test('timeout shown without changing score',()=>assert.ok(api.preview({...r,timeout:true}).includes('Tiempo agotado')));
+test('question evidence classified accurately',()=>{const a=api.metadata({kind:'dictation',audio:'headscarf',cid:'A1-01',skill:'audio'});assert.equal(a.mode,'dictation');assert.equal(a.audio,'headscarf');assert.equal(a.cid,'A1-01');const b=api.metadata({kind:'listen',audio:'hello',choices:['a','b'],skill:'audio'});assert.equal(b.mode,'listening');});
+test('metadata not invented for legacy',()=>assert.equal(api.diagnose({...r,responses:rows.map(({ww64,...q})=>q)}).metadata,0));
+test('score wrapper preserves sealed records and original verdict',()=>{const a={level:'A1',skill:'audio',correct:true,ww57Reason:'exact',ww64:{mode:'dictation',audio:'old'}};const b={level:'A2',skill:'audio',correct:false,ww57Reason:'dictation'};const t={examMode:'general',en22Block:1,qs:[{audio:'new'},{audio:'actual',skill:'audio'}],responses:[a,b]};api.testScore(t);assert.equal(a.ww64.audio,'old');assert.equal(b.ww64.audio,'actual');assert.equal(b.correct,false);});
+test('evidence size capped',()=>{const t={examMode:'specific',qs:Array.from({length:100},()=>({skill:'audio',audio:'x'.repeat(5000),explain:'y'.repeat(5000),correct:false}))};api.testScore(t);assert.ok(t.responses.reduce((sum,r)=>sum+r.ww64.audio.length+r.ww64.explain.length+r.ww64.scene.length,0)<=24000);assert.ok(t.responses.some(r=>r.ww64.limited));});
+console.log(JSON.stringify({passed:n,total:n}));
