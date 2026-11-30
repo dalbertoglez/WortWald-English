@@ -1,3 +1,15 @@
+# WortWald English 71 — Definitive Alpha Edition
+
+Candidata a alfa definitiva: correcciones temáticas, conservación de progreso y optimización de guardado y caché; interfaz y funciones consolidadas intactas. Actualización desde V69: `GUIA_ACTUALIZACION_V71.md`. Auditoría: `AUDITORIA_TECNICA_V71.md`. Reconstrucción: `bash build.sh /ruta/WortWald_English_70_COMPACTO.html`.
+
+## Histórico V70
+
+# WortWald English 70 — Literary & Thematic Review Edition
+
+956 preguntas literarias, 294 fragmentos, cobertura bilingüe curricular y diccionario general completos. Sin repetición espaciada ni cambios en promoción, aleatorización o videojuegos. Consulta `GUIA_ACTUALIZACION_V70.md`. Validación integrada de navegador pendiente. Reconstrucción: `bash build.sh /ruta/WortWald_English_69_COMPACTO.html`.
+
+## Histórico V69
+
 # WortWald English 69 — Vocabulary Completion Edition
 
 Cobertura estructural de ejemplos bilingües A1–C2: 23.960/23.960 apariciones curriculares. Diccionario general: 18.040/18.271. Actualización acumulativa desde V65: `GUIA_ACTUALIZACION_V69.md`. Reconstrucción desde V68: `bash build.sh /ruta/WortWald_English_68_COMPACTO.html`. Validación de navegador pendiente.
