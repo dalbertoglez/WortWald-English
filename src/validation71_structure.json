@@ -1,0 +1,20 @@
+{
+  "passed": 14,
+  "total": 14,
+  "checks": {
+    "raw equals packaged payload": true,
+    "all other educational data identical": true,
+    "chapter identifiers order and metadata unchanged": true,
+    "all word IDs positions and sense metadata unchanged": true,
+    "all 23960 bilingual pairs and 18271 dictionary pairs complete": true,
+    "all chapter theme memberships present; old tags retained": true,
+    "only 26 curriculum examples replaced; no example over 45 words": true,
+    "dictionary identities and old tags preserved": true,
+    "grammar card IDs, explanations and row indices unchanged": true,
+    "grammar answer and distractor order unchanged; 32 prompts corrected": true,
+    "all markup CSS unchanged and code equals declared patch": true,
+    "JS syntax compact": true,
+    "JS syntax raw": true,
+    "JS syntax worker": true
+  }
+}

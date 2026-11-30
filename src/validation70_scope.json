@@ -1,0 +1,14 @@
+{
+  "passed": 8,
+  "total": 8,
+  "checks": {
+    "new passage and question marked": true,
+    "explicit review catalogue retains all questions": true,
+    "direct communication injection uses only thematic legacy rows": true,
+    "unrelated legacy reading not injected in communication": true,
+    "catalogue used by consolidation does not pull optional rows": true,
+    "scope restored after error": true,
+    "exam eligibility rejects only marked rows": true,
+    "literary UIDs preserve old index": true
+  }
+}

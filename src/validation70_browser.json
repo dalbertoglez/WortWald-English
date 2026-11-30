@@ -1,0 +1,8 @@
+{
+  "checks": {},
+  "errors": [],
+  "scope": "In-memory packaged HTML, simulated storage, no network. Not a real PWA installation or Firebase test.",
+  "exception": "Page.wait_for_function: Timeout 12000ms exceeded.",
+  "passed": 0,
+  "total": 0
+}

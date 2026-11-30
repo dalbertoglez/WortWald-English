@@ -1,0 +1,20 @@
+{
+  "passed": 14,
+  "total": 14,
+  "checks": {
+    "raw equals packaged payload": true,
+    "all other educational data identical": true,
+    "all curriculum example pairs remain complete": true,
+    "dictionary identity and old bilingual pairs preserved": true,
+    "dictionary coverage complete": true,
+    "old literary metadata, question order, indices and access keys preserved": true,
+    "literary count and unique IDs": true,
+    "new literary questions and source references": true,
+    "four distinct choices and explanation for each new question": true,
+    "all CSS blocks identical": true,
+    "runtime unchanged outside explicitly scoped literary eligibility": true,
+    "JS syntax compact": true,
+    "JS syntax raw": true,
+    "JS syntax worker": true
+  }
+}

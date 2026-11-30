@@ -1,0 +1,43 @@
+{
+  "scope": "Actual V71 service worker with controlled cache and network doubles; no real PWA install",
+  "passed": 9,
+  "total": 9,
+  "tests": [
+    {
+      "name": "online response does not wait for blocked cache write; lifetime does",
+      "ok": true
+    },
+    {
+      "name": "online response does not wait for CacheStorage opening",
+      "ok": true
+    },
+    {
+      "name": "online response survives cache open failure",
+      "ok": true
+    },
+    {
+      "name": "online response survives cache quota failure",
+      "ok": true
+    },
+    {
+      "name": "offline and unsuccessful network use existing cached HTML",
+      "ok": true
+    },
+    {
+      "name": "offline without cache returns network error without hanging",
+      "ok": true
+    },
+    {
+      "name": "redirect and non-HTML not cached",
+      "ok": true
+    },
+    {
+      "name": "private or external requests bypass worker",
+      "ok": true
+    },
+    {
+      "name": "activation preserves other caches despite old cache deletion failure",
+      "ok": true
+    }
+  ]
+}

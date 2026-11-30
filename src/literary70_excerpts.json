@@ -1,0 +1,619 @@
+[
+  {
+    "id": "v70-christmas-030",
+    "book": "christmas",
+    "level": "B1",
+    "section": "PDF aportado · p. 30",
+    "text": "‘A quarter past,’ said Scrooge, counting. ‘Ding, dong!’ ‘Half past,’ said Scrooge. ‘Ding, dong!’ ‘A quarter to it,’ said Scrooge. ‘Ding, dong!’ ‘The hour itself,’ said Scrooge triumphantly, ‘and nothing else!’",
+    "sourceFile": "A Christmas Carol.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "ae8997f0b20d6525fdc22312c0a62adae372a8727950fd29a04810e23e131bfa",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-christmas-040",
+    "book": "christmas",
+    "level": "A2",
+    "section": "PDF aportado · p. 40",
+    "text": "‘Yo ho, my boys.’ said Fezziwig. ‘No more work to-night. Christmas Eve, Dick. Christmas, Ebenezer.",
+    "sourceFile": "A Christmas Carol.pdf",
+    "sourcePage": 40,
+    "sourceSha256": "ae8997f0b20d6525fdc22312c0a62adae372a8727950fd29a04810e23e131bfa",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-christmas-070",
+    "book": "christmas",
+    "level": "C1",
+    "section": "PDF aportado · p. 70",
+    "text": "Built upon a dismal reef of sunken rocks, some league or so from shore, on which the waters chafed and dashed, the wild year through, there stood a solitary lighthouse. Great heaps of sea-weed clung to its base, and storm-birds — born of the wind one might suppose, as sea-weed of the water — rose and fell about it, like the waves they skimmed. But even here, two men who watched the light had made a fire, that through the loophole in the thick stone wall shed out a ray of brightness on the awful sea.",
+    "sourceFile": "A Christmas Carol.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "ae8997f0b20d6525fdc22312c0a62adae372a8727950fd29a04810e23e131bfa",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-expectations-030",
+    "book": "expectations",
+    "level": "B2",
+    "section": "PDF aportado · p. 30",
+    "text": "In his working clothes, Joe was a well-knit characteristic-looking blacksmith; in his holiday clothes, he was more like a scarecrow in good circumstances, than anything else. Nothing that he wore then, fitted him or seemed to belong to him; and everything that he wore then, grazed him. On the present festive occasion he emerged from his room, when the blithe bells were going, the picture of misery, in a full suit of Sunday penitentials.",
+    "sourceFile": "Great Expectations.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "e4c753e90fdc514fd43300cd3dce3704354e86976b1f73779e31f70b5eeb8804",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-expectations-060",
+    "book": "expectations",
+    "level": "C2",
+    "section": "PDF aportado · p. 60",
+    "text": "Mr. Wopsle’s great-aunt kept an evening school in the village; that is to say, she was a ridiculous old woman of limited means and unlimited infirmity, who used to go to sleep from six to seven every evening, in the society of youth who paid twopence per week each, for the improving opportunity of seeing her do it. She rented a small cottage, and Mr. Wopsle had the room up-stairs, where we students used to overhear him reading aloud in a most dignified and terrific manner, and occasionally bumping on the ceiling. There was a fiction that Mr. Wopsle ‘examined’ the scholars, once a quarter. What he did on those occasions was to turn up his cuffs, stick up his hair, and give us Mark Antony’s oration over the body of Caesar.",
+    "sourceFile": "Great Expectations.pdf",
+    "sourcePage": 60,
+    "sourceSha256": "e4c753e90fdc514fd43300cd3dce3704354e86976b1f73779e31f70b5eeb8804",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-expectations-070",
+    "book": "expectations",
+    "level": "B2",
+    "section": "PDF aportado · p. 70",
+    "text": "I looked as grateful as any boy possibly could, who was wholly uninformed why he ought to assume that expression. ‘It’s only to be hoped,’ said my sister, ‘that he won’t be Pomp-eyed. But I have my fears.’ ‘She an’t in that line, Mum,’ said Mr. Pumblechook. ‘She knows better.’ She? I looked at Joe, making the motion with my lips and eyebrows, ‘She?’ Joe looked at me, making the motion with his lips and eyebrows, ‘She?’ My sister catching him in the act, he drew the back of his hand across his nose with his usual conciliatory air on such occasions, and looked at her.",
+    "sourceFile": "Great Expectations.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "e4c753e90fdc514fd43300cd3dce3704354e86976b1f73779e31f70b5eeb8804",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-gulliver-030",
+    "book": "gulliver",
+    "level": "C1",
+    "section": "PDF aportado · p. 30",
+    "text": "They apprehended my breaking loose; that my diet would be very expensive, and might cause a famine. Sometimes they determined to starve me; or at least to shoot me in the face and hands with poisoned arrows, which would soon despatch me; but again they considered, that the stench of so large a carcass might produce a plague in the metropolis, and probably spread through the whole kingdom.",
+    "sourceFile": "Gulliver's Travels.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "384ba333f5f3a11c79a9335a00bd42fd1e478d23a23961bc02d40d25a2ebf9ff",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-gulliver-040",
+    "book": "gulliver",
+    "level": "C2",
+    "section": "PDF aportado · p. 40",
+    "text": "There is likewise another diversion, which is only shown before the emperor and empress, and first minister, upon particular occasions. The emperor lays on the table three fine silken threads of six inches long; one is blue, the other red, and the third green. These threads are proposed as prizes for those persons whom the emperor has a mind to distinguish by a peculiar mark of his favour. The ceremony is performed in his majesty’s great chamber of state, where the candidates are to undergo a trial of dexterity very different from the former, and such as I have not observed the least resemblance of in any other country of the new or old world. The emperor holds a stick in his hands, both ends parallel to the horizon, while the candidates advancing, one by one, sometimes leap over the stick, sometimes creep under it, backward and forward, several times, according as the stick is advanced or depressed.",
+    "sourceFile": "Gulliver's Travels.pdf",
+    "sourcePage": 40,
+    "sourceSha256": "384ba333f5f3a11c79a9335a00bd42fd1e478d23a23961bc02d40d25a2ebf9ff",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-gulliver-060",
+    "book": "gulliver",
+    "level": "C1",
+    "section": "PDF aportado · p. 60",
+    "text": "Accordingly, the next time I had the honour to see our emperor, I desired his general license to wait on the Blefuscudian monarch, which he was pleased to grant me, as I could perceive, in a very cold manner; but could not guess the reason, till I had a whisper from a certain person, ‘that Flimnap and Bolgolam had represented my intercourse with those ambassadors as a mark of disaffection;’ from which I am sure my heart was wholly free. And this was the first time I began to conceive some imperfect idea of courts and ministers.",
+    "sourceFile": "Gulliver's Travels.pdf",
+    "sourcePage": 60,
+    "sourceSha256": "384ba333f5f3a11c79a9335a00bd42fd1e478d23a23961bc02d40d25a2ebf9ff",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-littlewomen-030",
+    "book": "littlewomen",
+    "level": "B1",
+    "section": "PDF aportado · p. 30",
+    "text": "This was a surprise even to the actors, and when they saw the table, they looked at one another in rapturous amazement. It was like Marmee to get up a little treat for them, but anything so fine as this was unheard of since the departed days of plenty.",
+    "sourceFile": "Little Women.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "ee195f516d9ef0fbae6114b7f45b118833690099c235d249709b41608167e7d7",
+    "editorialCorrections": [
+      [
+        "amaze ment",
+        "amazement"
+      ]
+    ],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-littlewomen-040",
+    "book": "littlewomen",
+    "level": "A2",
+    "section": "PDF aportado · p. 40",
+    "text": "‘Don’t you like to dance, Miss Jo?’ asked Laurie, looking as if he thought the name suited her. ‘I like it well enough if there is plenty of room, and every one is lively. In a place like this I’m sure to upset something, tread on people’s toes, or do something dreadful, so I keep out of mischief and let Meg sail about.",
+    "sourceFile": "Little Women.pdf",
+    "sourcePage": 40,
+    "sourceSha256": "ee195f516d9ef0fbae6114b7f45b118833690099c235d249709b41608167e7d7",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-littlewomen-070",
+    "book": "littlewomen",
+    "level": "B2",
+    "section": "PDF aportado · p. 70",
+    "text": "Laurie colored up, but answered frankly, ‘Why, you see I often hear you calling to one another, and when I’m alone up here, I can’t help looking over at your house, you always seem to be having such good times. I beg your pardon for being so rude, but sometimes you forget to put down the curtain at the window where the flowers are. And when the lamps are lighted, it’s like looking at a picture to see the fire, and you all around the table with your mother. Her face is right opposite, and it looks so sweet behind the flowers, I can’t help watching it. I haven’t got any mother, you know.’",
+    "sourceFile": "Little Women.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "ee195f516d9ef0fbae6114b7f45b118833690099c235d249709b41608167e7d7",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-oliver-030",
+    "book": "oliver",
+    "level": "B2",
+    "section": "PDF aportado · p. 30",
+    "text": "At the expiration of which time Mr. Bumble thrust in his head, unadorned with the cocked hat, and said aloud: ‘Now, Oliver, my dear, come to the gentleman.’ As Mr. Bumble said this, he put on a grim and threatening look, and added, in a low voice, ‘Mind what I told you, you young rascal!’ Oliver stared innocently in Mr. Bumble’s face at this somewhat contradictory style of address; but that gentleman prevented his offering any remark thereupon, by leading him at once into an adjoining room: the door of which was open.",
+    "sourceFile": "Oliver Twist.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "f5d0071ca125e4fc285d940b38e2ee2f4e79371c58ea53ea4a323867985fcf68",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-oliver-040",
+    "book": "oliver",
+    "level": "C2",
+    "section": "PDF aportado · p. 40",
+    "text": "Mr. Sowerberry was closeted with the board for five minutes; and it was arranged that Oliver should go to him that evening ‘upon liking’—a phrase which means, in the case of a parish apprentice, that if the master find, upon a short trial, that he can get enough work out of a boy without putting too much food into him, he shall have him for a term of years, to do what he likes with.",
+    "sourceFile": "Oliver Twist.pdf",
+    "sourcePage": 40,
+    "sourceSha256": "f5d0071ca125e4fc285d940b38e2ee2f4e79371c58ea53ea4a323867985fcf68",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-oliver-070",
+    "book": "oliver",
+    "level": "C1",
+    "section": "PDF aportado · p. 70",
+    "text": "Having rested here, for a minute or so, to collect a good burst of sobs and an imposing show of tears and terror, he knocked loudly at the wicket; and presented such a rueful face to the aged pauper who opened it, that even he, who saw nothing but rueful faces about him at the best of times, started back in astonishment.",
+    "sourceFile": "Oliver Twist.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "f5d0071ca125e4fc285d940b38e2ee2f4e79371c58ea53ea4a323867985fcf68",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-pride-030",
+    "book": "pride",
+    "level": "C2",
+    "section": "PDF aportado · p. 30",
+    "text": "Mary had neither genius nor taste; and though vanity had given her application, it had given her likewise a pedantic air and conceited manner, which would have injured a higher degree of excellence than she had reached. Elizabeth, easy and unaffected, had been listened to with much more pleasure, though not playing half so well; and Mary, at the end of a long concerto, was glad to purchase praise and gratitude by Scotch and Irish airs, at the request of her younger sisters, who, with some of the Lucases, and two or three officers, joined eagerly in dancing at one end of the room.",
+    "sourceFile": "Pride and Prejudice.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "1ff44962741c67433d69c213847a934028708585ecbf042e4550c49979974778",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-pride-040",
+    "book": "pride",
+    "level": "C1",
+    "section": "PDF aportado · p. 40",
+    "text": "She was shown into the breakfast-parlour, where all but Jane were assembled, and where her appearance created a great deal of surprise. That she should have walked three miles so early in the day, in such dirty weather, and by herself, was almost incredible to Mrs. Hurst and Miss Bingley; and Elizabeth was convinced that they held her in contempt for it. She was received, however, very politely by them; and in their brother’s manners there was something better than politeness; there was good humour and kindness. Mr. Darcy said very little, and Mr. Hurst nothing at all. The former was divided between admiration of the brilliancy which exercise had given to her complexion, and doubt as to the occasion’s justifying her coming so far alone. The latter was thinking only of his breakfast.",
+    "sourceFile": "Pride and Prejudice.pdf",
+    "sourcePage": 40,
+    "sourceSha256": "1ff44962741c67433d69c213847a934028708585ecbf042e4550c49979974778",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-pride-070",
+    "book": "pride",
+    "level": "C2",
+    "section": "PDF aportado · p. 70",
+    "text": "‘Miss Bingley,’ said he, ‘has given me more credit than can be. The wisest and the best of men—nay, the wisest and best of their actions—may be rendered ridiculous by a person whose first object in life is a joke.’ ‘Certainly,’ replied Elizabeth—‘there are such people, but I hope I am not one of THEM. I hope I never ridicule what is wise and good. Follies and nonsense, whims and inconsistencies, DO divert me, I own, and I laugh at them whenever I can. But these, I suppose, are precisely what you are without.’",
+    "sourceFile": "Pride and Prejudice.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "1ff44962741c67433d69c213847a934028708585ecbf042e4550c49979974778",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-crusoe-030",
+    "book": "crusoe",
+    "level": "B2",
+    "section": "PDF aportado · p. 30",
+    "text": "After all, Xury’s advice was good, and I took it; we dropped our little anchor, and lay still all night; I say still, for we slept none; for in two or three hours we saw vast great creatures (we knew not what to call them) of many sorts, come down to the sea-shore and run into the water, wallowing and washing themselves for the pleasure of cooling themselves; and they made such hideous howlings and yellings, that I never indeed heard the like.",
+    "sourceFile": "Robinson Crusoe.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "e3907c859fd9c72b67b1d4f9c86268b1adf485ed9c0554ce4978f8d5930c6894",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-crusoe-040",
+    "book": "crusoe",
+    "level": "B1",
+    "section": "PDF aportado · p. 40",
+    "text": "In this dilemma, as I was very pensive, I stepped into the cabin and sat down, Xury having the helm; when, on a sudden, the boy cried out, ‘Master, master, a ship with a sail!’ and the foolish boy was frighted out of his wits, thinking it must needs be some of his master’s ships sent to pursue us, but I knew we were far enough out of their reach.",
+    "sourceFile": "Robinson Crusoe.pdf",
+    "sourcePage": 40,
+    "sourceSha256": "e3907c859fd9c72b67b1d4f9c86268b1adf485ed9c0554ce4978f8d5930c6894",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-crusoe-070",
+    "book": "crusoe",
+    "level": "B2",
+    "section": "PDF aportado · p. 70",
+    "text": "Having got my second cargo on shore - though I was fain to open the barrels of powder, and bring them by parcels, for they were too heavy, being large casks - I went to work to make me a little tent with the sail and some poles which I cut for that purpose: and into this tent I brought everything that I knew would spoil either with rain or sun; and I piled all the empty chests and casks up in a circle round the tent, to fortify it from any sudden attempt, either from man or beast.",
+    "sourceFile": "Robinson Crusoe.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "e3907c859fd9c72b67b1d4f9c86268b1adf485ed9c0554ce4978f8d5930c6894",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-gatsby-040",
+    "book": "gatsby",
+    "level": "B2",
+    "section": "PDF aportado · p. 40",
+    "text": "Myrtle pulled her chair close to mine, and suddenly her warm breath poured over me the story of her first meeting with Tom. ‘It was on the two little seats facing each other that are always the last ones left on the train. I was going up to New York to see my sister and spend the night. He had on a dress suit and patent leather shoes and I couldn’t keep my eyes off him but every time he looked at me I had to pretend to be looking at the advertisement over his head.",
+    "sourceFile": "The Great Gasby.pdf",
+    "sourcePage": 40,
+    "sourceSha256": "900dfe04a4988dfdf1f17f7843d0a16351e5585ca3d0a0f6ff04034dc2c694f3",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-gatsby-050",
+    "book": "gatsby",
+    "level": "C2",
+    "section": "PDF aportado · p. 50",
+    "text": "‘The books?’ He nodded. ‘Absolutely real—have pages and everything. I thought they’d be a nice durable cardboard. Matter of fact, they’re absolutely real. Pages and—Here! Lemme show you.’ Taking our skepticism for granted, he rushed to the bookcases and returned with Volume One of the ‘Stoddard Lectures.’ ‘See!’ he cried triumphantly. ‘It’s a bona fide piece of printed matter. It fooled me. This fella’s a regular Belasco. It’s a triumph. What thoroughness! What realism! Knew when to stop too—didn’t cut the pages. But what do you want? What do you expect?’",
+    "sourceFile": "The Great Gasby.pdf",
+    "sourcePage": 50,
+    "sourceSha256": "900dfe04a4988dfdf1f17f7843d0a16351e5585ca3d0a0f6ff04034dc2c694f3",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-gatsby-070",
+    "book": "gatsby",
+    "level": "C1",
+    "section": "PDF aportado · p. 70",
+    "text": "‘Look here, old sport,’ he broke out surprisingly. ‘What’s your opinion of me, anyhow?’ A little overwhelmed, I began the generalized evasions which that question deserves. ‘Well, I’m going to tell you something about my life,’ he interrupted. ‘I don’t want you to get a wrong idea of me from all these stories you hear.’",
+    "sourceFile": "The Great Gasby.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "900dfe04a4988dfdf1f17f7843d0a16351e5585ca3d0a0f6ff04034dc2c694f3",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-hound-030",
+    "book": "hound",
+    "level": "B2",
+    "section": "PDF aportado · p. 30",
+    "text": "Henry is the last of the Baskervilles. In one hour and five minutes I meet him at Waterloo Station. I have had a wire that he arrived at Southampton this morning. Now, Mr. Holmes, what would you advise me to do with him?’ ‘Why should he not go to the home of his fathers?’ ‘It seems natural, does it not? And yet, consider that every Baskerville who goes there meets with an evil fate. I feel sure that if Sir Charles could have spoken with me before his death he would have warned me against bringing this, the last of the old race, and the heir to great wealth, to that deadly place. And yet it cannot be denied that the prosperity of the whole poor, bleak country-side depends upon his presence.",
+    "sourceFile": "The Hound of Barkervilles.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "253936fe4761b6d807cf91550e7a010e1b3423f116338c4b8df3d3579a83834c",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-hound-050",
+    "book": "hound",
+    "level": "C2",
+    "section": "PDF aportado · p. 50",
+    "text": "Could you swear to that man’s face within the cab?’ ‘I could swear only to the beard.’ ‘And so could I—from which I gather that in all probability it was a false one. A clever man upon so delicate an errand has no use for a beard save to conceal his features.",
+    "sourceFile": "The Hound of Barkervilles.pdf",
+    "sourcePage": 50,
+    "sourceSha256": "253936fe4761b6d807cf91550e7a010e1b3423f116338c4b8df3d3579a83834c",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-hound-060",
+    "book": "hound",
+    "level": "B2",
+    "section": "PDF aportado · p. 60",
+    "text": "‘Dr. Mortimer returns with me.’ ‘But Dr. Mortimer has his practice to attend to, and his house is miles away from yours. With all the good will in the world he may be unable to help you. No, Sir Henry, you must take with you someone, a trusty man, who will be always by your side.’ ‘Is it possible that you could come yourself, Mr. Holmes?’",
+    "sourceFile": "The Hound of Barkervilles.pdf",
+    "sourcePage": 60,
+    "sourceSha256": "253936fe4761b6d807cf91550e7a010e1b3423f116338c4b8df3d3579a83834c",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-jungle-030",
+    "book": "jungle",
+    "level": "B1",
+    "section": "PDF aportado · p. 30",
+    "text": "The boy could climb almost as well as he could swim, and swim almost as well as he could run. So Baloo, the Teacher of the Law, taught him the Wood and Water Laws: how to tell a rotten branch from a sound one; how to speak politely to the wild bees when he came upon a hive of them fifty feet above ground; what to say to Mang the Bat when he disturbed him in the branches at midday; and how to warn the water-snakes in the pools before he splashed down among them. None of the Jungle People like being disturbed, and all are very ready to fly at an intruder.",
+    "sourceFile": "The jungle book.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "92dce89c52a5e4cbe91999afc813759950e0a1f39df38ca8765377ea14576469",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-jungle-050",
+    "book": "jungle",
+    "level": "C2",
+    "section": "PDF aportado · p. 50",
+    "text": "‘We are great. We are free. We are wonderful. We are the most wonderful people in all the jungle! We all say so, and so it must be true,’ they shouted. ‘Now as you are a new listener and can carry our words back to the Jungle-People so that they may notice us in future, we will tell you all about our most excellent selves.’ Mowgli made no objection, and the monkeys gathered by hundreds and hundreds on the terrace to listen to their own speakers singing the praises of the Bandar-log, and whenever a speaker stopped for want of breath they would all shout together: ‘This is true; we all say so.’",
+    "sourceFile": "The jungle book.pdf",
+    "sourcePage": 50,
+    "sourceSha256": "92dce89c52a5e4cbe91999afc813759950e0a1f39df38ca8765377ea14576469",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-jungle-070",
+    "book": "jungle",
+    "level": "C1",
+    "section": "PDF aportado · p. 70",
+    "text": "Mowgli rose to go. ‘All the evening I have lain here listening,’ he called back over his shoulder, ‘and, except once or twice, Buldeo has not said one word of truth concerning the jungle, which is at his very doors. How, then, shall I believe the tales of ghosts and gods and goblins which he says he has seen?’ ‘It is full time that boy went to herding,’ said the head-man, while Buldeo puffed and snorted at Mowgli’s impertinence.",
+    "sourceFile": "The jungle book.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "92dce89c52a5e4cbe91999afc813759950e0a1f39df38ca8765377ea14576469",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-treasure-030",
+    "book": "treasure",
+    "level": "B1",
+    "section": "PDF aportado · p. 30",
+    "text": "It was already candle-light when we reached the hamlet, and I shall never forget how much I was cheered to see the yellow shine in doors and windows; but that, as it proved, was the best of the help we were likely to get in that quarter. For—you would have thought men would have been ashamed of themselves—no soul would consent to return with us to the Admiral Benbow. The more we told of our troubles, the more—man, woman, and child— they clung to the shelter of their houses.",
+    "sourceFile": "Treasure Island.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "059c1a643395f4674dd36a841b9d8ef89b74e4d97a97c877ed4fe381bb07277f",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-treasure-050",
+    "book": "treasure",
+    "level": "B2",
+    "section": "PDF aportado · p. 50",
+    "text": "That was all; but brief as it was, and to me incomprehensible, it filled the squire and Dr. Livesey with delight. ‘Livesey,’ said the squire, ‘you will give up this wretched practice at once. Tomorrow I start for Bristol. In three weeks’ time—three weeks!—two weeks—ten days—we’ll have the best ship, sir, and the choicest crew in England. Hawkins shall come as cabin-boy. You’ll make a famous cabin-boy, Hawkins. You, Livesey, are ship’s doctor; I am admiral.",
+    "sourceFile": "Treasure Island.pdf",
+    "sourcePage": 50,
+    "sourceSha256": "059c1a643395f4674dd36a841b9d8ef89b74e4d97a97c877ed4fe381bb07277f",
+    "editorialCorrections": [
+      [
+        "cabin- boy",
+        "cabin-boy"
+      ]
+    ],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-treasure-060",
+    "book": "treasure",
+    "level": "A2",
+    "section": "PDF aportado · p. 60",
+    "text": "It was a bright enough little place of entertainment. The sign was newly painted; the windows had neat red curtains; the floor was cleanly sanded. There was a street on each side and an open door on both, which made the large, low room pretty clear to see in, in spite of clouds of tobacco smoke.",
+    "sourceFile": "Treasure Island.pdf",
+    "sourcePage": 60,
+    "sourceSha256": "059c1a643395f4674dd36a841b9d8ef89b74e4d97a97c877ed4fe381bb07277f",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-wuthering-030",
+    "book": "wuthering",
+    "level": "C1",
+    "section": "PDF aportado · p. 30",
+    "text": "Oh, how weary I grow. How I writhed, and yawned, and nodded, and revived! How I pinched and pricked myself, and rubbed my eyes, and stood up, and sat down again, and nudged Joseph to inform me if he would EVER have done. I was condemned to hear all out: finally, he reached the ‘FIRST OF THE SEVENTY-FIRST.’",
+    "sourceFile": "Wuthering Heights.pdf",
+    "sourcePage": 30,
+    "sourceSha256": "01409f016d72c75c1cc0008c5c8a9a275079111cbc5980296f203f5f4d1532cb",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-wuthering-060",
+    "book": "wuthering",
+    "level": "B2",
+    "section": "PDF aportado · p. 60",
+    "text": "We crept through a broken hedge, groped our way up the path, and planted ourselves on a flower-plot under the drawing-room window. The light came from thence; they had not put up the shutters, and the curtains were only half closed. Both of us were able to look in by standing on the basement, and clinging to the ledge, and we saw ah! it was beautiful a splendid place carpeted with crimson, and crimson-covered chairs and tables, and a pure white ceiling bordered by gold, a shower of glass-drops hanging in silver chains from the centre, and shimmering with little soft tapers.",
+    "sourceFile": "Wuthering Heights.pdf",
+    "sourcePage": 60,
+    "sourceSha256": "01409f016d72c75c1cc0008c5c8a9a275079111cbc5980296f203f5f4d1532cb",
+    "editorialCorrections": [
+      [
+        "un der",
+        "under"
+      ],
+      [
+        "ceil ing",
+        "ceiling"
+      ]
+    ],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-wuthering-070",
+    "book": "wuthering",
+    "level": "B2",
+    "section": "PDF aportado · p. 70",
+    "text": "‘High time, Heathcliff,’ I said; ‘you HAVE grieved Catherine: she’s sorry she ever came home, I daresay! It looks as if you envied her, because she is more thought of than you.’ The notion of ENVYING Catherine was incomprehensible to him, but the notion of grieving her he understood clearly enough. ‘Did she say she was grieved?’ he inquired, looking very serious. ‘She cried when I told her you were off again this morning.’ ‘Well, I cried last night,’ he returned, ‘and I had more reason to cry than she.’ ‘Yes: you had the reason of going to bed with a proud heart and an empty stomach,’ said I.",
+    "sourceFile": "Wuthering Heights.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "01409f016d72c75c1cc0008c5c8a9a275079111cbc5980296f203f5f4d1532cb",
+    "editorialCorrections": [
+      [
+        "Cath erine",
+        "Catherine"
+      ],
+      [
+        "incomprehen sible",
+        "incomprehensible"
+      ],
+      [
+        "morn ing",
+        "morning"
+      ]
+    ],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-christmas-050",
+    "book": "christmas",
+    "level": "C1",
+    "section": "PDF aportado · p. 50",
+    "text": "The Spirit dropped beneath it, so that the extinguisher covered its whole form; but though Scrooge pressed it down with all his force, he could not hide the light, which streamed from under it, in an unbroken flood upon the ground.",
+    "sourceFile": "A Christmas Carol.pdf",
+    "sourcePage": 50,
+    "sourceSha256": "ae8997f0b20d6525fdc22312c0a62adae372a8727950fd29a04810e23e131bfa",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-expectations-080",
+    "book": "expectations",
+    "level": "C1",
+    "section": "PDF aportado · p. 80",
+    "text": "But, I saw that everything within my view which ought to be white, had been white long ago, and had lost its lustre, and was faded and yellow. I saw that the bride within the bridal dress had withered like the dress, and like the flowers, and had no brightness left but the brightness of her sunken eyes. I saw that the dress had been put upon the rounded figure of a young woman, and that the figure upon which it now hung loose, had shrunk to skin and bone.",
+    "sourceFile": "Great Expectations.pdf",
+    "sourcePage": 80,
+    "sourceSha256": "e4c753e90fdc514fd43300cd3dce3704354e86976b1f73779e31f70b5eeb8804",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-gulliver-070",
+    "book": "gulliver",
+    "level": "C2",
+    "section": "PDF aportado · p. 70",
+    "text": "They are never suffered to converse with servants, but go together in smaller or greater numbers to take their diversions, and always in the presence of a professor, or one of his deputies; whereby they avoid those early bad impressions of folly and vice, to which our children are subject. Their parents are suffered to see them only twice a year; the visit is to last but an hour; they are allowed to kiss the child at meeting and parting;",
+    "sourceFile": "Gulliver's Travels.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "384ba333f5f3a11c79a9335a00bd42fd1e478d23a23961bc02d40d25a2ebf9ff",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-littlewomen-060",
+    "book": "littlewomen",
+    "level": "B2",
+    "section": "PDF aportado · p. 60",
+    "text": "‘Laugh? Not one! They sat still as mice, and Susie cried quarts, I know she did. I didn’t envy her then, for I felt that millions of carnelian rings wouldn’t have made me happy after that.",
+    "sourceFile": "Little Women.pdf",
+    "sourcePage": 60,
+    "sourceSha256": "ee195f516d9ef0fbae6114b7f45b118833690099c235d249709b41608167e7d7",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-oliver-060",
+    "book": "oliver",
+    "level": "C1",
+    "section": "PDF aportado · p. 60",
+    "text": "Mr. Sowerberry and Bumble, being personal friends of the clerk, sat by the fire with him, and read the paper. At length, after a lapse of something more than an hour, Mr. Bumble, and Sowerberry, and the clerk, were seen running towards the grave. Immediately afterwards, the clergyman appeared: putting on his surplice as he came along. Mr. Bumble then thrashed a boy or two, to keep up appearances; and the reverend gentleman, having read as much of the burial service as could be compressed into four minutes, gave his surplice to the clerk, and walked away again.",
+    "sourceFile": "Oliver Twist.pdf",
+    "sourcePage": 60,
+    "sourceSha256": "f5d0071ca125e4fc285d940b38e2ee2f4e79371c58ea53ea4a323867985fcf68",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-pride-060",
+    "book": "pride",
+    "level": "C2",
+    "section": "PDF aportado · p. 60",
+    "text": "‘You have only proved by this,’ cried Elizabeth, ‘that Mr. Bingley did not do justice to his own disposition. You have shown him off now much more than he did himself.’ ‘I am exceedingly gratified,’ said Bingley, ‘by your converting what my friend says into a compliment on the sweetness of my temper. But I am afraid you are giving it a turn which that gentleman did by no means intend; for he would certainly think better of me, if under such a circumstance I were to give a flat denial, and ride off as fast as I could.’",
+    "sourceFile": "Pride and Prejudice.pdf",
+    "sourcePage": 60,
+    "sourceSha256": "1ff44962741c67433d69c213847a934028708585ecbf042e4550c49979974778",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-crusoe-080",
+    "book": "crusoe",
+    "level": "C1",
+    "section": "PDF aportado · p. 80",
+    "text": "Then it occurred to me again, how well I was furnished for my subsistence, and what would have been my case if it had not happened (which was a hundred thousand to one) that the ship floated from the place where she first struck, and was driven so near to the shore that I had time to get all these things out of her; what would have been my case, if I had been forced to have lived in the condition in which I at first came on shore, without necessaries of life, or necessaries to supply and procure them?",
+    "sourceFile": "Robinson Crusoe.pdf",
+    "sourcePage": 80,
+    "sourceSha256": "e3907c859fd9c72b67b1d4f9c86268b1adf485ed9c0554ce4978f8d5930c6894",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-gatsby-060",
+    "book": "gatsby",
+    "level": "B2",
+    "section": "PDF aportado · p. 60",
+    "text": "‘You don’t understand,’ explained the criminal. ‘I wasn’t driving. There’s another man in the car.’ The shock that followed this declaration found voice in a sustained ‘Ah-h-h!’",
+    "sourceFile": "The Great Gasby.pdf",
+    "sourcePage": 60,
+    "sourceSha256": "900dfe04a4988dfdf1f17f7843d0a16351e5585ca3d0a0f6ff04034dc2c694f3",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-hound-040",
+    "book": "hound",
+    "level": "C1",
+    "section": "PDF aportado · p. 40",
+    "text": "‘By thunder, you’re right! Well, if that isn’t smart!’ cried Sir Henry. ‘If any possible doubt remained it is settled by the fact that ‘keep away’ and ‘from the’ are cut out in one piece.’ ‘Well, now—so it is!’ ‘Really, Mr. Holmes, this exceeds anything which I could have imagined,’ said Dr. Mortimer, gazing at my friend in amazement. ‘I could understand anyone saying that the words were from a newspaper; but that you should name which, and add that it came from the leading article, is really one of the most remarkable things which I have ever known. How did you do it?’",
+    "sourceFile": "The Hound of Barkervilles.pdf",
+    "sourcePage": 40,
+    "sourceSha256": "253936fe4761b6d807cf91550e7a010e1b3423f116338c4b8df3d3579a83834c",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-jungle-040",
+    "book": "jungle",
+    "level": "B2",
+    "section": "PDF aportado · p. 40",
+    "text": "‘At least he gave me all the Words correctly a little time ago,’ said Bagheera impatiently. ‘Baloo, thou hast neither memory nor respect. What would the jungle think if I, the Black Panther, curled myself up like Ikki the Porcupine, and howled?’ ‘What do I care what the jungle thinks? He may be dead by now.’",
+    "sourceFile": "The jungle book.pdf",
+    "sourcePage": 40,
+    "sourceSha256": "92dce89c52a5e4cbe91999afc813759950e0a1f39df38ca8765377ea14576469",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-treasure-070",
+    "book": "treasure",
+    "level": "C1",
+    "section": "PDF aportado · p. 70",
+    "text": "‘I never told that,’ cried the squire, ‘to a soul!’ ‘The hands know it, sir,’ returned the captain. ‘Livesey, that must have been you or Hawkins,’ cried the squire. ‘It doesn’t much matter who it was,’ replied the doctor. And I could see that neither he nor the captain paid much regard to Mr. Trelawney’s protestations. Neither did I, to be sure, he was so loose a talker; yet in this case I believe he was really right and that nobody had told the situation of the island.",
+    "sourceFile": "Treasure Island.pdf",
+    "sourcePage": 70,
+    "sourceSha256": "059c1a643395f4674dd36a841b9d8ef89b74e4d97a97c877ed4fe381bb07277f",
+    "editorialCorrections": [],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  },
+  {
+    "id": "v70-wuthering-050",
+    "book": "wuthering",
+    "level": "C2",
+    "section": "PDF aportado · p. 50",
+    "text": "I persuaded him easily to let me lay the blame of his bruises on the horse: he minded little what tale was told since he had what he wanted. He complained so seldom, indeed, of such stirs as these, that I really thought him not vindictive: I was deceived completely, as you will hear.",
+    "sourceFile": "Wuthering Heights.pdf",
+    "sourcePage": 50,
+    "sourceSha256": "01409f016d72c75c1cc0008c5c8a9a275079111cbc5980296f203f5f4d1532cb",
+    "editorialCorrections": [
+      [
+        "persuad ed",
+        "persuaded"
+      ],
+      [
+        "de ceived",
+        "deceived"
+      ]
+    ],
+    "spoilerReview": "Selected excerpt; original historical language retained; PDF edition rights not cleared."
+  }
+]

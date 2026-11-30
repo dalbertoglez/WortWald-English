@@ -1,0 +1,28 @@
+{
+  "scope": "20 unchanged serializations of synthetic advanced learner in Node, 5 repetitions; no browser, storage I/O or network",
+  "payloadBytes": 1718864,
+  "beforeMedianMs": 655.8263809999999,
+  "afterMedianMs": 0.2075729999999112,
+  "samples": [
+    {
+      "beforeMs": 609.888263,
+      "afterMs": 0.2075729999999112
+    },
+    {
+      "beforeMs": 551.165283,
+      "afterMs": 0.08188300000028903
+    },
+    {
+      "beforeMs": 658.875106,
+      "afterMs": 0.21055699999988065
+    },
+    {
+      "beforeMs": 655.8263809999999,
+      "afterMs": 0.10756300000002739
+    },
+    {
+      "beforeMs": 683.6765549999996,
+      "afterMs": 0.4311410000000251
+    }
+  ]
+}

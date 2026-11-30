@@ -1,0 +1,41 @@
+{
+  "scope": "Actual V71 compact boot using a synthetic populated schema-14 snapshot compatible with V69; controlled browser storage, no network",
+  "checks": {
+    "XP and counts": true,
+    "completed and score": true,
+    "all curriculum mastery and introduced": true,
+    "all dictionary favorites preserved after canonical alias mapping": true,
+    "all 326 portfolio entries": true,
+    "game progress": true,
+    "paused lesson retained": true,
+    "card, study time, settings": true,
+    "no JS page errors": true
+  },
+  "errors": [],
+  "bootSecondsInMemory": 27.202,
+  "observed": {
+    "xp": 1200,
+    "answered": 30,
+    "right": 27,
+    "completed": [
+      "A1-01:0",
+      "A1-01:1"
+    ],
+    "favorites": 18265,
+    "favoritesMatch": true,
+    "mastery": 23960,
+    "introduced": 23960,
+    "portfolio": 326,
+    "game": [
+      0
+    ],
+    "paused": "Hello",
+    "score": 95,
+    "card": 3,
+    "study": 12345,
+    "settings": false
+  },
+  "expectedCanonicalFavorites": 18265,
+  "passed": 9,
+  "total": 9
+}

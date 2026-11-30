@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "boot compact": true,
+    "route home rendered": true,
+    "literary runtime": true,
+    "optional literature stays out of micro-lessons": true,
+    "dictionary coverage": true,
+    "regression 32": true,
+    "context note practice smoke test": true,
+    "chapter lookup 326 records": true,
+    "actual examples": true,
+    "dictionary renders bilingual example": true,
+    "adaptive priority": true,
+    "legacy malformed history safe": true,
+    "exam A1": true,
+    "exam A2": true,
+    "exam B1": true,
+    "exam B2": true,
+    "exam C1": true,
+    "exam C2": true,
+    "specific B1 100 questions": true,
+    "specific C2 100 questions": true,
+    "diagnosis mounts": true,
+    "no JS page errors": true
+  },
+  "errors": [],
+  "scope": "In-memory packaged HTML, simulated storage, no network. Not a real PWA installation or Firebase test.",
+  "bootSecondsInMemory": 27.074,
+  "passed": 22,
+  "total": 22
+}

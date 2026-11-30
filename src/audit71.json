@@ -1,0 +1,545 @@
+{
+  "grammarChanges": [
+    {
+      "card": "past",
+      "index": 372,
+      "before": "Yesterday, the students ___ a ticket. (past simple)",
+      "after": "Yesterday, the students ___ a ticket. (past simple of buy)"
+    },
+    {
+      "card": "past",
+      "index": 765,
+      "before": "Yesterday, the students ___ a ticket. (past simple)",
+      "after": "Yesterday, the students ___ a ticket. (past simple of reserve)"
+    },
+    {
+      "card": "hedging",
+      "index": 11,
+      "before": "Which is the most appropriately hedged claim for a old preliminary study?",
+      "after": "Which is the most appropriately hedged claim for an old preliminary study?"
+    },
+    {
+      "card": "hedging",
+      "index": 33,
+      "before": "Choose the pair of correct answers. 1) Which is the most appropriately hedged claim for a old preliminary study?  2) Which is the most appropriately hedged claim for a small preliminary study?",
+      "after": "Choose the pair of correct answers. 1) Which is the most appropriately hedged claim for an old preliminary study?  2) Which is the most appropriately hedged claim for a small preliminary study?"
+    },
+    {
+      "card": "hedging",
+      "index": 34,
+      "before": "Choose the pair of correct answers. 1) Which verb generally commits less strongly than demonstrates?  2) Which is the most appropriately hedged claim for a old preliminary study?",
+      "after": "Choose the pair of correct answers. 1) Which verb generally commits less strongly than demonstrates?  2) Which is the most appropriately hedged claim for an old preliminary study?"
+    },
+    {
+      "card": "hedging",
+      "index": 48,
+      "before": "Choose the pair of correct answers. 1) Which is the most appropriately hedged claim for a old preliminary study?  2) Which is the most appropriately hedged claim for a small preliminary study?",
+      "after": "Choose the pair of correct answers. 1) Which is the most appropriately hedged claim for an old preliminary study?  2) Which is the most appropriately hedged claim for a small preliminary study?"
+    },
+    {
+      "card": "register",
+      "index": 22,
+      "before": "Choose the most appropriate formal suggestion.",
+      "after": "Choose the most appropriate formal request."
+    },
+    {
+      "card": "register",
+      "index": 27,
+      "before": "Choose the pair of correct answers. 1) Choose the polite formal request for a recipient you do not know.  2) Choose the most appropriate formal suggestion.",
+      "after": "Choose the pair of correct answers. 1) Choose the polite formal request for a recipient you do not know.  2) Choose the most appropriate formal request."
+    },
+    {
+      "card": "register",
+      "index": 28,
+      "before": "Choose the pair of correct answers. 1) Choose the polite formal request for a recipient you do not know.  2) Choose the most appropriate formal suggestion.",
+      "after": "Choose the pair of correct answers. 1) Choose the polite formal request for a recipient you do not know.  2) Choose the most appropriate formal request."
+    },
+    {
+      "card": "register",
+      "index": 33,
+      "before": "Choose the pair of correct answers. 1) Choose the polite formal request for a recipient you do not know.  2) Choose the most appropriate formal suggestion.",
+      "after": "Choose the pair of correct answers. 1) Choose the polite formal request for a recipient you do not know.  2) Choose the most appropriate formal request."
+    },
+    {
+      "card": "register",
+      "index": 44,
+      "before": "Choose the pair of correct answers. 1) Choose the polite formal request for a recipient you do not know.  2) Choose the most appropriate formal suggestion.",
+      "after": "Choose the pair of correct answers. 1) Choose the polite formal request for a recipient you do not know.  2) Choose the most appropriate formal request."
+    },
+    {
+      "card": "hedge-evidence",
+      "index": 10,
+      "before": "A old observational study finds a correlation. Choose the most defensible wording.",
+      "after": "An old observational study finds a correlation. Choose the most defensible wording."
+    },
+    {
+      "card": "hedge-evidence",
+      "index": 39,
+      "before": "Choose the pair of correct answers. 1) Which wording limits generalisation to the observed data?  2) A old observational study finds a correlation. Choose the most defensible wording.",
+      "after": "Choose the pair of correct answers. 1) Which wording limits generalisation to the observed data?  2) An old observational study finds a correlation. Choose the most defensible wording."
+    },
+    {
+      "card": "hedge-evidence",
+      "index": 45,
+      "before": "Choose the pair of correct answers. 1) A old observational study finds a correlation. Choose the most defensible wording.  2) Which wording attributes a claim without endorsing it?",
+      "after": "Choose the pair of correct answers. 1) An old observational study finds a correlation. Choose the most defensible wording.  2) Which wording attributes a claim without endorsing it?"
+    },
+    {
+      "card": "register-distance",
+      "index": 11,
+      "before": "“Could you clarify this point?” in a interview normally functions as ___.",
+      "after": "“Could you clarify this point?” in an interview normally functions as ___."
+    },
+    {
+      "card": "register-distance",
+      "index": 16,
+      "before": "Choose the pair of correct answers. 1) “Could you clarify this point?” in a meeting normally functions as ___.  2) “Could you clarify this point?” in a interview normally functions as ___.",
+      "after": "Choose the pair of correct answers. 1) “Could you clarify this point?” in a meeting normally functions as ___.  2) “Could you clarify this point?” in an interview normally functions as ___."
+    },
+    {
+      "card": "register-distance",
+      "index": 27,
+      "before": "Choose the pair of correct answers. 1) Which is most suitable for a tactful formal question to extend a deadline?  2) “Could you clarify this point?” in a interview normally functions as ___.",
+      "after": "Choose the pair of correct answers. 1) Which is most suitable for a tactful formal question to extend a deadline?  2) “Could you clarify this point?” in an interview normally functions as ___."
+    },
+    {
+      "card": "register-distance",
+      "index": 28,
+      "before": "Choose the pair of correct answers. 1) “Could you clarify this point?” in a interview normally functions as ___.  2) Which construction softens a present suggestion through past morphology?",
+      "after": "Choose the pair of correct answers. 1) “Could you clarify this point?” in an interview normally functions as ___.  2) Which construction softens a present suggestion through past morphology?"
+    },
+    {
+      "card": "register-distance",
+      "index": 30,
+      "before": "Choose the pair of correct answers. 1) “Could you clarify this point?” in a interview normally functions as ___.  2) “Could you clarify this point?” in a meeting normally functions as ___.",
+      "after": "Choose the pair of correct answers. 1) “Could you clarify this point?” in an interview normally functions as ___.  2) “Could you clarify this point?” in a meeting normally functions as ___."
+    },
+    {
+      "card": "register-distance",
+      "index": 34,
+      "before": "Choose the pair of correct answers. 1) Which is most suitable for a tactful formal request to extend a deadline?  2) “Could you clarify this point?” in a interview normally functions as ___.",
+      "after": "Choose the pair of correct answers. 1) Which is most suitable for a tactful formal request to extend a deadline?  2) “Could you clarify this point?” in an interview normally functions as ___."
+    },
+    {
+      "card": "register-distance",
+      "index": 41,
+      "before": "Choose the pair of correct answers. 1) Which construction softens a present request through past morphology?  2) “Could you clarify this point?” in a interview normally functions as ___.",
+      "after": "Choose the pair of correct answers. 1) Which construction softens a present request through past morphology?  2) “Could you clarify this point?” in an interview normally functions as ___."
+    },
+    {
+      "card": "register-distance",
+      "index": 44,
+      "before": "Choose the pair of correct answers. 1) Which is most suitable for a tactful formal suggestion to extend a deadline?  2) “Could you clarify this point?” in a interview normally functions as ___.",
+      "after": "Choose the pair of correct answers. 1) Which is most suitable for a tactful formal suggestion to extend a deadline?  2) “Could you clarify this point?” in an interview normally functions as ___."
+    },
+    {
+      "card": "amount-number",
+      "index": 29,
+      "before": "A old ___ of chairs were counted.",
+      "after": "A large ___ of chairs were counted."
+    },
+    {
+      "card": "amount-number",
+      "index": 32,
+      "before": "A old ___ of tickets were counted.",
+      "after": "A large ___ of tickets were counted."
+    },
+    {
+      "card": "amount-number",
+      "index": 34,
+      "before": "A old ___ of coins were counted.",
+      "after": "A large ___ of coins were counted."
+    },
+    {
+      "card": "amount-number",
+      "index": 37,
+      "before": "A old ___ of bottles were counted.",
+      "after": "A large ___ of bottles were counted."
+    },
+    {
+      "card": "amount-number",
+      "index": 38,
+      "before": "A old ___ of letters were counted.",
+      "after": "A large ___ of letters were counted."
+    },
+    {
+      "card": "amount-number",
+      "index": 41,
+      "before": "A old ___ of water was recorded.",
+      "after": "A large ___ of water was recorded."
+    },
+    {
+      "card": "amount-number",
+      "index": 43,
+      "before": "A old ___ of information was recorded.",
+      "after": "A large ___ of information was recorded."
+    },
+    {
+      "card": "amount-number",
+      "index": 44,
+      "before": "A old ___ of advice was recorded.",
+      "after": "A large ___ of advice was recorded."
+    },
+    {
+      "card": "amount-number",
+      "index": 45,
+      "before": "A old ___ of furniture was recorded.",
+      "after": "A large ___ of furniture was recorded."
+    },
+    {
+      "card": "amount-number",
+      "index": 48,
+      "before": "A old ___ of equipment was recorded.",
+      "after": "A large ___ of equipment was recorded."
+    }
+  ],
+  "shortExamples": [
+    {
+      "cid": "C1-55",
+      "id": "w4809",
+      "term": "research communication",
+      "before": [
+        "A science journalist practising responsible reporting distinguishes an animal study in preclinical research from a clinical trial and clinical evidence. Research communication should explain each research limitation, statistical association and preliminary finding, with expert commentary on risk reduction, the evidence base, a peer-reviewed study and scientific consensus, without infringing confidentiality.",
+        "Un periodista científico que practica una información responsable distingue un estudio animal en investigación preclínica de un ensayo clínico y las pruebas clínicas. La comunicación científica debe explicar cada limitación, asociación estadística y hallazgo preliminar, con comentarios expertos sobre reducción del riesgo, base de evidencia, estudios revisados por pares y consenso científico, sin infringir la confidencialidad."
+      ],
+      "after": [
+        "Effective research communication explains uncertainty without exaggerating the results.",
+        "Una comunicación de investigación eficaz explica la incertidumbre sin exagerar los resultados."
+      ]
+    },
+    {
+      "cid": "C1-55",
+      "id": "w4810",
+      "term": "animal study",
+      "before": [
+        "A science journalist practising responsible reporting distinguishes an animal study in preclinical research from a clinical trial and clinical evidence. Research communication should explain each research limitation, statistical association and preliminary finding, with expert commentary on risk reduction, the evidence base, a peer-reviewed study and scientific consensus, without infringing confidentiality.",
+        "Un periodista científico que practica una información responsable distingue un estudio animal en investigación preclínica de un ensayo clínico y las pruebas clínicas. La comunicación científica debe explicar cada limitación, asociación estadística y hallazgo preliminar, con comentarios expertos sobre reducción del riesgo, base de evidencia, estudios revisados por pares y consenso científico, sin infringir la confidencialidad."
+      ],
+      "after": [
+        "An animal study cannot by itself establish the safety of a treatment in humans.",
+        "Un estudio con animales no puede por sí solo demostrar la seguridad de un tratamiento en humanos."
+      ]
+    },
+    {
+      "cid": "C1-55",
+      "id": "w4821",
+      "term": "risk reduction",
+      "before": [
+        "A science journalist practising responsible reporting distinguishes an animal study in preclinical research from a clinical trial and clinical evidence. Research communication should explain each research limitation, statistical association and preliminary finding, with expert commentary on risk reduction, the evidence base, a peer-reviewed study and scientific consensus, without infringing confidentiality.",
+        "Un periodista científico que practica una información responsable distingue un estudio animal en investigación preclínica de un ensayo clínico y las pruebas clínicas. La comunicación científica debe explicar cada limitación, asociación estadística y hallazgo preliminar, con comentarios expertos sobre reducción del riesgo, base de evidencia, estudios revisados por pares y consenso científico, sin infringir la confidencialidad."
+      ],
+      "after": [
+        "The report distinguishes relative risk reduction from absolute risk reduction.",
+        "El informe distingue la reducción relativa del riesgo de la reducción absoluta del riesgo."
+      ]
+    },
+    {
+      "cid": "C1-55",
+      "id": "w4823",
+      "term": "peer-reviewed study",
+      "before": [
+        "A science journalist practising responsible reporting distinguishes an animal study in preclinical research from a clinical trial and clinical evidence. Research communication should explain each research limitation, statistical association and preliminary finding, with expert commentary on risk reduction, the evidence base, a peer-reviewed study and scientific consensus, without infringing confidentiality.",
+        "Un periodista científico que practica una información responsable distingue un estudio animal en investigación preclínica de un ensayo clínico y las pruebas clínicas. La comunicación científica debe explicar cada limitación, asociación estadística y hallazgo preliminar, con comentarios expertos sobre reducción del riesgo, base de evidencia, estudios revisados por pares y consenso científico, sin infringir la confidencialidad."
+      ],
+      "after": [
+        "The journalist consulted a peer-reviewed study before writing the article.",
+        "El periodista consultó un estudio revisado por pares antes de escribir el artículo."
+      ]
+    },
+    {
+      "cid": "C1-55",
+      "id": "w4826",
+      "term": "expert commentary",
+      "before": [
+        "A science journalist practising responsible reporting distinguishes an animal study in preclinical research from a clinical trial and clinical evidence. Research communication should explain each research limitation, statistical association and preliminary finding, with expert commentary on risk reduction, the evidence base, a peer-reviewed study and scientific consensus, without infringing confidentiality.",
+        "Un periodista científico que practica una información responsable distingue un estudio animal en investigación preclínica de un ensayo clínico y las pruebas clínicas. La comunicación científica debe explicar cada limitación, asociación estadística y hallazgo preliminar, con comentarios expertos sobre reducción del riesgo, base de evidencia, estudios revisados por pares y consenso científico, sin infringir la confidencialidad."
+      ],
+      "after": [
+        "The editor requested expert commentary on the preliminary findings.",
+        "El editor solicitó un comentario de experto sobre los resultados preliminares."
+      ]
+    },
+    {
+      "cid": "C1-55",
+      "id": "w4827",
+      "term": "research limitation",
+      "before": [
+        "A science journalist practising responsible reporting distinguishes an animal study in preclinical research from a clinical trial and clinical evidence. Research communication should explain each research limitation, statistical association and preliminary finding, with expert commentary on risk reduction, the evidence base, a peer-reviewed study and scientific consensus, without infringing confidentiality.",
+        "Un periodista científico que practica una información responsable distingue un estudio animal en investigación preclínica de un ensayo clínico y las pruebas clínicas. La comunicación científica debe explicar cada limitación, asociación estadística y hallazgo preliminar, con comentarios expertos sobre reducción del riesgo, base de evidencia, estudios revisados por pares y consenso científico, sin infringir la confidencialidad."
+      ],
+      "after": [
+        "The small sample was a major research limitation.",
+        "La pequeña muestra fue una importante limitación de la investigación."
+      ]
+    },
+    {
+      "cid": "C1-66",
+      "id": "w4733",
+      "term": "pejoration",
+      "before": [
+        "It is futile to instigate a dispute over a word purportedly used with a different degree of commitment. Pejoration may turn it into a byword for contempt; lexical repetition shapes the interpretant. We should disabuse readers of errors with forbearance, not covet authority or disavow responsibility for a casualty.",
+        "Es inútil instigar una disputa por una palabra supuestamente utilizada con otro grado de compromiso. La peyoración puede convertirla en sinónimo de desprecio; la repetición léxica configura el interpretante. Debemos sacar a los lectores de su error con paciencia, no codiciar autoridad ni renegar de la responsabilidad por una víctima."
+      ],
+      "after": [
+        "Pejoration occurs when a word acquires a more negative meaning over time.",
+        "La degradación semántica se produce cuando una palabra adquiere un significado más negativo con el tiempo."
+      ]
+    },
+    {
+      "cid": "C1-66",
+      "id": "w7645",
+      "term": "disabuse",
+      "before": [
+        "It is futile to instigate a dispute over a word purportedly used with a different degree of commitment. Pejoration may turn it into a byword for contempt; lexical repetition shapes the interpretant. We should disabuse readers of errors with forbearance, not covet authority or disavow responsibility for a casualty.",
+        "Es inútil instigar una disputa por una palabra supuestamente utilizada con otro grado de compromiso. La peyoración puede convertirla en sinónimo de desprecio; la repetición léxica configura el interpretante. Debemos sacar a los lectores de su error con paciencia, no codiciar autoridad ni renegar de la responsabilidad por una víctima."
+      ],
+      "after": [
+        "The evidence may disabuse readers of the idea that the two terms are interchangeable.",
+        "Las pruebas pueden sacar a los lectores del error de creer que ambos términos son intercambiables."
+      ]
+    },
+    {
+      "cid": "C1-66",
+      "id": "w7509",
+      "term": "byword",
+      "before": [
+        "It is futile to instigate a dispute over a word purportedly used with a different degree of commitment. Pejoration may turn it into a byword for contempt; lexical repetition shapes the interpretant. We should disabuse readers of errors with forbearance, not covet authority or disavow responsibility for a casualty.",
+        "Es inútil instigar una disputa por una palabra supuestamente utilizada con otro grado de compromiso. La peyoración puede convertirla en sinónimo de desprecio; la repetición léxica configura el interpretante. Debemos sacar a los lectores de su error con paciencia, no codiciar autoridad ni renegar de la responsabilidad por una víctima."
+      ],
+      "after": [
+        "The town became a byword for industrial decline.",
+        "La ciudad se convirtió en un ejemplo proverbial de decadencia industrial."
+      ]
+    },
+    {
+      "cid": "C1-66",
+      "id": "w3995",
+      "term": "disavow",
+      "before": [
+        "It is futile to instigate a dispute over a word purportedly used with a different degree of commitment. Pejoration may turn it into a byword for contempt; lexical repetition shapes the interpretant. We should disabuse readers of errors with forbearance, not covet authority or disavow responsibility for a casualty.",
+        "Es inútil instigar una disputa por una palabra supuestamente utilizada con otro grado de compromiso. La peyoración puede convertirla en sinónimo de desprecio; la repetición léxica configura el interpretante. Debemos sacar a los lectores de su error con paciencia, no codiciar autoridad ni renegar de la responsabilidad por una víctima."
+      ],
+      "after": [
+        "The spokesperson was quick to disavow the remarks made by a colleague.",
+        "El portavoz no tardó en desautorizar las declaraciones de un compañero."
+      ]
+    },
+    {
+      "cid": "C1-66",
+      "id": "w7770",
+      "term": "forbearance",
+      "before": [
+        "It is futile to instigate a dispute over a word purportedly used with a different degree of commitment. Pejoration may turn it into a byword for contempt; lexical repetition shapes the interpretant. We should disabuse readers of errors with forbearance, not covet authority or disavow responsibility for a casualty.",
+        "Es inútil instigar una disputa por una palabra supuestamente utilizada con otro grado de compromiso. La peyoración puede convertirla en sinónimo de desprecio; la repetición léxica configura el interpretante. Debemos sacar a los lectores de su error con paciencia, no codiciar autoridad ni renegar de la responsabilidad por una víctima."
+      ],
+      "after": [
+        "Her forbearance during the heated discussion helped prevent further conflict.",
+        "Su tolerancia durante la acalorada discusión contribuyó a evitar más conflictos."
+      ]
+    },
+    {
+      "cid": "C1-68",
+      "id": "w4349",
+      "term": "ingroup",
+      "before": [
+        "Field notes on identity formation may record self-identification, linguistic affiliation and community membership. An identity marker can express collective identity, hybrid identity or diasporic identity; social positioning and negotiation of identity shape social belonging. Ingroup and outgroup distinctions can foster in-group solidarity but also misrecognition, alienation or pressure towards acculturation.",
+        "Las notas de campo sobre formación de la identidad pueden registrar autoidentificación, afiliación lingüística y pertenencia comunitaria. Un marcador identitario puede expresar identidad colectiva, híbrida o diaspórica; el posicionamiento social y la negociación de la identidad configuran la pertenencia social. Las distinciones entre endogrupo y exogrupo pueden fomentar solidaridad interna, pero también reconocimiento erróneo, alienación o presión hacia la aculturación."
+      ],
+      "after": [
+        "Members of the ingroup may share assumptions that outsiders do not recognise.",
+        "Los miembros del grupo propio pueden compartir presupuestos que los de fuera no reconocen."
+      ]
+    },
+    {
+      "cid": "C1-68",
+      "id": "w4350",
+      "term": "outgroup",
+      "before": [
+        "Field notes on identity formation may record self-identification, linguistic affiliation and community membership. An identity marker can express collective identity, hybrid identity or diasporic identity; social positioning and negotiation of identity shape social belonging. Ingroup and outgroup distinctions can foster in-group solidarity but also misrecognition, alienation or pressure towards acculturation.",
+        "Las notas de campo sobre formación de la identidad pueden registrar autoidentificación, afiliación lingüística y pertenencia comunitaria. Un marcador identitario puede expresar identidad colectiva, híbrida o diaspórica; el posicionamiento social y la negociación de la identidad configuran la pertenencia social. Las distinciones entre endogrupo y exogrupo pueden fomentar solidaridad interna, pero también reconocimiento erróneo, alienación o presión hacia la aculturación."
+      ],
+      "after": [
+        "The speech portrayed the outgroup as fundamentally different.",
+        "El discurso presentaba al grupo externo como fundamentalmente distinto."
+      ]
+    },
+    {
+      "cid": "C1-68",
+      "id": "w4351",
+      "term": "identity formation",
+      "before": [
+        "Field notes on identity formation may record self-identification, linguistic affiliation and community membership. An identity marker can express collective identity, hybrid identity or diasporic identity; social positioning and negotiation of identity shape social belonging. Ingroup and outgroup distinctions can foster in-group solidarity but also misrecognition, alienation or pressure towards acculturation.",
+        "Las notas de campo sobre formación de la identidad pueden registrar autoidentificación, afiliación lingüística y pertenencia comunitaria. Un marcador identitario puede expresar identidad colectiva, híbrida o diaspórica; el posicionamiento social y la negociación de la identidad configuran la pertenencia social. Las distinciones entre endogrupo y exogrupo pueden fomentar solidaridad interna, pero también reconocimiento erróneo, alienación o presión hacia la aculturación."
+      ],
+      "after": [
+        "Language choices can play a role in identity formation.",
+        "Las elecciones lingüísticas pueden desempeñar un papel en la formación identitaria."
+      ]
+    },
+    {
+      "cid": "C1-68",
+      "id": "w4354",
+      "term": "hybrid identity",
+      "before": [
+        "Field notes on identity formation may record self-identification, linguistic affiliation and community membership. An identity marker can express collective identity, hybrid identity or diasporic identity; social positioning and negotiation of identity shape social belonging. Ingroup and outgroup distinctions can foster in-group solidarity but also misrecognition, alienation or pressure towards acculturation.",
+        "Las notas de campo sobre formación de la identidad pueden registrar autoidentificación, afiliación lingüística y pertenencia comunitaria. Un marcador identitario puede expresar identidad colectiva, híbrida o diaspórica; el posicionamiento social y la negociación de la identidad configuran la pertenencia social. Las distinciones entre endogrupo y exogrupo pueden fomentar solidaridad interna, pero también reconocimiento erróneo, alienación o presión hacia la aculturación."
+      ],
+      "after": [
+        "The novel depicts a hybrid identity shaped by two cultural traditions.",
+        "La novela retrata una identidad híbrida configurada por dos tradiciones culturales."
+      ]
+    },
+    {
+      "cid": "C1-68",
+      "id": "w4355",
+      "term": "diasporic identity",
+      "before": [
+        "Field notes on identity formation may record self-identification, linguistic affiliation and community membership. An identity marker can express collective identity, hybrid identity or diasporic identity; social positioning and negotiation of identity shape social belonging. Ingroup and outgroup distinctions can foster in-group solidarity but also misrecognition, alienation or pressure towards acculturation.",
+        "Las notas de campo sobre formación de la identidad pueden registrar autoidentificación, afiliación lingüística y pertenencia comunitaria. Un marcador identitario puede expresar identidad colectiva, híbrida o diaspórica; el posicionamiento social y la negociación de la identidad configuran la pertenencia social. Las distinciones entre endogrupo y exogrupo pueden fomentar solidaridad interna, pero también reconocimiento erróneo, alienación o presión hacia la aculturación."
+      ],
+      "after": [
+        "The poem explores diasporic identity through memories of home and migration.",
+        "El poema explora la identidad diaspórica mediante recuerdos del hogar y de la migración."
+      ]
+    },
+    {
+      "cid": "C1-68",
+      "id": "w4358",
+      "term": "negotiation of identity",
+      "before": [
+        "Field notes on identity formation may record self-identification, linguistic affiliation and community membership. An identity marker can express collective identity, hybrid identity or diasporic identity; social positioning and negotiation of identity shape social belonging. Ingroup and outgroup distinctions can foster in-group solidarity but also misrecognition, alienation or pressure towards acculturation.",
+        "Las notas de campo sobre formación de la identidad pueden registrar autoidentificación, afiliación lingüística y pertenencia comunitaria. Un marcador identitario puede expresar identidad colectiva, híbrida o diaspórica; el posicionamiento social y la negociación de la identidad configuran la pertenencia social. Las distinciones entre endogrupo y exogrupo pueden fomentar solidaridad interna, pero también reconocimiento erróneo, alienación o presión hacia la aculturación."
+      ],
+      "after": [
+        "The negotiation of identity is visible in the characters' changing language choices.",
+        "La negociación de la identidad se aprecia en las cambiantes elecciones lingüísticas de los personajes."
+      ]
+    },
+    {
+      "cid": "C1-68",
+      "id": "w4364",
+      "term": "in-group solidarity",
+      "before": [
+        "Field notes on identity formation may record self-identification, linguistic affiliation and community membership. An identity marker can express collective identity, hybrid identity or diasporic identity; social positioning and negotiation of identity shape social belonging. Ingroup and outgroup distinctions can foster in-group solidarity but also misrecognition, alienation or pressure towards acculturation.",
+        "Las notas de campo sobre formación de la identidad pueden registrar autoidentificación, afiliación lingüística y pertenencia comunitaria. Un marcador identitario puede expresar identidad colectiva, híbrida o diaspórica; el posicionamiento social y la negociación de la identidad configuran la pertenencia social. Las distinciones entre endogrupo y exogrupo pueden fomentar solidaridad interna, pero también reconocimiento erróneo, alienación o presión hacia la aculturación."
+      ],
+      "after": [
+        "Shared expressions can strengthen in-group solidarity.",
+        "Las expresiones compartidas pueden reforzar la solidaridad intragrupal."
+      ]
+    },
+    {
+      "cid": "C2-44",
+      "id": "w924",
+      "term": "proviso",
+      "before": [
+        "A bona fide facilitator uses a diplomatic channel or backchannel for constructive talks. A working group may draft a memorandum of understanding or framework agreement as a precondition for a negotiated settlement. A proviso or stipulation may make implementation contingent on funding; diplomatic ambiguity can exist even in a formal memorandum.",
+        "Un facilitador de buena fe utiliza un canal diplomático oficial o discreto para conversaciones constructivas. Un grupo de trabajo puede redactar un memorando de entendimiento o acuerdo marco como condición previa de un arreglo negociado. Una salvedad o estipulación puede supeditar la aplicación a la financiación; la ambigüedad diplomática puede existir incluso en un memorando formal."
+      ],
+      "after": [
+        "They accepted the agreement with the proviso that funding would be reviewed annually.",
+        "Aceptaron el acuerdo con la condición expresa de que la financiación se revisara anualmente."
+      ]
+    },
+    {
+      "cid": "C2-44",
+      "id": "w925",
+      "term": "contingent",
+      "before": [
+        "A bona fide facilitator uses a diplomatic channel or backchannel for constructive talks. A working group may draft a memorandum of understanding or framework agreement as a precondition for a negotiated settlement. A proviso or stipulation may make implementation contingent on funding; diplomatic ambiguity can exist even in a formal memorandum.",
+        "Un facilitador de buena fe utiliza un canal diplomático oficial o discreto para conversaciones constructivas. Un grupo de trabajo puede redactar un memorando de entendimiento o acuerdo marco como condición previa de un arreglo negociado. Una salvedad o estipulación puede supeditar la aplicación a la financiación; la ambigüedad diplomática puede existir incluso en un memorando formal."
+      ],
+      "after": [
+        "The settlement is contingent on approval by both parties.",
+        "El acuerdo está condicionado a la aprobación de ambas partes."
+      ]
+    },
+    {
+      "cid": "C2-44",
+      "id": "w5865",
+      "term": "negotiated settlement",
+      "before": [
+        "A bona fide facilitator uses a diplomatic channel or backchannel for constructive talks. A working group may draft a memorandum of understanding or framework agreement as a precondition for a negotiated settlement. A proviso or stipulation may make implementation contingent on funding; diplomatic ambiguity can exist even in a formal memorandum.",
+        "Un facilitador de buena fe utiliza un canal diplomático oficial o discreto para conversaciones constructivas. Un grupo de trabajo puede redactar un memorando de entendimiento o acuerdo marco como condición previa de un arreglo negociado. Una salvedad o estipulación puede supeditar la aplicación a la financiación; la ambigüedad diplomática puede existir incluso en un memorando formal."
+      ],
+      "after": [
+        "A negotiated settlement ended the dispute without a trial.",
+        "Un acuerdo negociado puso fin a la disputa sin juicio."
+      ]
+    },
+    {
+      "cid": "C2-44",
+      "id": "w5870",
+      "term": "backchannel",
+      "before": [
+        "A bona fide facilitator uses a diplomatic channel or backchannel for constructive talks. A working group may draft a memorandum of understanding or framework agreement as a precondition for a negotiated settlement. A proviso or stipulation may make implementation contingent on funding; diplomatic ambiguity can exist even in a formal memorandum.",
+        "Un facilitador de buena fe utiliza un canal diplomático oficial o discreto para conversaciones constructivas. Un grupo de trabajo puede redactar un memorando de entendimiento o acuerdo marco como condición previa de un arreglo negociado. Una salvedad o estipulación puede supeditar la aplicación a la financiación; la ambigüedad diplomática puede existir incluso en un memorando formal."
+      ],
+      "after": [
+        "The negotiators used a backchannel to explore possible compromises.",
+        "Los negociadores utilizaron un canal extraoficial para explorar posibles acuerdos."
+      ]
+    },
+    {
+      "cid": "C2-53",
+      "id": "w5759",
+      "term": "exercise restraint",
+      "before": [
+        "Leaders who wield influence and command respect can exert pressure or exercise restraint without seeking to exert control over every detail. Opaque procedures may arouse suspicion, give rise to disputes or cast doubt on an agreement; transparent evidence helps establish a link, reach a consensus and bring a project to fruition.",
+        "Los dirigentes que ejercen influencia e inspiran respeto pueden ejercer presión o moderación sin intentar controlar cada detalle. Los procedimientos opacos pueden despertar sospechas, provocar disputas o poner en duda un acuerdo; las pruebas transparentes ayudan a establecer un vínculo, alcanzar un consenso y llevar un proyecto a buen término."
+      ],
+      "after": [
+        "Public officials should exercise restraint when discussing an ongoing inquiry.",
+        "Los cargos públicos deben ejercer moderación al hablar de una investigación en curso."
+      ]
+    },
+    {
+      "cid": "C2-53",
+      "id": "w5760",
+      "term": "exert control",
+      "before": [
+        "Leaders who wield influence and command respect can exert pressure or exercise restraint without seeking to exert control over every detail. Opaque procedures may arouse suspicion, give rise to disputes or cast doubt on an agreement; transparent evidence helps establish a link, reach a consensus and bring a project to fruition.",
+        "Los dirigentes que ejercen influencia e inspiran respeto pueden ejercer presión o moderación sin intentar controlar cada detalle. Los procedimientos opacos pueden despertar sospechas, provocar disputas o poner en duda un acuerdo; las pruebas transparentes ayudan a establecer un vínculo, alcanzar un consenso y llevar un proyecto a buen término."
+      ],
+      "after": [
+        "The committee sought to exert control over the allocation of funds.",
+        "El comité trató de ejercer control sobre la asignación de fondos."
+      ]
+    },
+    {
+      "cid": "C2-53",
+      "id": "w5762",
+      "term": "command respect",
+      "before": [
+        "Leaders who wield influence and command respect can exert pressure or exercise restraint without seeking to exert control over every detail. Opaque procedures may arouse suspicion, give rise to disputes or cast doubt on an agreement; transparent evidence helps establish a link, reach a consensus and bring a project to fruition.",
+        "Los dirigentes que ejercen influencia e inspiran respeto pueden ejercer presión o moderación sin intentar controlar cada detalle. Los procedimientos opacos pueden despertar sospechas, provocar disputas o poner en duda un acuerdo; las pruebas transparentes ayudan a establecer un vínculo, alcanzar un consenso y llevar un proyecto a buen término."
+      ],
+      "after": [
+        "Leaders who apply rules consistently are more likely to command respect.",
+        "Los líderes que aplican las normas de forma coherente tienen más probabilidades de imponer respeto."
+      ]
+    },
+    {
+      "cid": "C2-53",
+      "id": "w5768",
+      "term": "give rise to",
+      "before": [
+        "Leaders who wield influence and command respect can exert pressure or exercise restraint without seeking to exert control over every detail. Opaque procedures may arouse suspicion, give rise to disputes or cast doubt on an agreement; transparent evidence helps establish a link, reach a consensus and bring a project to fruition.",
+        "Los dirigentes que ejercen influencia e inspiran respeto pueden ejercer presión o moderación sin intentar controlar cada detalle. Los procedimientos opacos pueden despertar sospechas, provocar disputas o poner en duda un acuerdo; las pruebas transparentes ayudan a establecer un vínculo, alcanzar un consenso y llevar un proyecto a buen término."
+      ],
+      "after": [
+        "Ambiguous wording can give rise to conflicting interpretations.",
+        "Una redacción ambigua puede dar lugar a interpretaciones contrapuestas."
+      ]
+    }
+  ],
+  "themeMembershipAdded": 7294,
+  "dictionaryShortened": 26,
+  "dictionaryThemeMembershipAdded": 7369,
+  "remainingSamePromptGroups": 385,
+  "crossVariantAnswerDistractorConflicts": [],
+  "crossLevelContextLinksKept": 466,
+  "curricularBilingualCoverage": 23960,
+  "dictionaryBilingualCoverage": 18271,
+  "examplesOver45WordsRemaining": 0
+}

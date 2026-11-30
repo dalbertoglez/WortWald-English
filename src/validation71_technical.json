@@ -1,0 +1,75 @@
+{
+  "scope": "Actual V71 functions extracted from compiled source, controlled storage and network doubles; not live Firebase",
+  "passed": 17,
+  "total": 17,
+  "tests": [
+    {
+      "name": "unchanged progress does not write storage",
+      "ok": true
+    },
+    {
+      "name": "changed progress persists, including active and games",
+      "ok": true
+    },
+    {
+      "name": "external tab change is not overwritten even if no local changes",
+      "ok": true
+    },
+    {
+      "name": "quota failure keeps disk revision and in-memory progress",
+      "ok": true
+    },
+    {
+      "name": "invalid root is never persisted",
+      "ok": true
+    },
+    {
+      "name": "remote adoption refuses unsaved in-memory changes",
+      "ok": true
+    },
+    {
+      "name": "remote adoption saves old progress before replacement",
+      "ok": true
+    },
+    {
+      "name": "remote adoption stops if backup cannot be stored",
+      "ok": true
+    },
+    {
+      "name": "remote adoption rollback restores previous backup and metadata",
+      "ok": true
+    },
+    {
+      "name": "a fresh account with only favorites is not treated as empty",
+      "ok": true
+    },
+    {
+      "name": "empty fresh account can restore without overwriting existing backup",
+      "ok": true
+    },
+    {
+      "name": "cached cloud serialization matches exact V70 canonical JSON",
+      "ok": true
+    },
+    {
+      "name": "cloud cache invalidates on preference changes",
+      "ok": true
+    },
+    {
+      "name": "cloud cache invalidates on progress changes and rejects other tab",
+      "ok": true
+    },
+    {
+      "name": "large valid learner keeps mastery, introduced vocabulary, favorites and portfolio",
+      "ok": true
+    },
+    {
+      "name": "all valid reference favorites survive normalization",
+      "ok": true
+    },
+    {
+      "name": "invalid earlier keys no longer crowd out valid mastery data",
+      "ok": true
+    }
+  ]
+}
