@@ -1,0 +1,65 @@
+{
+  "checks": {},
+  "errors": [],
+  "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/ww64/docs/index.html\nCall log:\n  - navigating to \"file:///mnt/data/ww64/docs/index.html\", waiting until \"domcontentloaded\"\n",
+  "passed": 0,
+  "total": 0,
+  "isolated": {
+    "passed": 17,
+    "total": 17
+  },
+  "isolatedCases": [
+    "PASS correct, errors, omissions and accepted variants separate",
+    "PASS general 18/20 plus 4/5 minima",
+    "PASS grammar and mode grouping",
+    "PASS diagnose never mutates result",
+    "PASS 18 correct, all skill minima",
+    "PASS 18 correct but insufficient skill",
+    "PASS legacy incomplete record no invented minimum",
+    "PASS no responses",
+    "PASS specific target 80/88, total 90 and 20/25 per area",
+    "PASS route 100 questions no invented 88 target",
+    "PASS C1 unit 55/60 and 10/12 five areas",
+    "PASS A1 unit and checkpoint thresholds",
+    "PASS timeout shown without changing score",
+    "PASS question evidence classified accurately",
+    "PASS metadata not invented for legacy",
+    "PASS score wrapper preserves sealed records and original verdict",
+    "PASS evidence size capped"
+  ],
+  "browserStatus": "blocked; no end-to-end checks completed",
+  "baseOnlyExpectedChanges": true,
+  "syntax": [
+    {
+      "script": 0,
+      "ok": true
+    },
+    {
+      "script": 1,
+      "ok": true
+    },
+    {
+      "script": 2,
+      "ok": true
+    }
+  ],
+  "compactMatchesSource": true,
+  "firebaseUnchanged": true,
+  "fullSourceBuildChainRetested": false,
+  "differentialFiles": [
+    ".gitignore",
+    "README.md",
+    "build.sh",
+    "docs/index.html",
+    "docs/sw.js",
+    "docs/manifest.webmanifest",
+    "GUIA_ACTUALIZACION_V64.md",
+    "src/build64.py",
+    "src/diagnostics64.js",
+    "src/diagnostics64.css",
+    "src/validation64.json",
+    "tests/diagnostics64.test.cjs",
+    "tests/validate64.py"
+  ],
+  "differentialReconstruction": true
+}

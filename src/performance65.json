@@ -1,0 +1,18 @@
+{
+  "environment": "v22.16.0",
+  "payloadBytes": 13705591,
+  "oldMs": [
+    1676.641093,
+    1312.3606849999996,
+    1686.8246719999997
+  ],
+  "newMs": [
+    92.72705399999995,
+    85.93594699999994,
+    83.54184900000018
+  ],
+  "oldMedianMs": 1676.641093,
+  "newMedianMs": 85.93594699999994,
+  "sameBytes": true,
+  "scope": "Base64 decoding only, not page load; native fromBase64 path not available in Node 22."
+}

@@ -1,0 +1,120 @@
+{
+  "scope": "Structural audit all A1–C2 entries and grammar questions; targeted examples and grammar cues, not exhaustive linguistic or CEFR validation.",
+  "levels": {
+    "A1": {
+      "words": 3422,
+      "missingBefore": 2221,
+      "authoredExamples": 42,
+      "missingAfter": 2179,
+      "grammarCards": 72,
+      "questions": 6956,
+      "differentAnswersBefore": 8,
+      "differentAnswersAfter": 3,
+      "clarifiedGrammar": 9
+    },
+    "A2": {
+      "words": 4083,
+      "missingBefore": 2890,
+      "authoredExamples": 41,
+      "missingAfter": 2849,
+      "grammarCards": 60,
+      "questions": 10757,
+      "differentAnswersBefore": 37,
+      "clarifiedGrammar": 27,
+      "differentAnswersAfter": 22
+    },
+    "B1": {
+      "words": 4126,
+      "missingBefore": 3332,
+      "authoredExamples": 45,
+      "missingAfter": 3255,
+      "reusedExamples": 32,
+      "grammarCards": 78,
+      "questions": 18345,
+      "differentAnswersBefore": 105,
+      "differentAnswersAfter": 76,
+      "clarifiedGrammar": 67
+    },
+    "B2": {
+      "words": 4183,
+      "missingBefore": 3674,
+      "authoredExamples": 45,
+      "missingAfter": 3607,
+      "senseCorrections": 1,
+      "reusedExamples": 22,
+      "grammarCards": 96,
+      "questions": 17268,
+      "differentAnswersBefore": 142,
+      "differentAnswersAfter": 102,
+      "targetedGrammarRepairs": 94,
+      "clarifiedGrammar": 17
+    },
+    "C1": {
+      "words": 4153,
+      "missingBefore": 3866,
+      "authoredExamples": 52,
+      "missingAfter": 3777,
+      "reusedExamples": 37,
+      "senseCorrections": 1,
+      "grammarCards": 103,
+      "questions": 18139,
+      "differentAnswersBefore": 330,
+      "differentAnswersAfter": 184,
+      "targetedGrammarRepairs": 617,
+      "clarifiedGrammar": 46
+    },
+    "C2": {
+      "words": 3993,
+      "missingBefore": 3683,
+      "authoredExamples": 53,
+      "senseCorrections": 2,
+      "missingAfter": 3590,
+      "reusedExamples": 40,
+      "grammarCards": 71,
+      "questions": 166,
+      "differentAnswersBefore": 0,
+      "differentAnswersAfter": 0
+    }
+  },
+  "senseDetails": [
+    {
+      "cid": "B2-03",
+      "word": "virus",
+      "before": "virus informático",
+      "after": "virus"
+    },
+    {
+      "cid": "C1-03",
+      "word": "virus",
+      "before": "virus informático",
+      "after": "virus"
+    },
+    {
+      "cid": "C2-01",
+      "word": "admission",
+      "before": "entrada",
+      "after": "ingreso hospitalario"
+    },
+    {
+      "cid": "C2-03",
+      "word": "virus",
+      "before": "virus informático",
+      "after": "virus"
+    }
+  ],
+  "context": {
+    "meaningQuestions": 224,
+    "notesWithNewPractice": 113,
+    "notes": 562,
+    "questions": 10632,
+    "noQuestions": 0
+  },
+  "literary": {
+    "beforePassages": 234,
+    "afterPassages": 246,
+    "beforeQuestions": 724,
+    "afterQuestions": 748,
+    "books": 35,
+    "newBooksUsed": 12
+  }
+}

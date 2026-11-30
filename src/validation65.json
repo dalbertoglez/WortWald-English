@@ -1,0 +1,58 @@
+{
+  "checks": {
+    "unrelated EN data identical": true,
+    "chapter IDs and word IDs stable": true,
+    "grammar cards and lengths stable": true,
+    "grammar options structurally valid": true,
+    "context old questions and all other fields preserved": true,
+    "all context notes have questions": true,
+    "literary old passages and books unchanged": true,
+    "unique new literary IDs": true,
+    "chapter index unique": true,
+    "original shuffle retained": true,
+    "original ww41Select retained": true,
+    "original en13Pass retained": true,
+    "original en21LevelExcellent retained": true,
+    "original en20Rule retained": true,
+    "original ww57Judge retained": true,
+    "original en16ReviewPoolAsync retained": true,
+    "original ww17CreateReview retained": true,
+    "compact decompresses exactly": true,
+    "Firebase config and rules byte identical": true
+  },
+  "diagnosticsIndependent": {
+    "passed": 17,
+    "total": 17
+  },
+  "adaptiveIndependent": {
+    "passed": 9,
+    "total": 9
+  },
+  "syntaxScripts": 3,
+  "browser": {
+    "checks": {},
+    "errors": [],
+    "exception": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8765/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:8765/index.html\", waiting until \"domcontentloaded\"\n",
+    "passed": 0,
+    "total": 0
+  },
+  "performance": {
+    "environment": "v22.16.0",
+    "payloadBytes": 13705591,
+    "oldMs": [
+      1676.641093,
+      1312.3606849999996,
+      1686.8246719999997
+    ],
+    "newMs": [
+      92.72705399999995,
+      85.93594699999994,
+      83.54184900000018
+    ],
+    "oldMedianMs": 1676.641093,
+    "newMedianMs": 85.93594699999994,
+    "sameBytes": true,
+    "scope": "Base64 decoding only, not page load; native fromBase64 path not available in Node 22."
+  },
+  "scope": "Structural and isolated tests, not browser integration or full pedagogical validation."
+}
