@@ -1,0 +1,20 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),raw=fs.readFileSync(path.join(root,'src/WortWald_English_70.html'),'utf8'),scope=fs.readFileSync(path.join(root,'src/literary70_scope.js'),'utf8');
+const before=raw.indexOf('const en46Books=EN.ww46.books'),end=raw.indexOf('const en46Legacy=',before);
+const a=raw.indexOf('const en46OldFresh=en10Fresh;'),b=raw.indexOf('// Display original definitions',a);
+const c=raw.indexOf('function ww57AdditionalIssue(q,c){'),d=raw.indexOf('\n',c);
+const testRows=[{id:'p',book:'b',cid:'B1-36',level:'B1',section:'test',text:'Book passage',questions:[{type:'style',prompt:'Q',answer:'a',choices:['a','b','c','d'],explain:'e'},{type:'style',prompt:'new Q',answer:'a',choices:['a','b','c','d'],explain:'e',ww70PracticeOnly:true}]},{id:'v70-x',book:'b',cid:'B1-36',level:'B1',section:'test',text:'Another passage',ww70PracticeOnly:true,questions:[{type:'style',prompt:'new',answer:'a',choices:['a','b','c','d'],explain:'e'}]},{id:'v65-gatsby-20',book:'b',cid:'C1-01',level:'C1',section:'test',text:'Legacy',questions:[{type:'style',prompt:'old',answer:'a',choices:['a','b','c','d'],explain:'e'}]}];
+const original={kind:'scene',uid:'normal',choices:['a','b','c','d'],prompt:'Normal chapter prompt'};
+const ctx={EN:{ww46:{passages:testRows,books:{b:{title:'Book',author:'Author',url:'https://example.org'}}}},chapterById:id=>({id,level:id.split('-')[0]}),enQ:(c,q)=>({...q,cid:c.id}),en46Legacy:q=>q,en10Random:(seed,fn)=>fn(),shuffle:x=>x.slice(),en34Own:()=>true,ww57AssessSkill:()=> 'reading',ww57Open:()=>false};
+ctx.en11Catalogue=c=>ctx.rows.filter(q=>q.cid===c.id);ctx.en10Fresh=(c,i,seed)=>{if(seed===0)throw Error('test error');if(i===7)return [ctx.en11Catalogue(c)];return [[{...original}]];};vm.createContext(ctx);
+vm.runInContext(raw.slice(before,end)+'\nthis.rows=en46QuestionRows;\n'+raw.slice(a,b)+'\n'+scope+'\n'+raw.slice(c,d)+'\nthis.issue=ww57AdditionalIssue;',ctx);
+const ch=ctx.chapterById('B1-36'),legacy=ctx.chapterById('C1-01'),checks={};function check(name,fn){fn();checks[name]=true;console.log('PASS',name);}
+check('new passage and question marked',()=>{assert.equal(ctx.rows.filter(q=>q.ww70PracticeOnly).length,3)});
+check('explicit review catalogue retains all questions',()=>{assert.equal(ctx.en11Catalogue(ch).length,3);assert.equal(ctx.en11Catalogue(legacy).length,1)});
+check('direct communication injection uses only thematic legacy rows',()=>{let q=ctx.en10Fresh(ch,3,1)[0][0];assert.equal(q.ww46Passage,'p');assert.equal(q.prompt,'Q');assert.equal(q.ww70PracticeOnly,false)});
+check('unrelated legacy reading not injected in communication',()=>{assert.equal(ctx.en10Fresh(legacy,3,1)[0][0].uid,'normal')});
+check('catalogue used by consolidation does not pull optional rows',()=>{assert.equal(ctx.en10Fresh(ch,7,1)[0].length,1);assert.equal(ctx.en10Fresh(legacy,7,1)[0].length,0)});
+check('scope restored after error',()=>{assert.throws(()=>ctx.en10Fresh(ch,3,0));assert.equal(ctx.en11Catalogue(ch).length,3)});
+check('exam eligibility rejects only marked rows',()=>{assert.equal(ctx.issue(ctx.rows[0],ch),'');for(const q of ctx.rows.slice(1))assert.equal(ctx.issue(q,ch),'optional-literary-practice')});
+check('literary UIDs preserve old index',()=>{assert.equal(ctx.rows[0].uid,'en46:lit:p:0');assert.equal(ctx.rows[1].uid,'en46:lit:p:1')});
+fs.writeFileSync(path.join(root,'src/validation70_scope.json'),JSON.stringify({passed:Object.keys(checks).length,total:Object.keys(checks).length,checks},null,2));
