@@ -1,0 +1,210 @@
+{
+  "scope": "Explicit authored target lemmas, exact complete gloss transfer and existing exact same-sense pairs. Coverage is field presence, not independent linguistic certification.",
+  "levels": {
+    "A1": {
+      "total": 3422,
+      "baseBefore": 2790,
+      "visibleBefore": 2800,
+      "baseAfter": 3422,
+      "visibleAfter": 3422,
+      "authored": 632,
+      "newVisible": 622,
+      "missingBefore": 632,
+      "missingAfter": 0,
+      "missingVisibleBefore": 622,
+      "missingVisibleAfter": 0
+    },
+    "A2": {
+      "total": 4083,
+      "baseBefore": 2211,
+      "visibleBefore": 2211,
+      "baseAfter": 2643,
+      "visibleAfter": 2643,
+      "authored": 432,
+      "newVisible": 432,
+      "missingBefore": 1872,
+      "missingAfter": 1440,
+      "missingVisibleBefore": 1872,
+      "missingVisibleAfter": 1440
+    },
+    "B1": {
+      "total": 4126,
+      "baseBefore": 1799,
+      "visibleBefore": 1801,
+      "baseAfter": 2246,
+      "visibleAfter": 2247,
+      "authored": 447,
+      "newVisible": 446,
+      "missingBefore": 2327,
+      "missingAfter": 1880,
+      "missingVisibleBefore": 2325,
+      "missingVisibleAfter": 1879
+    },
+    "B2": {
+      "total": 4183,
+      "baseBefore": 1722,
+      "visibleBefore": 1739,
+      "baseAfter": 2486,
+      "visibleAfter": 2500,
+      "authored": 764,
+      "newVisible": 761,
+      "missingBefore": 2461,
+      "missingAfter": 1697,
+      "missingVisibleBefore": 2444,
+      "missingVisibleAfter": 1683
+    },
+    "C1": {
+      "total": 4153,
+      "baseBefore": 1527,
+      "visibleBefore": 1554,
+      "baseAfter": 2263,
+      "visibleAfter": 2287,
+      "authored": 736,
+      "newVisible": 733,
+      "missingBefore": 2626,
+      "missingAfter": 1890,
+      "missingVisibleBefore": 2599,
+      "missingVisibleAfter": 1866
+    },
+    "C2": {
+      "total": 3993,
+      "baseBefore": 1623,
+      "visibleBefore": 1647,
+      "baseAfter": 2351,
+      "visibleAfter": 2372,
+      "authored": 728,
+      "newVisible": 725,
+      "missingBefore": 2370,
+      "missingAfter": 1642,
+      "missingVisibleBefore": 2346,
+      "missingVisibleAfter": 1621
+    }
+  },
+  "dictionary": {
+    "total": 18271,
+    "baseBefore": 7631,
+    "visibleBefore": 7702,
+    "baseAfter": 9786,
+    "visibleAfter": 9846,
+    "authored": 2155,
+    "newVisible": 2144,
+    "missingBefore": 10640,
+    "missingAfter": 8485,
+    "missingVisibleBefore": 10569,
+    "missingVisibleAfter": 8425
+  },
+  "authoredPairsPrepared": 842,
+  "authoredPairsUsed": 840,
+  "distinctTargetSenses": 2175,
+  "remainingDistinctTermGloss": 8267,
+  "unassignedTargets": [
+    [
+      "examples67_a1.tsv",
+      57,
+      "sick",
+      "target not found in English"
+    ],
+    [
+      "examples67_a1.tsv",
+      97,
+      "sailor",
+      "target not found in English"
+    ],
+    [
+      "examples67_a1.tsv",
+      142,
+      "ugly",
+      "target not found in English"
+    ],
+    [
+      "examples67_a1.tsv",
+      152,
+      "triangle",
+      "target not found in English"
+    ],
+    [
+      "examples67_a1.tsv",
+      157,
+      "extraordinary",
+      "target not found in English"
+    ],
+    [
+      "examples67_a1.tsv",
+      159,
+      "stupid",
+      "target not found in English"
+    ],
+    [
+      "examples67_a1.tsv",
+      227,
+      "travel sickness",
+      "target not found in English"
+    ],
+    [
+      "examples67_a1.tsv",
+      233,
+      "emergency number",
+      "target not found in English"
+    ],
+    [
+      "examples67_a2.tsv",
+      139,
+      "sender",
+      "target not found in English"
+    ],
+    [
+      "examples67_a2.tsv",
+      139,
+      "recipient",
+      "target not found in English"
+    ],
+    [
+      "examples67_b1.tsv",
+      73,
+      "cheer up",
+      "target not found in English"
+    ],
+    [
+      "examples67_b1.tsv",
+      111,
+      "university degree",
+      "target not found in English"
+    ],
+    [
+      "examples67_advanced.tsv",
+      1,
+      "protagonist",
+      "target not found in English"
+    ],
+    [
+      "examples67_advanced.tsv",
+      1,
+      "moving",
+      "non-repeated advanced sense not independently matched"
+    ],
+    [
+      "examples67_advanced.tsv",
+      15,
+      "expected goals",
+      "ambiguous sense"
+    ],
+    [
+      "examples67_advanced.tsv",
+      107,
+      "polymer",
+      "target not found in English"
+    ],
+    [
+      "examples67_advanced.tsv",
+      262,
+      "aircraft",
+      "target not found in English"
+    ],
+    [
+      "examples67_advanced.tsv",
+      263,
+      "vessel",
+      "target not found in English"
+    ]
+  ]
+}

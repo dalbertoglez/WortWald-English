@@ -1,0 +1,232 @@
+id	level	term	gloss	pos
+w6387	A1	cod	bacalao	noun
+w6610	A1	leisure centre	centro deportivo	noun
+w6510	A1	plain	liso	adjective
+w6451	A1	basement	sótano	noun
+w6455	A1	porch	porche	noun
+w6459	A1	window frame	marco de ventana	noun
+w6477	A1	bin	papelera	noun
+w6684	A1	biology	biología	noun
+w6685	A1	chemistry	química	noun
+w6686	A1	physics	física	noun
+w6688	A1	physical education	educación física	noun
+w6660	A1	canned	en conserva	adjective
+w6992	A2	overdraft	descubierto	noun
+w7007	A2	VAT	IVA	abbreviation
+w6953	A2	housekeeping	servicio de limpieza	noun
+w6976	A2	room rate	tarifa de habitación	noun
+w6977	A2	booking confirmation	confirmación de reserva	noun
+w6870	A2	band-aid	tirita	noun
+w7415	C1	alacrity	presteza	noun
+w7538	C1	clement	clemente	adjective
+w4913	C1	learnt	aprendido (variante británica)	verb form
+w4917	C1	spelt	deletreado	verb form
+w7829	C1	harrow	atormentar	verb
+w8194	C2	revere	venerar	verb
+w8263	C2	stoic	estoico	adjective
+w9562	B1	such	tal; semejante	determiner
+w9905	A1	Oliver	nombre propio	proper noun
+w9906	A1	Ruby	nombre propio	proper noun
+w9907	A1	Dexter	nombre propio	proper noun
+w9908	A1	Eleanor	nombre propio	proper noun
+w9909	A1	Arthur	nombre propio	proper noun
+w9910	A1	Emma	nombre propio	proper noun
+w9911	A1	Oli	nombre propio	proper noun
+w9912	A1	Nina	nombre propio	proper noun
+w9913	A1	York	nombre de ciudad	proper noun
+w9914	A1	London	nombre de ciudad	proper noun
+w9915	A2	Edinburgh	nombre de ciudad	proper noun
+w9918	A1	he's	él es / está; él ha	contraction
+w9919	A1	she's	ella es / está; ella ha	contraction
+w9921	A1	we're	somos / estamos	contraction
+w9926	A1	who's	quién es	contraction
+w9928	A1	doesn't	no (does not)	contraction
+w9929	A1	didn't	no (did not)	contraction
+w9930	A1	can't	no poder (cannot)	contraction
+w9931	A1	couldn't	no podía / no pudo	contraction
+w9932	A1	won't	no (futuro)	contraction
+w9933	A1	wouldn't	no (condicional)	contraction
+w9934	A1	isn't	no es / no está	contraction
+w9936	A1	wasn't	no era / estaba	contraction
+w9937	A1	weren't	no eran / estaban	contraction
+w9938	A1	haven't	no he / hemos / han	contraction
+w9939	A1	hasn't	no ha	contraction
+w9940	A1	hadn't	no había	contraction
+w9941	A1	i've	he (I have)	contraction
+w9942	A1	you've	has (you have)	contraction
+w9944	A1	they've	han	contraction
+w9945	A1	i'll	yo + futuro	contraction
+w9946	A1	you'll	tú + futuro	contraction
+w9947	A1	he'll	él + futuro	contraction
+w9948	A1	she'll	ella + futuro	contraction
+w9949	A1	we'll	nosotros + futuro	contraction
+w9950	A1	they'll	ellos + futuro	contraction
+w9951	A1	i'd	yo habría / yo había	contraction
+w9952	A1	you'd	tú habrías / habías	contraction
+w9953	A1	he'd	él habría / había	contraction
+w9954	A1	she'd	ella habría / había	contraction
+w9955	A1	we'd	nosotros habríamos / habíamos	contraction
+w9956	A1	they'd	ellos habrían / habían	contraction
+w9957	A1	let's	vamos a / hagamos	contraction
+w9958	A2	becomes	se convierte en; llega a ser	verb form
+w9985	B2	assigning	asignando	verb form
+w10007	C1	equating	equiparando	verb form
+w10023	A2	mentions	menciona	verb form
+w10047	B2	communicating	comunicando	verb form
+w10086	B2	seeks	busca	verb form
+w10088	C1	communicates	comunica	verb form
+w10089	C1	rewrites	reescribe	verb form
+w10104	C1	attributing	atribuyendo	verb form
+w10112	C1	reconstructing	reconstruyendo	verb form
+w10123	A2	advises	aconseja	verb form
+w10131	A2	adjusts	ajusta	verb form
+w10135	A2	interrupting	interrumpiendo	verb form
+w10147	B1	judging	juzgando	verb form
+w10154	B1	accepting	aceptando	verb form
+w10173	B2	expresses	expresa	verb form
+w10187	B2	predicts	predice	verb form
+w10193	B2	predicting	prediciendo	verb form
+w10196	B2	american	estadounidense; americano	adjective
+w10209	B2	earth's	de la Tierra	possessive form
+w10223	C1	proves	demuestra	verb form
+w10228	C1	implies	implica	verb form
+w10237	C1	interacted	interactuó	verb form
+w10240	C1	raises	eleva; plantea	verb form
+w10241	C1	predicted	predicho	verb form
+w10252	C1	settles	resuelve; se asienta	verb form
+w10275	A2	anyone's	de cualquiera	possessive form
+w10281	A2	removes	retira	verb form
+w10307	B1	translating	traduciendo	verb form
+w10309	B1	rushing	apresurándose	verb form
+w10317	B1	magnifies	amplifica; aumenta	verb form
+w10320	B2	misunderstood	malinterpretado	verb form
+w10331	B2	exaggerating	exagerando	verb form
+w10347	B2	arose	surgió	verb form
+w10365	B2	integrates	integra	verb form
+w10366	B2	transmits	transmite	verb form
+w10372	B2	consists	consiste	verb form
+w10392	B2	rises	sube; aumentos	verb form
+w10398	B2	implying	dando a entender	verb form
+w10399	B2	cautions	advierte; precauciones	verb form
+w10426	B2	ignoring	ignorando	verb form
+w10427	B2	corresponds	corresponde	verb form
+w10437	C1	mistaken	equivocado	verb form
+w10448	C1	becoming	convirtiéndose	verb form
+w10465	C1	interacts	interactúa	verb form
+w10467	C1	spreading	extendiendo; propagándose	verb form
+w10469	C1	detecting	detectando	verb form
+w10496	C1	clara	Clara (nombre propio)	proper noun
+w10509	C1	accelerates	acelera	verb form
+w10518	C2	resembles	se parece a	verb form
+w10521	C2	risen	subido; aumentado	verb form
+w10529	C2	praises	elogia	verb form
+w10571	C2	settled	resuelto; asentado	verb form
+w10573	C2	jane	Jane (nombre propio)	proper noun
+w10574	C2	austen	Austen (apellido)	proper noun
+w10587	A2	scottish	escocés	adjective
+w10598	A2	fills	llena	verb form
+w10599	A2	mentioning	mencionando	verb form
+w10600	A2	dislikes	no le gusta; aversiones	verb form
+w10601	A2	guessing	adivinando	verb form
+w10603	A2	catching	atrapando; cogiendo	verb form
+w10610	A2	diving	buceo; zambullida	verb form
+w10611	A2	congratulates	felicita	verb form
+w10614	A2	refuses	se niega	verb form
+w10620	B1	throwing	lanzando	verb form
+w10630	B1	wondered	se preguntó	verb form
+w10658	B1	insisting	insistiendo	verb form
+w10665	B1	announces	anuncia	verb form
+w10666	B1	caught	atrapado; cogió	verb form
+w10676	B1	solved	resuelto	verb form
+w10678	B1	enables	permite; posibilita	verb form
+w10682	B1	recommends	recomienda	verb form
+w10693	B1	catches	atrapa; coge	verb form
+w10701	B2	analysing	analizando	verb form
+w10716	B2	boardwalk	paseo de madera	noun
+w10731	B2	removing	retirando	verb form
+w10741	B2	throws	lanza; lanzamientos	verb form
+w10746	B2	defending	defendiendo	verb form
+w10756	B2	britain	Gran Bretaña	proper noun
+w10772	B2	prejudging	prejuzgando	verb form
+w10777	B2	scattered	disperso	verb form
+w10782	B2	combining	combinando	verb form
+w10809	B2	concentrating	concentrándose; concentrando	verb form
+w10821	B2	rearranges	reorganiza	verb form
+w10837	B2	solves	resuelve	verb form
+w10840	B2	incurred	contraído; incurrido	verb form
+w10861	B2	accompanies	acompaña	verb form
+w10873	B2	stirring	removiendo; conmovedor	verb form
+w10884	B2	generating	generando	verb form
+w10902	C1	contradicts	contradice	verb form
+w10907	C1	inheriting	heredando	verb form
+w10910	C1	discarding	descartando	verb form
+w10925	C1	beats	latidos; vence	verb form
+w10926	C1	hiding	ocultando	verb form
+w10935	C1	acquires	adquiere	verb form
+w10958	C1	praising	elogiando	verb form
+w10960	C1	anticipates	anticipa	verb form
+w10961	C1	defends	defiende	verb form
+w10965	C1	approaching	acercándose	verb form
+w10968	C1	reorganises	reorganiza	verb form
+w10972	C1	adding	añadiendo	verb form
+w11017	C1	speculating	especulando	verb form
+w11020	C1	attracts	atrae	verb form
+w11042	C1	approached	se acercó; abordado	verb form
+w11062	C1	destroying	destruyendo	verb form
+w11072	C1	recommending	recomendando	verb form
+w11074	C1	business's	de la empresa	possessive form
+w11075	C1	driven	impulsado; conducido	verb form
+w11078	C1	governing	que rige; gobernando	verb form
+w11082	C1	concealing	ocultando	verb form
+w11096	C1	encountering	encontrándose con	verb form
+w11135	C1	translates	traduce	verb form
+w11136	C1	technology's	de la tecnología	possessive form
+w11183	C2	lacking	carente de	verb form
+w11191	C2	restoring	restaurando	verb form
+w11195	C2	counting	contando	verb form
+w11196	C2	declares	declara	verb form
+w11200	C2	attracted	atraído; atrajo	verb form
+w11218	C2	converting	convirtiendo	verb form
+w11220	C2	assigns	asigna	verb form
+w11243	C2	condemns	condena	verb form
+w11248	C2	concealed	oculto	verb form
+w11284	C2	declaring	declarando	verb form
+w11288	C2	borne	soportado; transportado	verb form
+w11297	C2	anthropomorphises	antropomorfiza	verb form
+w11311	C2	interacting	interactuando	verb form
+w11339	C2	reproduces	reproduce	verb form
+w11355	C2	retaining	reteniendo; conservando	verb form
+w11374	C2	accommodates	da cabida a; acomoda	verb form
+w11384	C2	supposed	supuesto	verb form
+w11391	C2	shakespeare's	de Shakespeare	possessive form
+w11392	C2	unfolds	se desarrolla; despliega	verb form
+w11414	C2	denying	negando	verb form
+w11416	C2	incurring	incurriendo en	verb form
+w11418	C2	deteriorating	deteriorándose	verb form
+w11421	C2	harms	daños; perjudica	verb form
+w11425	C2	pursuing	persiguiendo; buscando	verb form
+w11437	C2	rolling	rodando; continuo	verb form
+w11440	C2	symbolises	simboliza	verb form
+w11919	B2	hiking	senderismo	verb form
+w11934	B2	A&E	urgencias hospitalarias	abbreviation
+w11999	B2	hoover	aspiradora (hoover informal)	noun
+w12027	B2	tic-tac-toe	tres en raya	noun
+w12038	B2	travelling	viajando (ortografía)	verb form
+w12039	B2	traveling	viajando (ortografía)	verb form
+w12060	B2	broke	sin dinero (coloquial)	verb form
+w12062	B2	pleased	muy contento (coloquial)	verb form
+w12110	B2	boston	Boston (ciudad)	proper noun
+w12112	B2	canada's	de Canadá	possessive form
+w12114	B2	canadians	canadienses	noun
+w12119	B2	dried	seco; desecado	verb form
+w12130	B2	imagines	imagina	verb form
+w12131	B2	imitating	imitando	verb form
+w12134	B2	kia	parte de kia ora, saludo maorí	proper noun
+w12137	B2	melbourne	Melbourne (ciudad)	proper noun
+w12139	B2	navigating	orientándose; navegando	verb form
+w12145	B1	reassures	tranquiliza	verb form
+w12148	A2	sec	segundo (abreviatura coloquial)	abbreviation
+w12153	B2	spends	gasta; pasa tiempo	verb form
+w12157	B2	toronto	Toronto (ciudad)	proper noun
+w12160	B2	wellington	Wellington (ciudad)	proper noun
+w12161	B2	zealand	Zelanda (en New Zealand, Nueva Zelanda)	proper noun

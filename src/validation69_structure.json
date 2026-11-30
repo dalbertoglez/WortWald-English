@@ -1,0 +1,17 @@
+{
+  "passed": 11,
+  "total": 11,
+  "checks": {
+    "raw equals packaged payload": true,
+    "engine unchanged except version title": true,
+    "all other educational data identical": true,
+    "chapter identifiers order and metadata identical": true,
+    "word order identity and existing bilingual pairs preserved": true,
+    "dictionary identity and old bilingual pairs preserved": true,
+    "All levels A1-C2 complete": true,
+    "all CSS blocks identical": true,
+    "JS syntax compact": true,
+    "JS syntax raw": true,
+    "JS syntax worker": true
+  }
+}

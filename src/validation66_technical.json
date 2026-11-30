@@ -1,0 +1,67 @@
+{
+  "scope": "Actual functions extracted from V66 raw HTML; mocked storage, sessions, network, cache. No live Firebase.",
+  "passed": 15,
+  "total": 15,
+  "tests": [
+    {
+      "name": "save during in-flight sync schedules follow-up",
+      "ok": true
+    },
+    {
+      "name": "forced save waits for most recent progress",
+      "ok": true
+    },
+    {
+      "name": "offline failure clears task and permits retry",
+      "ok": true
+    },
+    {
+      "name": "replaced session does not reschedule",
+      "ok": true
+    },
+    {
+      "name": "same revision still detects local change",
+      "ok": true
+    },
+    {
+      "name": "remote restore rollback includes metadata and fresh flag",
+      "ok": true
+    },
+    {
+      "name": "incomplete rollback blocks saving",
+      "ok": true
+    },
+    {
+      "name": "remote restore succeeds",
+      "ok": true
+    },
+    {
+      "name": "cloud compression round trip with accents",
+      "ok": true
+    },
+    {
+      "name": "online works if CacheStorage open fails",
+      "ok": true
+    },
+    {
+      "name": "online works if cache write fails",
+      "ok": true
+    },
+    {
+      "name": "offline and unsuccessful network use cached HTML",
+      "ok": true
+    },
+    {
+      "name": "redirect and non-HTML not cached",
+      "ok": true
+    },
+    {
+      "name": "private or external requests bypass worker",
+      "ok": true
+    },
+    {
+      "name": "activation preserves other caches despite delete failure",
+      "ok": true
+    }
+  ]
+}

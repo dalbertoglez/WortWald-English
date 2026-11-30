@@ -1,0 +1,16 @@
+{
+  "passed": 10,
+  "total": 10,
+  "checks": {
+    "raw equals packaged payload": true,
+    "only explicit technical patches outside data": true,
+    "all other educational data identical": true,
+    "chapter identifiers order and metadata identical": true,
+    "word order identity and existing bilingual pairs preserved": true,
+    "dictionary identity and old bilingual pairs preserved": true,
+    "all CSS blocks identical": true,
+    "JS syntax compact": true,
+    "JS syntax raw": true,
+    "JS syntax worker": true
+  }
+}

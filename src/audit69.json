@@ -1,0 +1,1246 @@
+{
+  "scope": "Chapter-targeted bilingual examples, transfer by exact headword, full gloss and POS, no higher source level. Coverage is field presence, not independent linguistic certification.",
+  "levels": {
+    "A1": {
+      "total": 3422,
+      "baseBefore": 3422,
+      "visibleBefore": 3422,
+      "baseAfter": 3422,
+      "visibleAfter": 3422,
+      "missingBefore": 0,
+      "missingAfter": 0,
+      "missingVisibleBefore": 0,
+      "missingVisibleAfter": 0
+    },
+    "A2": {
+      "total": 4083,
+      "baseBefore": 4083,
+      "visibleBefore": 4083,
+      "baseAfter": 4083,
+      "visibleAfter": 4083,
+      "missingBefore": 0,
+      "missingAfter": 0,
+      "missingVisibleBefore": 0,
+      "missingVisibleAfter": 0
+    },
+    "B1": {
+      "total": 4126,
+      "baseBefore": 2955,
+      "visibleBefore": 2956,
+      "baseAfter": 4126,
+      "visibleAfter": 4126,
+      "authored": 1171,
+      "newVisible": 1170,
+      "missingBefore": 1171,
+      "missingAfter": 0,
+      "missingVisibleBefore": 1170,
+      "missingVisibleAfter": 0
+    },
+    "B2": {
+      "total": 4183,
+      "baseBefore": 2753,
+      "visibleBefore": 2767,
+      "baseAfter": 4183,
+      "visibleAfter": 4183,
+      "authored": 1430,
+      "newVisible": 1416,
+      "missingBefore": 1430,
+      "missingAfter": 0,
+      "missingVisibleBefore": 1416,
+      "missingVisibleAfter": 0
+    },
+    "C1": {
+      "total": 4153,
+      "baseBefore": 2416,
+      "visibleBefore": 2440,
+      "baseAfter": 4153,
+      "visibleAfter": 4153,
+      "authored": 1737,
+      "newVisible": 1713,
+      "missingBefore": 1737,
+      "missingAfter": 0,
+      "missingVisibleBefore": 1713,
+      "missingVisibleAfter": 0
+    },
+    "C2": {
+      "total": 3993,
+      "baseBefore": 2479,
+      "visibleBefore": 2500,
+      "baseAfter": 3993,
+      "visibleAfter": 3993,
+      "authored": 1514,
+      "newVisible": 1493,
+      "missingBefore": 1514,
+      "missingAfter": 0,
+      "missingVisibleBefore": 1493,
+      "missingVisibleAfter": 0
+    }
+  },
+  "dictionary": {
+    "total": 18271,
+    "baseBefore": 12286,
+    "visibleBefore": 12346,
+    "baseAfter": 18040,
+    "visibleAfter": 18040,
+    "authored": 5754,
+    "newVisible": 5694,
+    "missingBefore": 5985,
+    "missingAfter": 231,
+    "missingVisibleBefore": 5925,
+    "missingVisibleAfter": 231
+  },
+  "authoredPairsPrepared": 1098,
+  "authoredPairsUsed": 1098,
+  "distinctTargetSenses": 5757,
+  "remainingDistinctTermGloss": 0,
+  "unassignedTargets": [
+    [
+      "examples69_b1.tsv",
+      55,
+      "B1-17",
+      "chief executive",
+      "target not found in English"
+    ],
+    [
+      "examples69_b1.tsv",
+      60,
+      "B1-18",
+      "non-profit",
+      "target not found in English"
+    ],
+    [
+      "examples69_b1.tsv",
+      122,
+      "B1-23",
+      "have a bone to pick",
+      "target not found in English"
+    ],
+    [
+      "examples69_b1.tsv",
+      140,
+      "B1-26",
+      "steal someone's thunder",
+      "target not found in English"
+    ],
+    [
+      "examples69_b1.tsv",
+      205,
+      "B1-31",
+      "throw someone a lifeline",
+      "target not found in English"
+    ],
+    [
+      "examples69_b1.tsv",
+      231,
+      "B1-34",
+      "two-factor authentication",
+      "target not found in English"
+    ],
+    [
+      "examples69_b1.tsv",
+      258,
+      "B1-39",
+      "provider",
+      "target not found in English"
+    ],
+    [
+      "examples69_b1.tsv",
+      274,
+      "B1-40",
+      "influencer",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      22,
+      "B2-09",
+      "courtyard",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      66,
+      "B2-19",
+      "forum",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      113,
+      "B2-31",
+      "a hot take",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      115,
+      "B2-32",
+      "trolley",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      118,
+      "B2-33",
+      "observatory",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      119,
+      "B2-33",
+      "a heads-up",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      144,
+      "B2-38",
+      "claim causality",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      155,
+      "B2-39",
+      "moderator",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      160,
+      "B2-40",
+      "establish a precedent",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      172,
+      "B2-41",
+      "be out of one's depth",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      184,
+      "B2-42",
+      "fulfill a requirement",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      189,
+      "B2-42",
+      "put through",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      254,
+      "B2-51",
+      "take literally",
+      "target not found in English"
+    ],
+    [
+      "examples69_b2.tsv",
+      266,
+      "B2-53",
+      "awareness campaign",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      71,
+      "C1-19",
+      "weigh against",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      109,
+      "C1-30",
+      "target text",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      142,
+      "C1-37",
+      "data subject",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      165,
+      "C1-40",
+      "ranking",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      176,
+      "C1-42",
+      "insidious",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      241,
+      "C1-50",
+      "focaliser",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      248,
+      "C1-51",
+      "dawdle",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      254,
+      "C1-51",
+      "poetic speaker",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      254,
+      "C1-51",
+      "lyric persona",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      261,
+      "C1-52",
+      "transparent",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      288,
+      "C1-56",
+      "lithe",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      321,
+      "C1-65",
+      "to chuck a sickie",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      321,
+      "C1-65",
+      "to make a hames of",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      334,
+      "C1-68",
+      "entreat",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      334,
+      "C1-68",
+      "demise",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      336,
+      "C1-68",
+      "facility",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      336,
+      "C1-68",
+      "indictment",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      336,
+      "C1-68",
+      "bear out",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      336,
+      "C1-68",
+      "call into question",
+      "target not found in English"
+    ],
+    [
+      "examples69_c1.tsv",
+      336,
+      "C1-68",
+      "single out",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      67,
+      "C2-23",
+      "rhythmic imitation",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      88,
+      "C2-31",
+      "to take the wind out of someone's sails",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      92,
+      "C2-33",
+      "short-period",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      92,
+      "C2-33",
+      "tranquil",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      104,
+      "C2-36",
+      "oust",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      104,
+      "C2-36",
+      "waive",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      104,
+      "C2-36",
+      "flesh out",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      104,
+      "C2-36",
+      "stand down",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      104,
+      "C2-36",
+      "wanton",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      104,
+      "C2-36",
+      "stationary",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      112,
+      "C2-38",
+      "to set the cat among the pigeons",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      112,
+      "C2-38",
+      "to muddy the waters",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      112,
+      "C2-38",
+      "small clause",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      127,
+      "C2-42",
+      "persecute",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      127,
+      "C2-42",
+      "restive",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      127,
+      "C2-42",
+      "solicitous",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      127,
+      "C2-42",
+      "tepid",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      127,
+      "C2-42",
+      "vanquish",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      133,
+      "C2-42",
+      "loaded premise",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      133,
+      "C2-42",
+      "red herring",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      133,
+      "C2-42",
+      "appeal to ignorance",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      133,
+      "C2-42",
+      "selective evidence",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      133,
+      "C2-42",
+      "manufactured consensus",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      133,
+      "C2-42",
+      "argumentative integrity",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      133,
+      "C2-42",
+      "residue",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      133,
+      "C2-42",
+      "quaint",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      137,
+      "C2-43",
+      "obstruct",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      137,
+      "C2-43",
+      "polarise",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      137,
+      "C2-43",
+      "ravage",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      137,
+      "C2-43",
+      "ruthless",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      137,
+      "C2-43",
+      "politics",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      140,
+      "C2-43",
+      "vicarious",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      156,
+      "C2-46",
+      "past participle",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      156,
+      "C2-46",
+      "cross-variety comprehension",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      156,
+      "C2-46",
+      "variant spelling",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      156,
+      "C2-46",
+      "subvert",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      156,
+      "C2-46",
+      "intercultural misunderstanding",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      156,
+      "C2-46",
+      "remonstrate",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      158,
+      "C2-46",
+      "stealth",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      160,
+      "C2-46",
+      "locutionary act",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      160,
+      "C2-46",
+      "expressive",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      160,
+      "C2-46",
+      "pragmatic transfer",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      160,
+      "C2-46",
+      "interactional competence",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      160,
+      "C2-46",
+      "spate",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      168,
+      "C2-47",
+      "peril",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      168,
+      "C2-47",
+      "resent",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      168,
+      "C2-47",
+      "tenacious",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      173,
+      "C2-48",
+      "metrical variation",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      173,
+      "C2-48",
+      "metrical substitution",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      173,
+      "C2-48",
+      "spondee",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      173,
+      "C2-48",
+      "pyrrhic",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      173,
+      "C2-48",
+      "stress pattern",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      173,
+      "C2-48",
+      "prosodic pattern",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      173,
+      "C2-48",
+      "poetic licence",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      175,
+      "C2-48",
+      "obliterate",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      175,
+      "C2-48",
+      "quiescent",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      175,
+      "C2-48",
+      "reverie",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      178,
+      "C2-48",
+      "overhaul",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      178,
+      "C2-48",
+      "pretentious",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      178,
+      "C2-48",
+      "semblance",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      178,
+      "C2-48",
+      "ulterior",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      178,
+      "C2-48",
+      "verbal construction",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      178,
+      "C2-48",
+      "torpid",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      193,
+      "C2-50",
+      "revoke",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      195,
+      "C2-50",
+      "hesitation marker",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      195,
+      "C2-50",
+      "disfluency",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      195,
+      "C2-50",
+      "self-repair",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      195,
+      "C2-50",
+      "false start",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      195,
+      "C2-50",
+      "filled pause",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      195,
+      "C2-50",
+      "turn-taking cue",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      195,
+      "C2-50",
+      "spoken inference",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      199,
+      "C2-50",
+      "perfunctory",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      199,
+      "C2-50",
+      "tenable",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      209,
+      "C2-51",
+      "ostensible",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      209,
+      "C2-51",
+      "subjugate",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      209,
+      "C2-51",
+      "rescind",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "paltry",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "proponent",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "replenish",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "taper",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "unscrupulous",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "qualm",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "retaliate",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "soporific",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "tether",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "venal",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      213,
+      "C2-52",
+      "stagnant",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      218,
+      "C2-53",
+      "bring to fruition",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      226,
+      "C2-53",
+      "scorn",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      226,
+      "C2-53",
+      "pugnacious",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      226,
+      "C2-53",
+      "usurp",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      230,
+      "C2-54",
+      "unruly",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      235,
+      "C2-56",
+      "syntactic elaboration",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      235,
+      "C2-56",
+      "voracious",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      235,
+      "C2-56",
+      "editorial comment",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      235,
+      "C2-56",
+      "dialogic learning",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      235,
+      "C2-56",
+      "audience adaptation",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      235,
+      "C2-56",
+      "long-form writing",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      238,
+      "C2-57",
+      "occupied",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      238,
+      "C2-57",
+      "propitious",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      247,
+      "C2-60",
+      "pliable",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      247,
+      "C2-60",
+      "quantifier scope",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      247,
+      "C2-60",
+      "provocative opening",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      247,
+      "C2-60",
+      "discussion prompt",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      247,
+      "C2-60",
+      "speech draft",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      247,
+      "C2-60",
+      "renounce",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      255,
+      "C2-63",
+      "tedious",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      255,
+      "C2-63",
+      "public commentary",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      255,
+      "C2-63",
+      "participant contribution",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      255,
+      "C2-63",
+      "craft a message",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      258,
+      "C2-64",
+      "staunch",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      258,
+      "C2-64",
+      "unfathomable",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      261,
+      "C2-65",
+      "purveyor",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      261,
+      "C2-65",
+      "respite",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      261,
+      "C2-65",
+      "vagary",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      261,
+      "C2-65",
+      "poignant",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      261,
+      "C2-65",
+      "wry",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      266,
+      "C2-67",
+      "professional mediation",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      266,
+      "C2-67",
+      "mutually acceptable solution",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      266,
+      "C2-67",
+      "settlement proposal",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      266,
+      "C2-67",
+      "interest reconciliation",
+      "target not found in English"
+    ],
+    [
+      "examples69_c2.tsv",
+      266,
+      "C2-67",
+      "stupor",
+      "target not found in English"
+    ]
+  ]
+}

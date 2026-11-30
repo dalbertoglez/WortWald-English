@@ -1,0 +1,156 @@
+{
+  "scope": "Chapter-targeted bilingual examples, transfer by exact headword, full gloss and POS, no higher source level. Coverage is field presence, not independent linguistic certification.",
+  "levels": {
+    "A1": {
+      "total": 3422,
+      "baseBefore": 3422,
+      "visibleBefore": 3422,
+      "baseAfter": 3422,
+      "visibleAfter": 3422,
+      "missingBefore": 0,
+      "missingAfter": 0,
+      "missingVisibleBefore": 0,
+      "missingVisibleAfter": 0
+    },
+    "A2": {
+      "total": 4083,
+      "baseBefore": 2643,
+      "visibleBefore": 2643,
+      "baseAfter": 4083,
+      "visibleAfter": 4083,
+      "authored": 1440,
+      "newVisible": 1440,
+      "missingBefore": 1440,
+      "missingAfter": 0,
+      "missingVisibleBefore": 1440,
+      "missingVisibleAfter": 0
+    },
+    "B1": {
+      "total": 4126,
+      "baseBefore": 2246,
+      "visibleBefore": 2247,
+      "baseAfter": 2955,
+      "visibleAfter": 2956,
+      "authored": 709,
+      "newVisible": 709,
+      "missingBefore": 1880,
+      "missingAfter": 1171,
+      "missingVisibleBefore": 1879,
+      "missingVisibleAfter": 1170
+    },
+    "B2": {
+      "total": 4183,
+      "baseBefore": 2486,
+      "visibleBefore": 2500,
+      "baseAfter": 2753,
+      "visibleAfter": 2767,
+      "authored": 267,
+      "newVisible": 267,
+      "missingBefore": 1697,
+      "missingAfter": 1430,
+      "missingVisibleBefore": 1683,
+      "missingVisibleAfter": 1416
+    },
+    "C1": {
+      "total": 4153,
+      "baseBefore": 2263,
+      "visibleBefore": 2287,
+      "baseAfter": 2416,
+      "visibleAfter": 2440,
+      "authored": 153,
+      "newVisible": 153,
+      "missingBefore": 1890,
+      "missingAfter": 1737,
+      "missingVisibleBefore": 1866,
+      "missingVisibleAfter": 1713
+    },
+    "C2": {
+      "total": 3993,
+      "baseBefore": 2351,
+      "visibleBefore": 2372,
+      "baseAfter": 2479,
+      "visibleAfter": 2500,
+      "authored": 128,
+      "newVisible": 128,
+      "missingBefore": 1642,
+      "missingAfter": 1514,
+      "missingVisibleBefore": 1621,
+      "missingVisibleAfter": 1493
+    }
+  },
+  "dictionary": {
+    "total": 18271,
+    "baseBefore": 9786,
+    "visibleBefore": 9846,
+    "baseAfter": 12286,
+    "visibleAfter": 12346,
+    "authored": 2500,
+    "newVisible": 2500,
+    "missingBefore": 8485,
+    "missingAfter": 5985,
+    "missingVisibleBefore": 8425,
+    "missingVisibleAfter": 5925
+  },
+  "authoredPairsPrepared": 530,
+  "authoredPairsUsed": 530,
+  "distinctTargetSenses": 2518,
+  "remainingDistinctTermGloss": 5757,
+  "unassignedTargets": [
+    [
+      "examples68_a2.tsv",
+      59,
+      "A2-16",
+      "gherkin",
+      "not pending in target chapter"
+    ],
+    [
+      "examples68_a2.tsv",
+      315,
+      "A2-36",
+      "salamandra",
+      "not pending in target chapter"
+    ],
+    [
+      "examples68_b1.tsv",
+      87,
+      "B1-37",
+      "inspiration",
+      "target not found in English"
+    ],
+    [
+      "examples68_advanced.tsv",
+      17,
+      "B2-71",
+      "labeled",
+      "target not found in English"
+    ],
+    [
+      "examples68_advanced.tsv",
+      20,
+      "B2-70",
+      "postcode",
+      "not pending in target chapter"
+    ],
+    [
+      "examples68_advanced.tsv",
+      51,
+      "C1-47",
+      "antagonist",
+      "target not found in English"
+    ],
+    [
+      "examples68_extra.tsv",
+      31,
+      "B1-13",
+      "charge with",
+      "target not found in English"
+    ],
+    [
+      "examples68_extra.tsv",
+      38,
+      "B1-13",
+      "coroner",
+      "target not found in English"
+    ]
+  ]
+}
